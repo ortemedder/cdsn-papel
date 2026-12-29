@@ -19,5 +19,6 @@ $('#bAnt').onclick=()=>mueve(-1);$('#bSig').onclick=()=>mueve(1);$('#bHem').oncl
 $('#bVista').onclick=()=>{vista(document.body.classList.contains('lee')?'hojas':'lee');scrollTo(0,0)};
 $('#bImp').onclick=async()=>{const b=$('#bImp');b.disabled=true;await imagenes();b.disabled=false;print()};
 addEventListener('resize',escala);addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(id&&id!=ACT)abre(id)});
+trae('config.json').then(c=>document.body.classList.toggle('pliegues',!!c.pliegues)).catch(()=>{});
 (async()=>{vista(lee('vista')||(innerWidth<700?'lee':'hojas'));try{INDICE=await trae('ediciones/indice.json')}catch{return aviso('No se ha podido cargar el periódico. Comprueba la conexión y vuelve a cargar la página.')}
   if(!INDICE.length)return aviso('El primer número está en la imprenta.');const id=location.hash.slice(1);abre(INDICE.some(x=>x.id==id)?id:INDICE.at(-1).id)})();

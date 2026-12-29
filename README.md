@@ -25,6 +25,16 @@ node tools/generar.mjs
 python3 -m http.server
 ```
 
+## Edición semanal
+
+Desde `semanal_desde` (2 de enero de 2027) sale los sábados a la hora de `hora`. La diaria se para en `diaria_hasta`; los SITREP FLASH siguen aparte.
+
+- `tools/semana.mjs` calcula las cifras de los siete días con el historial de `cdsn-datos` y recoge GalNet y las noticias oficiales de Frontier en español.
+- `tools/redactor.mjs` pide a la IA los textos, en una sola petición por lotes (unos 0,07 $). Las cifras y las gráficas las pone el programa.
+- `semanal.js` y `semanal.css` montan las páginas y la lectura en el móvil.
+
+Para probar otro día: `node tools/generar.mjs --semana AAAA-MM-DD` (escribe en `ediciones/`; no subas la prueba).
+
 ## Créditos
 
 Periódico de aficionados, no oficial y sin ánimo de lucro, creado con material de Elite Dangerous con permiso de Frontier Developments plc, que no lo respalda. Detalle en [creditos.html](creditos.html).

@@ -2,7 +2,7 @@
 // Datos y cifras los pone este programa; la IA (tools/redactor.mjs) solo escribe titulares y pies, y se puede apagar en config.json.
 //   node tools/generar.mjs                      -> lee cdsn-datos por internet y escribe en ediciones/
 //   node tools/generar.mjs --fuente DIR --ahora 2026-12-28T23:55:00+01:00   -> con una copia local (pruebas y ediciones antiguas)
-import fs from 'node:fs';import path from 'node:path';import{fileURLToPath}from'node:url';import{redacta}from'./redactor.mjs';
+import fs from 'node:fs';import path from 'node:path';import{fileURLToPath}from'node:url';import{redacta,redactaSemana}from'./redactor.mjs';import{semana}from'./semana.mjs';
 const RAIZ=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const arg=n=>{const i=process.argv.indexOf('--'+n);return i<0?null:process.argv[i+1]};
 const DATOS='https://raw.githubusercontent.com/ortemedder/cdsn-datos/main/',WEB='https://raw.githubusercontent.com/ortemedder/cdsn-web/main/';
@@ -24,7 +24,7 @@ const bloques=t=>String(t||'').split(/^---\s*$/m).map(b=>b.split('\n').filter(l=
 const apagado=L=>L.some(l=>/^\[off\]$/i.test(l));
 const imagenOk=f=>/^[\w./-]+\.(jpe?g|png|webp)$/i.test(f)&&!f.includes('..')&&!f.startsWith('/');
 function campos(L,claves){const o={texto:[]};for(const l of L){const m=l.match(/^(\w+):\s*(.*)$/);if(m&&claves.includes(m[1].toLowerCase()))o[m[1].toLowerCase()]=m[2];else if(l&&!/^\[\w+\]$/.test(l))o.texto.push(l)}return o}
-function comunicados(t){return bloques(t).filter(L=>!apagado(L)).map(L=>{const fijo=L.some(l=>/^\[fijo\]$/i.test(l));let img='';const T=[];for(const l of L){const m=l.match(/^img:\s*(\S+)$/i);if(m){if(!img&&imagenOk(m[1]))img=m[1]}else if(l&&!/^\[\w+\]$/.test(l))T.push(l)}return{titulo:T[0]||'',texto:T.slice(1),img,fijo}}).filter(c=>c.titulo)}
+function comunicados(t){return bloques(t).filter(L=>!apagado(L)).map(L=>{const fijo=L.some(l=>/^\[fijo\]$/i.test(l));let img='';const T=[];for(const l of L){const m=l.match(/^img:\s*(\S+)$/i);if(m){if(!img&&imagenOk(m[1]))img=m[1]}else if(l&&!/^\[\w+\]$/.test(l))T.push(l)}const f=img.match(/-(20\d\d)(\d\d)(\d\d)(?!\d)/);return{titulo:T[0]||'',texto:T.slice(1),img,fijo,...(f?{fecha:f.slice(1).join('-')}:{})}}).filter(c=>c.titulo)}
 function anuncios(t){return bloques(t).filter(L=>!apagado(L)).map(L=>{const a={titulo:'',sub:'',texto:[],pie:'',img:''};for(const l of L){if(!l||/^\[\w+\]$/.test(l))continue;if(!a.titulo)a.titulo=l;else if(l.startsWith('~'))a.sub=l.slice(1).trim();else if(/^pie:/i.test(l))a.pie=l.slice(4).trim();else if(/^img:/i.test(l)){const f=l.slice(4).trim();if(imagenOk(f))a.img=f}else if(!/^cmdrs?:/i.test(l))a.texto.push(l)}return a}).filter(a=>a.titulo)}
 function semanal(t,claves,fecha){const ini=(String(t).match(/^inicio:\s*(\d{4}-\d\d-\d\d)/m)||[])[1];if(!ini||fecha<ini)return null;
   const B=bloques(String(t).replace(/^inicio:.*$/m,'')).filter(L=>!apagado(L));if(!B.length)return null;const L=B[Math.floor(dias(ini,fecha)/7)%B.length].filter(Boolean);return{nombre:L[0],...campos(L.slice(1),claves)}}
@@ -97,7 +97,11 @@ async function main(){
   const existe=id=>fs.existsSync(path.join(RAIZ,`ediciones/${id}.json`)),cfg=json(fs.readFileSync(path.join(RAIZ,'config.json'),'utf8'))||{},hoy=madrid(AHORA);
   const flash=p=>p.edicion=='FLASH',hacer=[],normal=partes.filter(p=>!flash(p)).pop(),fl=partes.filter(flash).pop();
   const ya=indice().filter(e=>e.tipo!='C').map(e=>e.parte.publicar_t),ultimo=Math.max(0,...ya);
-  if(existe(hoy))console.log('La edición de hoy ya está hecha.');
+  const esSab=new Date(hoy+'T12:00:00Z').getUTCDay()==6,semanal_=arg('semana')||(cfg.semanal_desde&&hoy>=cfg.semanal_desde&&esSab?hoy:null);let sem=null;   // --semana AAAA-MM-DD: prueba de la semanal con cualquier día
+  if(semanal_&&existe(semanal_))console.log('La edición semanal ya está hecha.');
+  else if(semanal_&&!arg('semana')&&hora(AHORA)<(cfg.hora||'07:00'))console.log('Aún no son las',cfg.hora||'07:00','en Madrid.');
+  else if(semanal_){sem=await semana({dir:arg('git'),sabado:semanal_,ahora:AHORA,partes,lee});hacer.push([normal||partes.at(-1),semanal_,false])}
+  else if(existe(hoy))console.log('La edición de hoy ya está hecha.');
   else if(cfg.diaria_hasta&&hoy>cfg.diaria_hasta)console.log('La edición diaria terminó el',cfg.diaria_hasta+'.');
   else if(hora(AHORA)<(cfg.hora||'07:00'))console.log('Aún no son las',cfg.hora||'07:00','en Madrid.');
   else if(!normal||normal.publicar_t<=ultimo||AHORA-normal.publicar_t>36*3600)console.log('No hay parte nuevo desde la última edición: se espera al siguiente.');
@@ -105,7 +109,7 @@ async function main(){
   if(fl&&AHORA-fl.publicar_t<2*86400&&!existe(madrid(fl.publicar_t)+'-flash'))hacer.push([fl,madrid(fl.publicar_t),true]);
   for(const[p,fecha,esp]of hacer){
     const id=fecha+(esp?'-flash':''),f=`ediciones/${id}.json`;
-    const dia=new Date(fecha+'T12:00:00Z').getUTCDay(),R=resumen(F,fecha),tipo=esp?'C':dia==0||dia==6?'B':'A';
+    const dia=new Date(fecha+'T12:00:00Z').getUTCDay(),R=resumen(F,fecha),tipo=esp?'C':sem?'S':dia==0||dia==6?'B':'A';
     const C=on('comunicados')?comunicados(tn):[],AN=on('anuncios')?anuncios(ta):[],giro=dias('2026-11-27',fecha);
     const ex=semanal(te,['orig','sis','cuerpo','pos','tipo','dibujo','foto','llevar','autor','url'],fecha),nv=semanal(tv,['url','historia','sirve'],fecha);
     let exc=null;if(ex){const[ff,aut,gec]=(ex.foto||'').split('|').map(x=>x.trim());exc={nombre:ex.nombre,sis:ex.sis||'',cuerpo:ex.cuerpo||'',llevar:ex.llevar||'',autor:ex.autor||'',url:ex.url||'',texto:ex.texto,foto:ff&&aut&&imagenOk(ff)?{img:await copiaImagen('excursiones/'+ff),autor:aut,gec:/^gec$/i.test(gec||'')}:null};if(exc.foto&&!exc.foto.img)exc.foto=null}
@@ -114,13 +118,18 @@ async function main(){
     const conImg=AN.filter(a=>a.img),sel=[];for(let i=0;i<Math.min(4,conImg.length);i++)sel.push(conImg[(giro+i)%conImg.length]);
     for(const a of sel)a.img=await copiaImagen(a.img);
     const q=(o,K)=>Object.fromEntries(K.filter(k=>o[k]!==undefined).map(k=>[k,o[k]]));
-    const e={id,tipo,fecha,anio:anios(P.inicio,fecha),numero:P.inicio?dias(P.inicio,fecha)+1:null,giro,
+    const e={id,tipo,fecha,anio:anios(P.inicio,fecha),numero:cfg.diaria_hasta&&fecha>cfg.diaria_hasta?Math.max(0,...indice().map(x=>x.numero||0))+1:P.inicio?dias(P.inicio,fecha)+1:null,giro,
       parte:q(p,['titular','entradilla','puntos','hacer','oportunidad','riesgo','edicion','numero','ctrl','publicar_t']),hora:hora(p.publicar_t),diaParte:madrid(p.publicar_t),dibujo:DIBUJOS[giro%DIBUJOS.length][0],pie:DIBUJOS[giro%DIBUJOS.length][1],
       cierre:esp?[]:cierre(F,p),influencia:R,conflictos:conflictos(A,R),resultados:resultados(F,AHORA),obras:obras(F),
       comunicados:C,raxxla:RX?q(RX,['n','desde','hasta','senal','abiertas','cerradas','frase']):null,excursion:exc,
       nave:nv?{nombre:nombreNave[nv.nombre]||nv.nombre[0].toUpperCase()+nv.nombre.slice(1),historia:nv.historia||'',sirve:nv.sirve||''}:null,
       bitacora:on('bitacora')?bitacora(tb).filter(b=>b.fecha<=fecha).sort((a,b)=>a.fecha<b.fecha?1:-1).slice(0,3).map(b=>q(b,['fecha','titulo','quien','texto'])):[],anuncios:sel};
     const pb=cfg.prueba;if(pb?.texto&&!esp&&fecha>=pb.desde&&fecha<=pb.hasta)e.prueba=pb.texto;
+    if(tipo=='S'){
+      const pil=partes.filter(x=>x.publicar_t>=AHORA-7*86400).flatMap(x=>x.puntos||[]).filter(x=>/piloto/i.test(x.titulo||'')&&/acciones|misiones/.test(x.texto||'')).pop();e.pilotos=pil?pil.texto:'';
+      e.textos=await redactaSemana({cfg,raiz:RAIZ,mes:hoy.slice(0,7),S:sem,raxxla:e.raxxla,pilotos:e.pilotos,partes:partes.filter(x=>madrid(x.publicar_t)>=sem.desde&&madrid(x.publicar_t)<=sem.hasta).map(x=>({fecha:madrid(x.publicar_t),...q(x,['titular','entradilla'])}))});e.ia=e.textos?{}:null;
+      for(const n of[...sem.galnet,...sem.novedades])delete n.texto;e.sem=sem;e.titular=e.textos?.portada?.titular||'';   // de Frontier se guarda el titular y el enlace, no el texto
+      if(escribe(f,e))console.log('Edición semanal',id);continue}
     if(!esp)e.aldia=alDia(await datosDeEntonces(p.publicar_t),F,e.parte);
     if(e.aldia)console.log('Al cierre:',[e.aldia.entradilla,...e.aldia.puntos,...e.aldia.hacer].filter(Boolean).length,'líneas');
     const mio=q(p,['titular','entradilla','puntos','hacer','riesgo']);
@@ -128,7 +137,7 @@ async function main(){
     if(escribe(f,e))console.log('Edición',id,'· tipo',tipo,'· parte n.º',p.numero)}
   // índice de la hemeroteca
   const I=indice()
-    .sort((a,b)=>a.fecha===b.fecha?(a.parte.publicar_t||0)-(b.parte.publicar_t||0):a.fecha<b.fecha?-1:1).map(e=>({id:e.id,tipo:e.tipo,fecha:e.fecha,numero:e.numero,titular:limpia(e.parte.titular).replace(/\[\[|\]\]/g,''),...(e.rotulo?{rotulo:e.rotulo}:{})}));
+    .sort((a,b)=>a.fecha===b.fecha?(a.parte.publicar_t||0)-(b.parte.publicar_t||0):a.fecha<b.fecha?-1:1).map(e=>({id:e.id,tipo:e.tipo,fecha:e.fecha,numero:e.numero,titular:limpia(e.titular||(e.tipo=='S'?'La semana de Caballeros de Sion':e.parte.titular)).replace(/\[\[|\]\]/g,''),...(e.rotulo?{rotulo:e.rotulo}:{})}));
   if(escribe('ediciones/indice.json',I))console.log('Hemeroteca:',I.length,'ediciones');
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))await main();

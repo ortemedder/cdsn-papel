@@ -1,0 +1,327 @@
+{
+ "id": "2026-12-17",
+ "tipo": "A",
+ "fecha": "2026-12-17",
+ "anio": 1,
+ "numero": 21,
+ "giro": 20,
+ "parte": {
+  "titular": "Guerra en [[Trianguli Sector SU-O a6-1]] con Person Sanctuary en juego y presión sobre [[Hyades Sector DB-X d1-112]]",
+  "entradilla": "Controlamos 71 sistemas y la mayoría de bastiones se mantienen estables, pero la guerra con Sirius Corporation en [[Trianguli Sector SU-O a6-1]] sigue abierta y la estación Person Sanctuary está en juego. En [[Hyades Sector DB-X d1-112]] (bastión de nivel 2) la expansión de THE AZGHARIE desde [[LHS 5116]] y Bundhar Group, a 4,6 puntos de nosotros, exigen subir influencia ya.",
+  "puntos": [
+   {
+    "titulo": "Datos viejos en bastiones y en el hueco de Swoilz",
+    "texto": "No podemos dar por actuales los datos de [[Pirawoth]] (2,1 días), [[Prajau]] (3,5 días), [[Wathiparian]] (3 días) y [[Lu Pardan]] (2,1 días), todos bastiones de nivel 1. Tampoco el hueco de [[Swoilz OY-E b3-0]] (Atese Camorra se retira con 1,7 %), que tiene 3 días. Hace falta que alguien salte con EDMC encendido y haga el escáner de exploración, sin necesidad de atracar."
+   },
+   {
+    "titulo": "Seguimiento del parte anterior y contribuciones",
+    "texto": "Ha funcionado en [[Mau]] (+2,4, de 55,5 a 57,9 %) y en [[Burr]] (de 41,6 a 50,8 %, +9,1). No ha mejorado en [[Hyades Sector SU-N b7-5]] (-0,4 con 17 visitas) ni en [[Hyades Sector DB-X d1-112]] (-0,3 con 39 visitas): propongo cambiar a comercio con beneficio y datos de exploración en estaciones de CDSN. En [[HIP 101655]] CERO PATATERO hizo 2 acciones el 16/12 (+7) y la influencia bajó de 46,8 a 46,1 %. Aportes de 7 días: TRUENO_3400 con 183 acciones de combate (+90), CERO PATATERO con 67 (+128) y DarkLeir con 21 (+40)."
+   },
+   {
+    "titulo": "Bastiones de nivel 2: presión en dos frentes",
+    "texto": "[[Hyades Sector DB-X d1-112]] está en 16,0 % (-0,3 desde el parte anterior, con 39 visitas) y Sirius Special Forces tiene 72,6 %. Bundhar Group está en 11,4 %, a 4,6 puntos, dentro de la franja de 5 puntos: si se abre un conflicto se decide con combate o elecciones. En [[HIP 31451]] seguimos estables en 80,6 %, pero hay expansión de Sirius Special Forces desde [[Lyncis Sector PX-U b2-3]] (19,8 al) y 4 más."
+   },
+   {
+    "titulo": "Históricos pegados a otras facciones",
+    "texto": "Varios históricos tienen nuestra influencia muy baja y casi empatada con otra facción: [[Kher]] (4,7 % frente a Official Kher Focus, 4,6 %), [[Makum]] (4,2 % frente a Makum for Equality, 4,3 %), [[Skang]] (4,7 % frente a New Skang Progressive Party, 5,2 %) y [[Arietis Sector CQ-Y d60]] (3,6 % frente a Wolf 186 Inc, 3,8 %). Los datos no muestran conflicto ahora mismo, pero cualquier subida de esas facciones puede abrirlo. Los que menos subimos son los de menos peso, así que vigiladlos."
+   },
+   {
+    "titulo": "Guerra con Sirius Corporation y Person Sanctuary en juego",
+    "texto": "En [[Trianguli Sector SU-O a6-1]] la guerra con Sirius Corporation no está resuelta en los datos y la estación Person Sanctuary está en juego: si perdemos el conflicto, perdemos esa estación. Nuestra influencia ha pasado de 40,8 % a 44,8 % desde el 11/12, frente a 36,7 % de Sirius Corporation, que está en expansión. Se gana con combate. El escucha y los datos no coinciden en el marcador exacto: confirmadlo en el juego."
+   }
+  ],
+  "hacer": [
+   "[[HIP 31451]] · misiones de CDSN y comercio con beneficio para sostener el 80,6 % · bastión de nivel 2 con expansión de Sirius Special Forces desde [[Lyncis Sector PX-U b2-3]]; avisar a KASH VEGA",
+   "[[Swoilz HE-D c1-13]] · misiones de CDSN, comercio con beneficio y datos de exploración · bajada de 1,6 desde ayer (71,3 a 69,7 %); avisar a TRUENO_3400",
+   "[[Hyades Sector SU-N b7-5]] · comercio con beneficio en una estación de CDSN y datos de exploración · la misión no ha subido, sube 53,7 % con 24 puntos de ventaja sobre Sirius Special Forces (29,7 %); la actividad inusual de 17 pilotos no es nuestra; avisar a ORTEM ED DER",
+   "[[Hyades Sector DB-X d1-112]] · minar painita con láser en el anillo 2 A (metálico, prístino, doble solape: uno de los mejores puntos del juego) y vender en una estación de CDSN · la minería cuenta entera para nuestra influencia; comprueba el precio y no vendas de golpe más del 5 % de la demanda · Bundhar Group a 4,6 puntos y expansión de THE AZGHARIE",
+   "[[Wathiparian]] · escáner con EDMC encendido sin atracar, y datos de exploración · datos de hace 3 días: el último 39,4 % tras el posible ataque de la madrugada, no sabemos si se ha recuperado"
+  ],
+  "oportunidad": "En [[Catun]] (bastión de nivel 1) la monacita se paga a 768.509 cr/t en Gardner Orbital, con demanda de 2.633 t (precio de hoy). Minad el núcleo del anillo 6 B (rocoso, virgen, con monacita ×2 y musgravita ×3 en hotspots) y vended en Gardner Orbital, sin pasar de unas 130 t por venta; antes confirmad que es estación de CDSN.",
+  "riesgo": "medio",
+  "edicion": "ESP",
+  "numero": 26,
+  "ctrl": 71,
+  "publicar_t": 1797463472
+ },
+ "hora": "00:24",
+ "diaParte": "2026-12-17",
+ "dibujo": "mesa",
+ "pie": "Oficiales ante el mapa del sector.",
+ "cierre": [
+  {
+   "hora": "02:29",
+   "titulo": "Posible ataque en Ibishia",
+   "texto": "Posible ataque en Ibishia: 6 pilotos hoy (media 0,9) y la influencia baja 6,0 puntos (45,1 %)."
+  }
+ ],
+ "influencia": {
+  "hora": "21:00",
+  "dia": {
+   "suben": [
+    [
+     "Mau",
+     "+2,4"
+    ],
+    [
+     "Haraka",
+     "+2,3"
+    ],
+    [
+     "Swoilz BM-C d34",
+     "+1,6"
+    ]
+   ],
+   "bajan": [
+    [
+     "Ibishia",
+     "−6,0"
+    ],
+    [
+     "Trianguli Sector SU-O a6-1",
+     "−3,3"
+    ],
+    [
+     "Swoilz HE-D c1-13",
+     "−1,6"
+    ]
+   ]
+  },
+  "semana": {
+   "suben": [],
+   "bajan": []
+  },
+  "conflictos": [
+   [
+    "Tascheter Sector YZ-Y b4",
+    "Elecciones contra THE AZGHARIE, día 2/7, 0-0"
+   ],
+   [
+    "Ngargambo",
+    "Guerra contra Ngargambo Pro-Independent League, día 5/7, 0-0"
+   ],
+   [
+    "Trianguli Sector SU-O a6-1",
+    "Guerra contra Sirius Corporation, día 7/7, 1-1"
+   ],
+   [
+    "HIP 102444",
+    "Guerra contra Wolves of Jonai, día 2/7, 0-0"
+   ],
+   [
+    "Swoilz BM-C d34",
+    "Guerra contra Atese Industries, día 5/7, 0-0"
+   ]
+  ]
+ },
+ "conflictos": [
+  [
+   "HIP 102444",
+   "Guerra contra Wolves of Jonai · día 2/7 · 1-0"
+  ],
+  [
+   "Tascheter Sector YZ-Y b4",
+   "Elecciones contra THE AZGHARIE · día 2/7 · 0-0"
+  ],
+  [
+   "Swoilz BM-C d34",
+   "Guerra contra Atese Industries · día ≥5/7 · 0-0"
+  ],
+  [
+   "Ngargambo",
+   "Guerra contra Ngargambo Pro-Independent League · día ≥5/7 · 0-0"
+  ]
+ ],
+ "resultados": [
+  [
+   "2026-12-11",
+   "HIP 101655",
+   "Natural Atese Front",
+   "4-0",
+   "Ganado"
+  ],
+  [
+   "2026-12-03",
+   "Tascheter Sector YZ-Y b6",
+   "THE AZGHARIE",
+   "0-3",
+   "Perdido"
+  ],
+  [
+   "2026-12-02",
+   "Parrot's Head Sector DQ-Y c9",
+   "The Fatherhood",
+   "4-0",
+   "Ganado"
+  ],
+  [
+   "2026-11-24",
+   "Hyades Sector AC-K b9-6",
+   "Astrobiology Research Cooperative",
+   "0-1",
+   "Perdido"
+  ],
+  [
+   "2026-11-23",
+   "Hyades Sector DB-X d1-112",
+   "Bundhar Group",
+   "4-0",
+   "Ganado"
+  ]
+ ],
+ "obras": [
+  [
+   "Parrot's Head Sector DQ-Y c23",
+   [
+    "Ruben Horizons",
+    "Bayliss Enterprise",
+    "Padilha Enterprise"
+   ]
+  ],
+  [
+   "Swoilz HE-D c1-13",
+   [
+    "Kidd Point"
+   ]
+  ]
+ ],
+ "comunicados": [
+  {
+   "titulo": "¡GLORIA EN EL VACÍO! REY RIVERS ALCANZA EL RANGO DE ÉLITE EN COMBATE",
+   "texto": [
+    "Tras meses de incansable adiestramiento y cruentas batallas junto al CMDT TRUENO_3400, el piloto de escolta completa su instrucción con honores y se consagra como un escudo infranqueable para nuestra facción.",
+    "SISTEMA DE SIÓN — Los hangares de nuestra flota vuelven a vestirse de gala para celebrar una gesta digna de los anales de los Caballeros de Sión. Según ha confirmado oficialmente el CMDT TRUENO_3400, su fiel piloto de caza y compañero de armas, Rey Rivers, ha superado con éxito las pruebas más exigentes de la Federación de Pilotos, alcanzando finalmente el codiciado y prestigioso rango de Élite en Combate.",
+    "El camino hacia la cumbre no ha estado exento de dificultades. Fuentes cercanas a la tripulación relatan que han sido largos meses de intenso trabajo, sacrificios, reparaciones de emergencia bajo fuego enemigo y penurias en los confines más hostiles del espacio. Cada escaramuza en zonas de conflicto y cada patrulla en anillos de extracción han forjado el temple de acero de Rivers, transformándolo de un prometedor recluta en una auténtica leyenda del combate espacial.",
+    "\"No ha sido fácil llegar hasta aquí. Han sido meses muy duros, pero hoy puedo decir con orgullo que cuento a mi lado con un guerrero de primer nivel. Saber que Rey Rivers cubre mis seis me da la tranquilidad absoluta para afrontar cualquier batalla que exija el deber\", declaró el CMDT TRUENO_3400 tras conocerse la noticia.",
+    "Con esta promoción, los Caballeros de Sión suman un activo táctico de valor incalculable. A partir de hoy, Rey Rivers estará plenamente operativo para acompañar al CMDT TRUENO_3400 en todas las operaciones militares que requiera la facción, garantizando una cobertura letal y una defensa férrea frente a cualquier amenaza que ose desafiar nuestra soberanía.",
+    "Desde la redacción de La Crónica de Sión y en nombre de todo el Alto Mando, extendemos nuestra más sincera enhorabuena al CMDT TRUENO_3400 y al recién nombrado piloto Élite, Rey Rivers.",
+    "¡Por la gloria de Sión! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "OPERACIÓN RELÁMPAGO CONCLUIDA CON ÉXITO: LOS CABALLEROS DE SION REFUERZAN A BEASTS OF BESTIA Y REPLIEGAN EFECTIVOS",
+   "texto": [
+    "Tras completar una intensa campaña logística y militar en apoyo a la facción aliada, nuestras flotas detienen las maniobras externas para centrarse en exclusiva en la defensa y estabilidad de nuestro espacio soberano.",
+    "CUARTEL GENERAL DE SION — El Alto Mando de los Caballeros de Sion ha dado por finalizada con éxito rotundo la operación fulgurante destinada a impulsar la influencia de la facción Beasts of Bestia. La intervención, coordinada y comunicada previamente a la cúpula de dicha organización, ha cumplido todos sus objetivos estratégicos en tiempo récord.",
+    "Durante la ofensiva, los comandantes de nuestra escuadrilla desplegaron toda su capacidad operativa en tres frentes simultáneos:",
+    "• Supremacía en combate: Limpieza de amenazas y aseguramiento del espacio aéreo mediante misiones tácticas de alta intensidad.",
+    "• Logística comercial: Abastecimiento continuo y transporte de mercancías críticas para fortalecer la economía local.",
+    "• Movilidad de personal: Traslado seguro de operativos y personal clave hacia puntos estratégicos del sector.",
+    "Con los objetivos cumplidos y la influencia de Beasts of Bestia consolidada, la flota de Sion ha ordenado el cese de operaciones en la zona a partir de hoy, redirigiendo el cien por cien de nuestros recursos y pilotos al servicio exclusivo de Caballeros de Sion.",
+    "Vigilancia activa ante las tensiones de Powerplay",
+    "El repliegue responde a la necesidad de mantener la máxima alerta en este sistema, el cual se encuentra actualmente en el punto de mira debido a una intensa disputa de Powerplay.",
+    "Desde la comandancia se reitera la postura oficial de la facción: los Caballeros de Sion mantienen una estricta neutralidad y permanecen completamente ajenos a los conflictos de las grandes potencias galácticas. No obstante, nuestras defensas permanecerán en estado de alerta máxima, listas para intervenir con contundencia si el fuego cruzado de estas disputas amenaza la seguridad o la integridad de nuestros territorios.",
+    "¡Por la soberanía y la gloria de Sion! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "Regalos en la tienda Elite Dangerous",
+   "texto": [
+    "¡Felices fiestas, comandantes!",
+    "Ahora que se acercan las fiestas navideñas, queríamos celebrar esta época tan especial del año con todos vosotros.",
+    "Entre el 1 de diciembre y el 7 de enero podrás conseguir regalos gratis en nuestra tienda de juegos. ¡Visita nuestra página con frecuencia para no perdértelo!",
+    "https://www.elitedangerous.com/store/promo/festive-giveaway",
+    "07"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "Mensaje del Cmdr Korzo1957",
+   "texto": [
+    "Ruta definitiva del Taller de Sandra (3312)",
+    "Compra 5 o 6 toneladas de Regalos festivos en Frost Dock (Njambalba) y vende 1 tonelada en el mercado de cada una de estas estaciones:",
+    "Entrega\tSistema\tEstación / Puerto\tEstado actual",
+    "1/6 (Opcional/Bugeada)\tDogoneja\tBaker Platform\tSin mercado (sáltala; el evento completa igual sin ella).",
+    "2/6\tNut\tBabcock Gateway\t100% Confirmado",
+    "3/6\tHIP 74290\tPratchett's Disc\t100% Confirmado",
+    "4/6\tWolf 25\tBonkers\t100% Confirmado",
+    "5/6\tAny Na\tLibby Orbital\t100% Confirmado (venta de café raro).",
+    "6/6\tStuemeae FG-Y d7561\tExplorer's Anchorage\t100% Confirmado (junto a Sagittarius A*)."
+   ],
+   "img": "",
+   "fijo": false
+  }
+ ],
+ "raxxla": null,
+ "excursion": null,
+ "nave": null,
+ "bitacora": [
+  {
+   "fecha": "2026-12-11",
+   "titulo": "Victoria en HIP 101655",
+   "texto": [
+    "CDSN ganó el conflicto contra Natural Atese Front (4-0 días)."
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Récord de tráfico · 33 pilotos",
+   "texto": [
+    "33 pilotos pasaron por Benapus en un solo día: el récord de tráfico del sistema."
+   ]
+  },
+  {
+   "fecha": "2026-11-29",
+   "titulo": "¿QUE HA VENDIDO?",
+   "quien": "CERO PATATERO",
+   "texto": [
+    "Se rumorea que vendió su ANACONDA MKII totalmente ingenierizada, las prisas no son buenas"
+   ]
+  }
+ ],
+ "anuncios": [
+  {
+   "titulo": "ACADEMIA DE VUELO EXTREMO CDSN",
+   "sub": "Domina el modo Flight Assist Off sin marear a tu mascota",
+   "texto": [
+    "¿Tu nave da más vueltas que la ruleta del Almirantazgo cada vez que apagas el asistente de vuelo? ¿Tu gato ya no quiere subir a bordo? En la Academia aprenderás a derrapar alrededor de una estación, a girar sobre tu propio eje sin soltar el refresco y a aterrizar en un portanaves sin rayar la pintura.",
+    "Clases dirigidas por **CannaXplorer**, instructor veterano: maniobras imposibles garantizadas o te devolvemos la dignidad.",
+    "**Primera clase gratis** para Caballeros de Sion. Bolsa para el mareo incluida."
+   ],
+   "pie": "Clases particulares en órbita · Simulador integral · Instructores veteranos",
+   "img": "img/web/anuncio-academia.jpg"
+  },
+  {
+   "titulo": "¡NO HAY EXCUSAS PARA NO JUGAR!",
+   "sub": "Si CeroPatatero puede ser ÉLITE V, tú también",
+   "texto": [
+    "Ocho niños, una radio a todo volumen, coches de juguete por el suelo y un robot que no deja de pitar… y aun así **CeroPatatero** no suelta los mandos. Con los cascos puestos y la mirada en el radar, sube influencia mientras la merienda se enfría.",
+    "¿Que tienes cena familiar? ¿Que mañana madrugas? ¿Que el gato se ha subido al teclado? **Excusas de piloto de Sidewinder.**",
+    "**Método CeroPatatero:** cascos con cancelación de ruido, sillón reclinable con su nombre y el tick de la galaxia apuntado en la nevera.",
+    "**Inscripción gratuita** para Caballeros de Sion. Los niños se quedan; las excusas, no."
+   ],
+   "pie": "Cero distracciones · Cero excusas · Cero patatero",
+   "img": "img/web/anuncio-ceropatatero.jpg"
+  },
+  {
+   "titulo": "TALLER DE INGENIERÍA BAYKKO",
+   "sub": "Si tu nave puede rendir un 1 % más, él ya lo sabe",
+   "texto": [
+    "Ha visitado cientos de veces a todos los ingenieros de la galaxia. Más de una vez tuvo que volver a por su perro; otras, lo dejaba allí a propósito para que le copiara los planos al ingeniero. **Baykko**, comandante veterano y maestro de la combinación de módulos y armas, no acepta un G4 si existe un G5, ni un G5 si la tirada pudo salir mejor.",
+    "¿Que falla? Lo vuelve a intentar. ¿Que se acaban los materiales? Sale a recoger más. ¿Que el bebé se despierta? Lo duerme con el zumbido del distribuidor de energía y sigue calculando.",
+    "**Servicios:** configuraciones de combate, minería y exploración; diagnóstico de naves «de serie»; consultas de madrugada sin cita previa.",
+    "**Primera revisión gratis** para Caballeros de Sion. Las cajas de azulejos no se tocan: llevan ahí desde la última reforma."
+   ],
+   "pie": "Incansable · Lo sabe todo · Si no está al máximo, no está terminado",
+   "img": "img/web/anuncio-baykko.jpg"
+  },
+  {
+   "titulo": "LABORATORIO DE CÓDIGO KASH VEGA",
+   "sub": "Cada fotograma cuenta",
+   "texto": [
+    "Habla COBOL con los mainframes, discute en Pascal, piensa en C, calcula en Fortran y sueña en Python. Le saca los datos a SQL sin preguntar y a Java sin quejarse. Linux, AmigaOS, Windows 95 o Apple: **Kash Vega** conoce todos los sistemas, incluidos los que ya nadie recuerda.",
+    "Su taller es un mar de papel continuo e impresoras que no paran, todo en busca del código perfecto: **ese fotograma por segundo de más** y esa iluminación tan nítida que no sabrás si estás en la cabina o en el salón.",
+    "**Servicios:** optimización de equipos, gráficos al límite y rescate de ordenadores que «ya no daban más». Mientras tanto, su copiloto de prácticas ya pilota mejor que muchos veteranos.",
+    "**Diagnóstico gratis** para Caballeros de Sion. Si tu ordenador hace ruido de reactor, tráelo."
+   ],
+   "pie": "Ningún lenguaje se le resiste · Ningún sistema le es ajeno · Más FPS, menos excusas",
+   "img": "img/web/anuncio-kash.jpg"
+  }
+ ],
+ "ia": null
+}

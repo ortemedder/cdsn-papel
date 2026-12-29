@@ -1,0 +1,9 @@
+{
+  "_ayuda": "Ajustes del periódico. hora: a partir de qué hora de Madrid sale la edición del día (si esa noche no hubo parte nuevo, espera a que llegue). ia.activa: false apaga la redacción con IA y el periódico sale igual, con los textos del parte. ia.tope_usd_mes: gasto máximo de IA al mes en dólares; al llegar, sigue sin IA hasta el mes siguiente.",
+  "hora": "07:00",
+  "ia": {
+    "activa": true,
+    "modelo": "claude-haiku-5-5",
+    "tope_usd_mes": 0.5
+  }
+}

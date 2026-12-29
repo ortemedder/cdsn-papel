@@ -1,0 +1,77 @@
+# Edición del día. El programa decide si toca: a partir de la hora de config.json, una vez al día, y un SITREP FLASH en cuanto llega.
+# Si no hay nada nuevo termina en segundos. También a mano: Actions > edicion > Run workflow.
+name: edicion
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "11,41 4-8 * * *"      # de 05:11 a 09:41 de Madrid en invierno (una hora más en verano)
+    - cron: "11 9-23 * * *"
+    - cron: "11 0-3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: edicion
+jobs:
+  edicion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      publicar: ${{ steps.pub.outputs.publicar }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: tools
+      - name: Hacer la edición
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node tools/generar.mjs
+      - name: Guardar
+        id: guarda
+        run: |
+          git add ediciones img/web
+          if [ -f gasto.json ]; then git add gasto.json; fi
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Edición $(TZ=Europe/Madrid date +%F)"
+          git push || { git pull --rebase origin main && git push; }
+          echo "nuevo=si" >> "$GITHUB_OUTPUT"
+      - name: Ver si hay que publicar la web
+        id: pub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ steps.guarda.outputs.nuevo }}" != "si" ] && [ "${{ github.event_name }}" = "schedule" ]; then exit 0; fi
+          if gh api "repos/$GITHUB_REPOSITORY/pages" >/dev/null 2>&1; then echo "publicar=si" >> "$GITHUB_OUTPUT"; else echo "GitHub Pages está apagado: no se publica"; fi
+  publicar:
+    needs: edicion
+    if: needs.edicion.outputs.publicar == 'si'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.web.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: mkdir _web && cp -r index.html creditos.html papel.css papel.js app.js ediciones img fuentes _web/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _web
+      - id: web
+        uses: actions/deploy-pages@v4

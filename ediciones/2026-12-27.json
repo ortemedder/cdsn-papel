@@ -1,0 +1,468 @@
+{
+ "id": "2026-12-27",
+ "tipo": "B",
+ "fecha": "2026-12-27",
+ "anio": 1,
+ "numero": 31,
+ "giro": 30,
+ "parte": {
+  "titular": "Ataque en [[Tucanae Sector HR-W d1-68]]: cae 6,2 puntos y Natural Atese Front sigue subiendo",
+  "entradilla": "Natural Atese Front ataca [[Tucanae Sector HR-W d1-68]]: estamos en 46,0 % con una ventaja de 11,7 puntos (dato del escucha) y aún no hay conflicto, pero la tendencia es clara tras tres ticks seguidos de subida rival. Además, [[Hyades Sector DB-X d1-112]], [[Hyades Sector SU-N b7-5]] y [[Swoilz HE-D c1-13]] tienen expansiones enemigas pendientes o cerca, y [[HIP 102444]] sigue en hueco por la retirada de Atese Camorra.",
+  "puntos": [
+   {
+    "titulo": "Seguimiento del parte anterior",
+    "texto": "Lo pedido el 25/12 no ha dado resultado en [[Ndabangluya]] (54,1 % sin cambios tras 13 visitas) ni en [[Hyades Sector DB-X d1-112]] (16,6 a 16,1 con 12 visitas) ni en [[Tucanae Sector HR-W d1-68]] (52,2 a 46,0 con 123 visitas). En [[HIP 102444]] la influencia ha subido un poco (51,2 a 51,5) con 99 visitas, pero es poco. Insistimos en que las misiones solas no bastan: hay que cambiar a comercio con beneficio y datos de exploración en las estaciones de CDSN de esos sistemas. En [[HIP 31451]] las 6 acciones del 25/12 no han movido la influencia (67,0 %), así que también toca cambiar de actividad."
+   },
+   {
+    "titulo": "Quién ha empujado y datos viejos",
+    "texto": "CERO PATATERO (80 acciones, +95 de influencia), TRUENO_3400 (54 acciones, +28) y DarkLeir (7 acciones, +7) han sostenido la semana. [[Parrot's Head Sector DQ-Y c9]] ha subido 5,5 con 22 pilotos ayer y [[Wathiparian]] 0,5 con 5 pilotos. Ojo a los sistemas con datos viejos: [[Tucanae Sector VP-O b6-0]] (28 días, por detrás de Atese Industries), [[Wolf 280]] (13 días), [[HIP 33282]] (8 días) y [[Condharwal]] (5 días). No saquemos conclusiones de ellos hasta que alguien pase con EDMC y haga el escáner."
+   },
+   {
+    "titulo": "Bastiones con expansión encima",
+    "texto": "En [[Hyades Sector DB-X d1-112]] estamos en 16,1 % frente al 70,9 % de Sirius Special Forces, pero no hay conflicto, así que seguimos controlando el sistema; la expansión de Flat Galaxy Society (17,2 al) es la que hay que vigilar. En [[Hyades Sector SU-N b7-5]] estamos en 49,1 % con Beasts of Bestia en expansión desde Kou Zu (18,6 al). [[Swoilz HE-D c1-13]] aguanta en 77,9 % frente a Prismatic Imperium (17,7 al). En [[Trianguli Sector SU-O a6-1]] ganamos 2-1 la guerra contra Sirius Corporation, pero la ventaja ha quedado en 6,6 puntos."
+   },
+   {
+    "titulo": "Guerras, elecciones y datos sin confirmar",
+    "texto": "[[Swoilz BM-C d34]] entra en guerra contra Atese Industries en el próximo tick: estamos igualados en 7,2 % y se juega la estación Wafa Horizons, así que hay que ganar con combate. En [[Tastis]] las elecciones contra Tastis Shared empiezan en el próximo tick, pero el dato tiene 5 días. En [[Ngargambo]] vamos 0-0 contra Co-op of Ngargambo en el día 6 o más de 7 según el escucha: en elecciones no hay violencia, sino misiones, comercio con beneficio o exploración. [[Diaguthivar]] figura en guerra contra Diaguthivar Industry sin confirmar, con dato de hace 4 días: hace falta pasar con EDMC encendido y hacer el escáner."
+   },
+   {
+    "titulo": "Peligro principal: Tucanae Sector HR-W d1-68",
+    "texto": "Natural Atese Front ha subido tres ticks seguidos hasta 34,3 % y nosotros hemos bajado a 46,0 % (-6,2 desde la alerta de posible ataque). Llevamos 123 visitas desde el parte anterior y la influencia sigue bajando. Con la ventaja en 11,7 puntos, si el ritmo se mantiene, el próximo tick podría dejarnos cerca de los 5 puntos que disparan un conflicto (estimación)."
+   }
+  ],
+  "hacer": [
+   "[[Ndabangluya]] · misiones de CDSN, comercio con beneficio y datos de exploración en estaciones de CDSN · la influencia está en 54,1 % y las misiones solas no la han movido",
+   "[[Swoilz HE-D c1-13]] · misiones de CDSN y datos de exploración para que Prismatic Imperium (17,7 al) entre con la influencia lo más baja posible · avisar a TRUENO_3400",
+   "[[HIP 31451]] · comercio con beneficio, no solo misiones (6 acciones del 25/12 sin efecto), para mantener 67,0 % frente a Sirius Special Forces (19,8 al) · avisar a KASH VEGA",
+   "[[Hyades Sector SU-N b7-5]] · misiones de CDSN para frenar a Beasts of Bestia (18,6 al) · avisar a ORTEM ED DER; y [[Hyades Sector DB-X d1-112]] · misiones y comercio para subir desde 16,1 % antes de que entre Flat Galaxy Society (17,2 al)",
+   "[[Tucanae Sector HR-W d1-68]] · comercio con beneficio y datos de exploración, no solo misiones (-6,2 con 123 visitas) para resistir a Natural Atese Front (34,3 %) · avisar a GASTON-B; y [[HIP 102444]] · misiones para sostener 51,5 % mientras Atese Camorra se retira (1,0 %) y Prismatic Imperium (19,7 al) puede entrar"
+  ],
+  "oportunidad": "Minar painita en el anillo 2 A de [[Hyades Sector DB-X d1-112]]: hay doble solape de hotspots, de los mejores puntos de painita del juego, y se extrae con láser. Vende en una estación de CDSN vigilando la demanda de la estación y sube influencia en un bastión de nivel 2 que tiene expansión encima.",
+  "riesgo": "alto",
+  "edicion": "PM",
+  "numero": 38,
+  "ctrl": 73,
+  "publicar_t": 1798304071
+ },
+ "hora": "17:54",
+ "diaParte": "2026-12-26",
+ "dibujo": "mesa",
+ "pie": "Oficiales ante el mapa del sector.",
+ "cierre": [],
+ "influencia": {
+  "hora": "21:00",
+  "dia": {
+   "suben": [
+    [
+     "Parrot's Head Sector DQ-Y c9",
+     "+5,5"
+    ],
+    [
+     "Chuntal",
+     "+2,9"
+    ],
+    [
+     "Haraka",
+     "+2,3"
+    ]
+   ],
+   "bajan": [
+    [
+     "Tucanae Sector HR-W d1-68",
+     "−6,2"
+    ],
+    [
+     "HIP 101655",
+     "−2,7"
+    ],
+    [
+     "Mau",
+     "−1,9"
+    ]
+   ]
+  },
+  "semana": {
+   "suben": [
+    [
+     "HIP 102444",
+     "+12,6"
+    ],
+    [
+     "Swoilz HE-D c1-13",
+     "+8,2"
+    ],
+    [
+     "Lyncis Sector SI-T b3-0",
+     "+5,4"
+    ],
+    [
+     "Diaguthivar",
+     "+5,3"
+    ],
+    [
+     "Hyades Sector VA-M b8-2",
+     "+5,2"
+    ]
+   ],
+   "bajan": [
+    [
+     "Tucanae Sector HR-W d1-68",
+     "−15,2"
+    ],
+    [
+     "HIP 31451",
+     "−13,0"
+    ],
+    [
+     "Catun",
+     "−10,0"
+    ],
+    [
+     "Ndabangluya",
+     "−6,9"
+    ],
+    [
+     "Hyades Sector ND-S c4-15",
+     "−5,3"
+    ]
+   ]
+  },
+  "conflictos": [
+   [
+    "Diaguthivar",
+    "Guerra contra Diaguthivar Industry, día 6/7, 0-0"
+   ],
+   [
+    "Ngargambo",
+    "Elecciones contra Co-op of Ngargambo, día 6/7, 0-0"
+   ],
+   [
+    "Tastis",
+    "Elecciones pendiente contra Tastis Shared"
+   ],
+   [
+    "Swoilz BM-C d34",
+    "Guerra pendiente contra Atese Industries"
+   ]
+  ]
+ },
+ "conflictos": [
+  [
+   "Ngargambo",
+   "Elecciones contra Co-op of Ngargambo · día ≥6/7 · 0-0"
+  ],
+  [
+   "Diaguthivar",
+   "Guerra contra Diaguthivar Industry · dato de hace 4 días: ya debió terminar, hay que visitarlo"
+  ]
+ ],
+ "resultados": [
+  [
+   "2026-12-26",
+   "Trianguli Sector SU-O a6-1",
+   "Sirius Corporation",
+   "2-1",
+   "Ganado (sin confirmar)"
+  ],
+  [
+   "2026-12-21",
+   "Ngargambo",
+   "Ngargambo Pro-Independent League",
+   "1-0",
+   "Ganado (deducido)"
+  ],
+  [
+   "2026-12-21",
+   "Swoilz BM-C d34",
+   "Atese Industries",
+   "1-0",
+   "Ganado (deducido)"
+  ],
+  [
+   "2026-12-19",
+   "HIP 102444",
+   "Wolves of Jonai",
+   "4-0",
+   "Ganado"
+  ],
+  [
+   "2026-12-11",
+   "HIP 101655",
+   "Natural Atese Front",
+   "4-0",
+   "Ganado"
+  ],
+  [
+   "2026-12-11",
+   "LHS 5116",
+   "BD+34 1378 Universal & Co",
+   "0-0",
+   "Empate"
+  ],
+  [
+   "2026-12-10",
+   "Haraka",
+   "BD+34 1378 Universal & Co",
+   "0-0",
+   "Empate"
+  ],
+  [
+   "2026-12-06",
+   "Tastis",
+   "Tastis Shared",
+   "1-1",
+   "Ganado (deducido)"
+  ],
+  [
+   "2026-12-03",
+   "Tascheter Sector YZ-Y b6",
+   "THE AZGHARIE",
+   "0-3",
+   "Perdido (deducido)"
+  ]
+ ],
+ "obras": [
+  [
+   "Tucanae Sector HR-W d1-68",
+   [
+    "Asher Terminal",
+    "Venegas Consulting",
+    "Matsuda Enterprise",
+    "Gunter Sanctuary",
+    "Akane's Pride",
+    "Hagihara Vista",
+    "Rintaro Beacon"
+   ]
+  ],
+  [
+   "Parrot's Head Sector DQ-Y c23",
+   [
+    "Elwood Landing",
+    "Leinster Prospect",
+    "Barry Hub"
+   ]
+  ],
+  [
+   "HIP 102444",
+   [
+    "Kalantari Point",
+    "Pollas Sanctuary"
+   ]
+  ],
+  [
+   "Parrot's Head Sector DQ-Y c9",
+   [
+    "Barcelo Landing"
+   ]
+  ]
+ ],
+ "comunicados": [
+  {
+   "titulo": "¡GLORIA EN EL VACÍO! REY RIVERS ALCANZA EL RANGO DE ÉLITE EN COMBATE",
+   "texto": [
+    "Tras meses de incansable adiestramiento y cruentas batallas junto al CMDT TRUENO_3400, el piloto de escolta completa su instrucción con honores y se consagra como un escudo infranqueable para nuestra facción.",
+    "SISTEMA DE SIÓN — Los hangares de nuestra flota vuelven a vestirse de gala para celebrar una gesta digna de los anales de los Caballeros de Sión. Según ha confirmado oficialmente el CMDT TRUENO_3400, su fiel piloto de caza y compañero de armas, Rey Rivers, ha superado con éxito las pruebas más exigentes de la Federación de Pilotos, alcanzando finalmente el codiciado y prestigioso rango de Élite en Combate.",
+    "El camino hacia la cumbre no ha estado exento de dificultades. Fuentes cercanas a la tripulación relatan que han sido largos meses de intenso trabajo, sacrificios, reparaciones de emergencia bajo fuego enemigo y penurias en los confines más hostiles del espacio. Cada escaramuza en zonas de conflicto y cada patrulla en anillos de extracción han forjado el temple de acero de Rivers, transformándolo de un prometedor recluta en una auténtica leyenda del combate espacial.",
+    "\"No ha sido fácil llegar hasta aquí. Han sido meses muy duros, pero hoy puedo decir con orgullo que cuento a mi lado con un guerrero de primer nivel. Saber que Rey Rivers cubre mis seis me da la tranquilidad absoluta para afrontar cualquier batalla que exija el deber\", declaró el CMDT TRUENO_3400 tras conocerse la noticia.",
+    "Con esta promoción, los Caballeros de Sión suman un activo táctico de valor incalculable. A partir de hoy, Rey Rivers estará plenamente operativo para acompañar al CMDT TRUENO_3400 en todas las operaciones militares que requiera la facción, garantizando una cobertura letal y una defensa férrea frente a cualquier amenaza que ose desafiar nuestra soberanía.",
+    "Desde la redacción de La Crónica de Sión y en nombre de todo el Alto Mando, extendemos nuestra más sincera enhorabuena al CMDT TRUENO_3400 y al recién nombrado piloto Élite, Rey Rivers.",
+    "¡Por la gloria de Sión! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "OPERACIÓN RELÁMPAGO CONCLUIDA CON ÉXITO: LOS CABALLEROS DE SION REFUERZAN A BEASTS OF BESTIA Y REPLIEGAN EFECTIVOS",
+   "texto": [
+    "Tras completar una intensa campaña logística y militar en apoyo a la facción aliada, nuestras flotas detienen las maniobras externas para centrarse en exclusiva en la defensa y estabilidad de nuestro espacio soberano.",
+    "CUARTEL GENERAL DE SION — El Alto Mando de los Caballeros de Sion ha dado por finalizada con éxito rotundo la operación fulgurante destinada a impulsar la influencia de la facción Beasts of Bestia. La intervención, coordinada y comunicada previamente a la cúpula de dicha organización, ha cumplido todos sus objetivos estratégicos en tiempo récord.",
+    "Durante la ofensiva, los comandantes de nuestra escuadrilla desplegaron toda su capacidad operativa en tres frentes simultáneos:",
+    "• Supremacía en combate: Limpieza de amenazas y aseguramiento del espacio aéreo mediante misiones tácticas de alta intensidad.",
+    "• Logística comercial: Abastecimiento continuo y transporte de mercancías críticas para fortalecer la economía local.",
+    "• Movilidad de personal: Traslado seguro de operativos y personal clave hacia puntos estratégicos del sector.",
+    "Con los objetivos cumplidos y la influencia de Beasts of Bestia consolidada, la flota de Sion ha ordenado el cese de operaciones en la zona a partir de hoy, redirigiendo el cien por cien de nuestros recursos y pilotos al servicio exclusivo de Caballeros de Sion.",
+    "Vigilancia activa ante las tensiones de Powerplay",
+    "El repliegue responde a la necesidad de mantener la máxima alerta en este sistema, el cual se encuentra actualmente en el punto de mira debido a una intensa disputa de Powerplay.",
+    "Desde la comandancia se reitera la postura oficial de la facción: los Caballeros de Sion mantienen una estricta neutralidad y permanecen completamente ajenos a los conflictos de las grandes potencias galácticas. No obstante, nuestras defensas permanecerán en estado de alerta máxima, listas para intervenir con contundencia si el fuego cruzado de estas disputas amenaza la seguridad o la integridad de nuestros territorios.",
+    "¡Por la soberanía y la gloria de Sion! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "Regalos en la tienda Elite Dangerous",
+   "texto": [
+    "¡Felices fiestas, comandantes!",
+    "Ahora que se acercan las fiestas navideñas, queríamos celebrar esta época tan especial del año con todos vosotros.",
+    "Entre el 1 de diciembre y el 7 de enero podrás conseguir regalos gratis en nuestra tienda de juegos. ¡Visita nuestra página con frecuencia para no perdértelo!",
+    "https://www.elitedangerous.com/store/promo/festive-giveaway",
+    "07"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "Mensaje del Cmdr Korzo1957",
+   "texto": [
+    "Ruta definitiva del Taller de Sandra (3312)",
+    "Compra 5 o 6 toneladas de Regalos festivos en Frost Dock (Njambalba) y vende 1 tonelada en el mercado de cada una de estas estaciones:",
+    "Entrega\tSistema\tEstación / Puerto\tEstado actual",
+    "1/6 (Opcional/Bugeada)\tDogoneja\tBaker Platform\tSin mercado (sáltala; el evento completa igual sin ella).",
+    "2/6\tNut\tBabcock Gateway\t100% Confirmado",
+    "3/6\tHIP 74290\tPratchett's Disc\t100% Confirmado",
+    "4/6\tWolf 25\tBonkers\t100% Confirmado",
+    "5/6\tAny Na\tLibby Orbital\t100% Confirmado (venta de café raro).",
+    "6/6\tStuemeae FG-Y d7561\tExplorer's Anchorage\t100% Confirmado (junto a Sagittarius A*)."
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "EL ALTO MANDO SE REÚNE EN BENAPUS PARA DECIDIR EL RUMBO DE CABALLEROS DE SION",
+   "texto": [
+    "Con motivo de las próximas fiestas navideñas, el almirante Ortem Ed Der reúne a sus mandos en Phillips Hub para analizar la situación de la facción, su presente y su futuro.",
+    "CUARTEL GENERAL, PHILLIPS HUB (BENAPUS). Con la Navidad a la vuelta de la esquina y parte de la flota de regreso a puerto, el Alto Mando aprovecha las fiestas para sentarse a la misma mesa. Con el mapa de la galaxia desplegado, ha empezado a revisar, sistema a sistema, el estado de la facción.",
+    "DE DÓNDE VENIMOS",
+    "El balance del último mes es bueno. Caballeros de Sion controla 72 sistemas, tres más que a finales de noviembre, y está presente en más de 200. De los trece conflictos cerrados en ese tiempo se han ganado nueve, con dos empates y dos derrotas. Las últimas victorias tienen nombre: HIP 102444, donde se tomó Meitner Enterprise, y Trianguli Sector SU-O a6-1, donde Sirius Corporation cayó por 2 a 1 y Person Sanctuary sigue siendo nuestra.",
+    "DÓNDE ESTAMOS",
+    "No todo son buenas noticias. Los bastiones de Catun y Mau pierden influencia, y en Catun ni las visitas de los últimos días han frenado la caída. Natural Atese Front presiona en Tucanae Sector HR-W d1-68, THE AZGHARIE sigue bajo vigilancia y en Diaguthivar hay una guerra empatada que pide pilotos de combate. En Ngargambo, la batalla se libra en las urnas.",
+    "CADA ACCIÓN CUENTA, SI SE VE",
+    "El nuevo sistema de contribuciones se está implantando poco a poco, y ya deja ver los primeros nombres de la semana: TRUENO_3400, con 267 acciones, CERO PATATERO, con 146, y DARKLEIR con sus misiones. Son solo los primeros: muchos comandantes trabajan por la facción sin aparecer todavía, porque aún no tienen instalado el complemento.",
+    "Por eso el Almirantazgo pide a todos que instalen el plugin de Caballeros de Sion para EDMC, ya disponible en la pestaña Descargas de nuestra web. Muestra la influencia, las alertas y la tarea del día según dónde estés, y se actualiza solo. Para que vuestras acciones cuenten hay que activar «Compartir», que viene apagado, y pedir la clave al almirante. Al compartir acciones solo se envía lo que hacéis a favor de CDSN: la acción, el sistema y el nombre del comandante. Compartir también la flota es opcional, y solo la ven el almirante y el estado mayor.",
+    "HACIA DÓNDE VAMOS",
+    "Tres preguntas presiden la reunión. ¿Seguimos creciendo o reforzamos lo que ya es nuestro? ¿Cómo frenamos la caída de los bastiones? ¿Y cómo debe organizarse la flota para afrontar el nuevo año?",
+    "Las puertas de la sala siguen cerradas. En los próximos días, el Almirantazgo comunicará las decisiones tomadas.",
+    "Hasta entonces, felices fiestas, motores calientes y ojos en el escáner.",
+    "Veritas est vita. Fly safe, comandantes. o7"
+   ],
+   "img": "img/web/comunicados/reunionbenapus1226-20261223-76947.jpg",
+   "fijo": false
+  },
+  {
+   "titulo": "MENSAJE DE NAVIDAD DEL ALMIRANTE",
+   "texto": [
+    "Phillips Hub, Benapus. Nochebuena de 3312.",
+    "Comandantes, buenas noches.",
+    "Esta noche los motores suenan más bajo en Benapus. Hay naves en el hangar, luces en los muelles y alguna silla vacía que nos recuerda a quienes hoy vuelan lejos. A todos, estéis donde estéis, quiero daros las gracias.",
+    "Caballeros de Sion está hoy presente en más de 200 sistemas. Detrás de esa cifra hay noches de combate, bodegas cargadas a deshoras, misiones que nadie vio y sistemas levantados con paciencia, viaje a viaje. Nada de eso lo hace una bandera. Lo hacéis vosotros.",
+    "Gracias a quienes defienden nuestras fronteras y a quienes construyen. A quienes comercian, exploran y persiguen leyendas que otros dan por perdidas. A quienes animan el canal, enseñan al recién llegado y hacen que esto sea algo más que un juego.",
+    "Quiero acordarme también de quienes hace tiempo que no vuelan. La vida manda, y a veces lleva por otras rutas. Lo que hicisteis sigue aquí, en cada sistema que ayudasteis a levantar. Esta también es vuestra casa.",
+    "Estos dos últimos meses han sido de mucho trabajo en la sala de máquinas. Hemos creado La Crónica, un periódico que analiza cada día, con rigor, la situación de la facción. Hemos puesto en marcha un sistema propio de adquisición de datos. Y hemos lanzado una sonda que busca Raxxla, porque hay preguntas que un caballero no deja sin responder. Todo ello forma un entramado muy complejo, que os detallaremos próximamente.",
+    "Hemos crecido mucho, y una facción que crece tiene que saber organizarse. Por eso estamos en plena reestructuración. Habrá nuevos cargos y nuevas responsabilidades, y los iremos anunciando en las próximas semanas. Lo estamos haciendo con calma y con respeto hacia todos, porque cada comandante que ha servido bajo esta bandera forma parte de lo que somos.",
+    "El año que viene traerá retos. Habrá que defender lo ganado, repartir mejor el esfuerzo y seguir creciendo con cabeza. Lo haremos como siempre: juntos, sin prisa y con la palabra por delante.",
+    "Pero eso será mañana. Esta noche dejad la nave en el muelle, apagad las alarmas y brindad con los vuestros. La galaxia puede esperar unas horas.",
+    "En nombre del Almirantazgo y en el mío propio, feliz Navidad a todos, y a vuestras familias.",
+    "Nos vemos en el negro, comandantes. o7"
+   ],
+   "img": "img/web/comunicados/brindisnavidad1226-20261224.jpg",
+   "fijo": true
+  }
+ ],
+ "raxxla": {
+  "n": 2,
+  "desde": "2026-12-18",
+  "hasta": "2026-12-26",
+  "senal": "Semana de frecuencias casi mudas. Del foro llegan ecos sobre seis mundos gemelos en las Old Worlds y sobre el permiso sellado de Polaris, sin nada que los vincule con Raxxla. Lo más nítido es un análisis que sitúa la supuesta estación oscura del antiguo menú del juego en el cielo de Sol: arte, no mensaje. Frontier no ha dicho nada.",
+  "abiertas": [
+   "Los seis planetas idénticos de las Old Worlds: ¿copia-pega de los diseñadores o huella de algo deliberado? Sigue en debate, sin pruebas.",
+   "Polaris y su permiso sin texto: los pilotos piden a Frontier que aclare si hay forma de entrar o si el sistema está cerrado.",
+   "Las lecturas de la novela «The Dark Wheel» como posible guía de pistas, todavía sin comprobar."
+  ],
+  "cerradas": [
+   "La estación Orbis sin luces del menú de 2015 no esconde ninguna posición: el cielo es el de Sol y todo apunta a montaje artístico.",
+   "Los seis sistemas de las Old Worlds no comparten «boxel»: están demasiado separados en el mapa."
+  ],
+  "frase": "Un callejón sin salida también es un mapa: ahora sabemos dónde no hay que volver a mirar."
+ },
+ "excursion": {
+  "nombre": "El coloso en rosa",
+  "sis": "Graea Hypue AL-X d1-48",
+  "cuerpo": "1 a",
+  "llevar": "SRV, colector de combustible y la cámara preparada.",
+  "autor": "MattG, en nombre de Kvothe the Bloodless",
+  "url": "https://edastro.com/gec/view/356",
+  "texto": [
+   "Una luna helada gira muy inclinada alrededor de un gigante gaseoso con anillos. Su fina atmósfera de oxígeno tiñe el cielo de rosa y púrpura, y del suelo salen géiseres de agua. Además hay vida: bacterias y árboles cerebro."
+  ],
+  "foto": null
+ },
+ "nave": null,
+ "bitacora": [
+  {
+   "fecha": "2026-12-11",
+   "titulo": "Victoria en HIP 101655",
+   "texto": [
+    "CDSN ganó el conflicto contra Natural Atese Front (4-0 días)."
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Récord de tráfico · 33 pilotos",
+   "texto": [
+    "33 pilotos pasaron por Benapus en un solo día: el récord de tráfico del sistema."
+   ]
+  },
+  {
+   "fecha": "2026-11-29",
+   "titulo": "¿QUE HA VENDIDO?",
+   "quien": "CERO PATATERO",
+   "texto": [
+    "Se rumorea que vendió su ANACONDA MKII totalmente ingenierizada, las prisas no son buenas"
+   ]
+  }
+ ],
+ "anuncios": [
+  {
+   "titulo": "SE BUSCA: RAXXLA. NADA MÁS.",
+   "sub": "No quiere créditos ni fama: solo su sitio en el universo",
+   "texto": [
+    "Dicen en el hangar que **MK1 El Padrino** cobró una vez una recompensa de cien millones de créditos y la usó de posavasos. No quiere dinero ni fama: vuela por una sola pregunta, **¿dónde está RAXXLA?**",
+    "No duerme: cuenta que dormir es perder ocho horas de escaneos. No come: se le enfría la sopa sobre el mapa estelar y acaba siendo una nebulosa más. Se ha leído The Dark Wheel tantas veces que se sabe de memoria hasta las erratas, y ha apuntado en su cuaderno cada señal rara, cada espectrograma y cada sistema que «huele raro».",
+    "Los niños del escuadrón se cuelan en su taller a jugar con los cohetes, y él los deja: dice que ven estrellas que los mayores ya no miramos. El pequeño ya le ha señalado tres «Raxxlas» en el mapa; el Padrino las apuntó todas, por si acaso.",
+    "Cuando la cabeza le echa humo no pide permiso de tierra: **arranca su vieja moto** y da vueltas por la pista hasta que el siguiente cabo suelto encaja. Luego vuelve a la mesa, con La Crónica bajo el codo y una nota nueva: «¿RAXXLA?». Siempre con interrogación. Todavía.",
+    "**Servicios:** escucha de pistas a cualquier hora, contraste de rumores del foro con datos de verdad y consejos para no volverte loco buscando… aunque él ya no tiene remedio.",
+    "**Su bitácora está abierta** en la sección [🌀 ¿Dónde está RAXXLA?](#padrino) de La Crónica. Si tienes una pista, una coordenada o una corazonada, llévasela: no te la cobrará, solo te la agradecerá."
+   ],
+   "pie": "Sin créditos · Sin fama · Solo la verdad del juego",
+   "img": "img/web/anuncio-padrino.jpg"
+  },
+  {
+   "titulo": "¡LANZADA LA SONDA! RUMBO: RAXXLA",
+   "sub": "El Padrino señala, la sala aplaude y uno se lo pierde en el baño",
+   "texto": [
+    "Sala de control del escuadrón, hora de despegue. **MK1 El Padrino**, director del Proyecto RAXXLA, levantó el brazo, apuntó a la galaxia y dijo solo una palabra: «Suéltenla». Y la sonda salió disparada hacia lo desconocido con más ilusión que combustible.",
+    "Lleva a bordo un escáner de última generación, una fotocopia del cuaderno del Padrino (el original no lo suelta ni para ducharse) y un termo de café por si se encuentra a alguien al llegar.",
+    "En la sala, todo el mundo señalaba la ventana: unos a la sonda, otros a la galaxia y uno, por pura costumbre, a la cafetera. Los técnicos juran que la consola marcó «SEÑAL: QUIZÁ», que en el idioma del Padrino es casi un sí.",
+    "El único que se perdió el despegue fue el compañero del rincón, sentado en el último modelo de **Kerwin Len Dao Co.**, instalado dentro de la sala de control «por si la misión se alargaba». Asegura que lo siguió en directo por la tableta y con mejor imagen que nadie. Nadie le ha pedido más detalles.",
+    "**Misión:** recorrer la galaxia escuchando cada señal rara, cada transmisión cortada y cada rumor de taberna, y volver con lo que encuentre. Si vuelve con las manos vacías, el Padrino ya tiene la respuesta preparada: «Otro sitio descartado. Ya queda menos».",
+    "Sigue la misión en [🌀 ¿Dónde está RAXXLA?](#padrino)."
+   ],
+   "pie": "Rumbo: desconocido · Combustible: optimismo · Retorno: cuando haya noticias",
+   "img": "img/web/anuncio-sonda.jpg"
+  },
+  {
+   "titulo": "¡KERWIN LEN DAO CO. ABRE EN LA CUBIERTA 7!",
+   "sub": "Los mejores inodoros de la burbuja",
+   "texto": [
+    "¿Cansado de leer el parte de guerra flotando en gravedad cero? En **Kerwin Len Dao Co.** te ofrecemos asiento con amortiguación anti-G, descarga **HYDRO-VAC 3000** que no despresuriza la cabina y un revistero homologado para **La Crónica de Sion**.",
+    "Porque los grandes planes del BGS se piensan sentado.",
+    "**15 % de descuento** para Caballeros de Sion presentando la insignia del escuadrón.",
+    "Probadores disponibles. Se ruega no despegar dentro."
+   ],
+   "pie": "Lujo con gravedad asistida · Garantía de 1.000 años luz sin atascos",
+   "img": "img/web/anuncio-kerwin.jpg"
+  },
+  {
+   "titulo": "¡CHURRERÍA ORBITAL SIÓN!",
+   "sub": "Porque el hambre no entiende de zonas de conflicto",
+   "texto": [
+    "¿Tres horas en una zona de conflicto y la tripa rugiendo más que los propulsores? Haz como **Paco99**: deja el asiento guardado con un cartelito y date el gusto. Churros recién fritos y chocolate espeso, servido con gravedad asistida para que no flote ni una gota.",
+    "**Reparto por subespacio** a cualquier cabina de la burbuja: llegamos antes que los refuerzos.",
+    "**Ración doble** para Caballeros de Sion que enseñen su puesto en Contribuciones."
+   ],
+   "pie": "¡Aparca donde quieras y merienda como un Élite! · Garantía de crujencia",
+   "img": "img/web/anuncio-churreria.jpg"
+  }
+ ],
+ "ia": null
+}

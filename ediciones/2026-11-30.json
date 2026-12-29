@@ -1,0 +1,212 @@
+{
+ "id": "2026-11-30",
+ "tipo": "A",
+ "fecha": "2026-11-30",
+ "anio": 1,
+ "numero": 4,
+ "giro": 3,
+ "parte": {
+  "titular": "Día decisivo en [[Lan Caihe]] y elección empatada en [[Parrot's Head Sector DQ-Y c9]], con [[Burr]] en hueco",
+  "entradilla": "El parte de las 15:12 pedía subir influencia en cinco sistemas y ninguna cifra se ha movido desde entonces, así que lo pedido aún no ha servido; sin visitas en [[Lan Caihe]], ese sistema no tiene datos recientes. Antes del tick de las 22:32 (quedan unos 70 minutos) tenemos el día decisivo de la guerra en [[Lan Caihe]] y la elección en [[Parrot's Head Sector DQ-Y c9]], empatada con The Fatherhood (45,5 % cada uno, 1-0 a nuestro favor).",
+  "puntos": [
+   {
+    "titulo": "Guerra decisiva en Lan Caihe (histórico)",
+    "texto": "Día 7/7, 0-0 y en juego Bierce Installation: ganar es victoria, perder derrota y sin resultado empate. Los datos del sistema son de hace 6 días, así que no sabemos su estado real hoy; hace falta que alguien pase con EDMC antes del tick. Las cifras de influencia también son de hace 6 días: Lan Caihe Crimson Creative & Co aparece en 13,7 %, igualado con nosotros."
+   },
+   {
+    "titulo": "Elección en Parrot's Head Sector DQ-Y c9 (CMDR KORZO1957)",
+    "texto": "Vamos 1-0 con día 4/7 pendiente y necesitamos 4 días ganados, así que faltan 3. The Fatherhood pasó de 39,0 a 45,5 % en el último tick y nuestra influencia bajó de 50,2 a 45,5 %. Es elección, así que sin violencia: misiones, comercio y datos de exploración. Avisar a KORZO1957."
+   },
+   {
+    "titulo": "Hueco en Burr (bastión nivel 1 e histórico) y operación propia",
+    "texto": "Beasts of Bestia está en retirada y su influencia cae (18,2 → 16,5 → 14,7 %). La operación propia de CDSN, que es subirla para que no salga, de momento no está saliendo bien: Beasts sigue bajando, aunque nuestra influencia subió a 40,4 % (+4,4). Operación hasta el 30/11. Si Beasts sale, 8 facciones en expansión pueden entrar, y la más cercana está a 5,4 al."
+   },
+   {
+    "titulo": "Ndabangluya (bastión nivel 1): bajada de 6,2",
+    "texto": "Bajamos de 56,7 a 50,5 % en un día. No hay conflicto y seguimos muy por delante de Sirius Special Forces (19,7 %), pero la facción local de Ndabangluya subió de 5,0 a 11,7 % en cinco lecturas. Es la prioridad de la lista."
+   },
+   {
+    "titulo": "Vigilancia: Yin Sector WO-A b1, Wolf 280 y HIP 31451",
+    "texto": "En Yin Sector WO-A b1 hay posible ataque de LP 254-40 Co (44,7 %): 10 pilotos hoy y −1,5 en nuestra influencia, sin conflicto abierto, pero THE AZGHARIE (9,3 %) está a unos 4 puntos de nosotros (13,3 %). En Wolf 280, la última lectura (de hace 9 días) daba 4,1 puntos de ventaja sobre Nagii Union; no sabemos cómo está hoy, así que hay que pasar con EDMC. En HIP 31451 la ventaja baja de −24,6 sobre Atese Industries no es peligro inmediato porque no hay conflicto, y nuestra influencia subió de 30,6 a 33,4 % en el último tick."
+   }
+  ],
+  "hacer": [
+   "[[Ndabangluya]] · misiones de CDSN, comercio con beneficio y datos de exploración para recuperar los 6,2 puntos perdidos en un día · bastión nivel 1, tarea obligatoria",
+   "[[HIP 31451]] · misiones de CDSN, comercio con beneficio y datos de exploración para subir influencia; hoy hay 6 pilotos (media 1,7) · bastión nivel 2, avisar a KASH VEGA",
+   "[[Hyades Sector SU-N b7-5]] y [[Hyades Sector DB-X d1-112]] · mantener la influencia de CDSN alta para que la facción que entre lo haga lo más baja posible; hay expansión enemiga en ambos (en el segundo, Anti Xeno Initiative), y en [[Hyades Sector DB-X d1-112]] Bundhar Group sube y está a unos 5 puntos · avisar a ORTEM ED DER por [[Hyades Sector SU-N b7-5]]",
+   "[[Lan Caihe]] · combate en zona de conflicto a favor de CDSN para el día decisivo; antes del tick de las 22:32 que alguien pase con EDMC para confirmar el estado, porque los datos son de hace 6 días · histórico",
+   "[[Yin Sector WO-A b1]] · comercio con beneficio (Kimura City compra Monazite 211049, Rhodplumsite 170937 y Void Opals 149164), misiones de CDSN y datos de exploración para ganar margen frente a THE AZGHARIE (9,3 %), que está a unos 4 puntos de nosotros, tras el posible ataque de LP 254-40 Co"
+  ],
+  "oportunidad": "En [[Parrot's Head Sector DQ-Y c9]] Trujillo Enterprise compra Monazite (234302), Alexandrite (224155) y Musgravite (205433): vender ahí da beneficio y ayuda directamente a ganar los días que faltan frente a The Fatherhood.",
+  "riesgo": "alto",
+  "edicion": "PM",
+  "numero": 6,
+  "ctrl": 69,
+  "publicar_t": 1795983804
+ },
+ "hora": "21:23",
+ "diaParte": "2026-11-29",
+ "dibujo": "bandera",
+ "pie": "La bandera de la facción, sobre el cañón.",
+ "cierre": [
+  {
+   "hora": "00:51",
+   "titulo": "Posible ataque en HIP 101655",
+   "texto": "Posible ataque en HIP 101655: 16 pilotos hoy (media 5,1) y la influencia baja 5,6 puntos (57,5 %) · sube Natural Atese Front (+6,9)."
+  },
+  {
+   "hora": "22:54",
+   "titulo": "Día decisivo en Tascheter Sector YZ-Y b6",
+   "texto": "Tascheter Sector YZ-Y b6: día decisivo contra THE AZGHARIE · día 4/7 (aprox.) · 0-3 · GANAR = sigue · PERDER = derrota · en juego: Warhol Sanctuary."
+  }
+ ],
+ "influencia": {
+  "hora": "21:00",
+  "dia": {
+   "suben": [
+    [
+     "Burr",
+     "+4,4"
+    ],
+    [
+     "Swoilz HE-D c1-13",
+     "+2,3"
+    ],
+    [
+     "Hyades Sector UF-M b8-2",
+     "+1,4"
+    ]
+   ],
+   "bajan": [
+    [
+     "Ndabangluya",
+     "−6,2"
+    ],
+    [
+     "Parrot's Head Sector DQ-Y c9",
+     "−4,8"
+    ],
+    [
+     "Eurus",
+     "−2,0"
+    ]
+   ]
+  },
+  "semana": {
+   "suben": [],
+   "bajan": []
+  },
+  "conflictos": [
+   [
+    "Tascheter Sector ZZ-Y b1",
+    "Guerra pendiente contra Edenses Comms Incorporated"
+   ],
+   [
+    "Parrot's Head Sector DQ-Y c9",
+    "Elecciones contra The Fatherhood, día 4/7, 1-0"
+   ],
+   [
+    "Lan Caihe",
+    "Guerra contra Lan Caihe Crimson Creative & Co, día 7/7, 0-0"
+   ],
+   [
+    "Tastis",
+    "Elecciones contra Tastis Shared, día 4/7, 0-0"
+   ]
+  ]
+ },
+ "conflictos": [
+  [
+   "Parrot's Head Sector DQ-Y c9",
+   "Elecciones contra The Fatherhood · día ≥4/7 · 1-0"
+  ],
+  [
+   "Tascheter Sector YZ-Y b6",
+   "Elecciones contra THE AZGHARIE · día ≥4/7 · 0-3 · ganar = sigue · perder = derrota"
+  ],
+  [
+   "Lan Caihe",
+   "Guerra contra Lan Caihe Crimson Creative & Co · día ≥7/7 · 0-0 · ganar = victoria · perder = derrota · sin resultado = empate"
+  ],
+  [
+   "Tastis",
+   "Elecciones contra Tastis Shared · día ≥4/7 · 0-0"
+  ]
+ ],
+ "resultados": [
+  [
+   "2026-11-24",
+   "Hyades Sector AC-K b9-6",
+   "Astrobiology Research Cooperative",
+   "0-1",
+   "Perdido"
+  ],
+  [
+   "2026-11-23",
+   "Hyades Sector DB-X d1-112",
+   "Bundhar Group",
+   "4-0",
+   "Ganado"
+  ]
+ ],
+ "obras": [
+  [
+   "Swoilz HE-D c1-13",
+   [
+    "Vergara Point",
+    "Litke Relay",
+    "Truman Depot",
+    "Lasswitz Point"
+   ]
+  ]
+ ],
+ "comunicados": [
+  {
+   "titulo": "¡GLORIA EN EL VACÍO! REY RIVERS ALCANZA EL RANGO DE ÉLITE EN COMBATE",
+   "texto": [
+    "Tras meses de incansable adiestramiento y cruentas batallas junto al CMDT TRUENO_3400, el piloto de escolta completa su instrucción con honores y se consagra como un escudo infranqueable para nuestra facción.",
+    "SISTEMA DE SIÓN — Los hangares de nuestra flota vuelven a vestirse de gala para celebrar una gesta digna de los anales de los Caballeros de Sión. Según ha confirmado oficialmente el CMDT TRUENO_3400, su fiel piloto de caza y compañero de armas, Rey Rivers, ha superado con éxito las pruebas más exigentes de la Federación de Pilotos, alcanzando finalmente el codiciado y prestigioso rango de Élite en Combate.",
+    "El camino hacia la cumbre no ha estado exento de dificultades. Fuentes cercanas a la tripulación relatan que han sido largos meses de intenso trabajo, sacrificios, reparaciones de emergencia bajo fuego enemigo y penurias en los confines más hostiles del espacio. Cada escaramuza en zonas de conflicto y cada patrulla en anillos de extracción han forjado el temple de acero de Rivers, transformándolo de un prometedor recluta en una auténtica leyenda del combate espacial.",
+    "\"No ha sido fácil llegar hasta aquí. Han sido meses muy duros, pero hoy puedo decir con orgullo que cuento a mi lado con un guerrero de primer nivel. Saber que Rey Rivers cubre mis seis me da la tranquilidad absoluta para afrontar cualquier batalla que exija el deber\", declaró el CMDT TRUENO_3400 tras conocerse la noticia.",
+    "Con esta promoción, los Caballeros de Sión suman un activo táctico de valor incalculable. A partir de hoy, Rey Rivers estará plenamente operativo para acompañar al CMDT TRUENO_3400 en todas las operaciones militares que requiera la facción, garantizando una cobertura letal y una defensa férrea frente a cualquier amenaza que ose desafiar nuestra soberanía.",
+    "Desde la redacción de La Crónica de Sión y en nombre de todo el Alto Mando, extendemos nuestra más sincera enhorabuena al CMDT TRUENO_3400 y al recién nombrado piloto Élite, Rey Rivers.",
+    "¡Por la gloria de Sión! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "OPERACIÓN RELÁMPAGO CONCLUIDA CON ÉXITO: LOS CABALLEROS DE SION REFUERZAN A BEASTS OF BESTIA Y REPLIEGAN EFECTIVOS",
+   "texto": [
+    "Tras completar una intensa campaña logística y militar en apoyo a la facción aliada, nuestras flotas detienen las maniobras externas para centrarse en exclusiva en la defensa y estabilidad de nuestro espacio soberano.",
+    "CUARTEL GENERAL DE SION — El Alto Mando de los Caballeros de Sion ha dado por finalizada con éxito rotundo la operación fulgurante destinada a impulsar la influencia de la facción Beasts of Bestia. La intervención, coordinada y comunicada previamente a la cúpula de dicha organización, ha cumplido todos sus objetivos estratégicos en tiempo récord.",
+    "Durante la ofensiva, los comandantes de nuestra escuadrilla desplegaron toda su capacidad operativa en tres frentes simultáneos:",
+    "• Supremacía en combate: Limpieza de amenazas y aseguramiento del espacio aéreo mediante misiones tácticas de alta intensidad.",
+    "• Logística comercial: Abastecimiento continuo y transporte de mercancías críticas para fortalecer la economía local.",
+    "• Movilidad de personal: Traslado seguro de operativos y personal clave hacia puntos estratégicos del sector.",
+    "Con los objetivos cumplidos y la influencia de Beasts of Bestia consolidada, la flota de Sion ha ordenado el cese de operaciones en la zona a partir de hoy, redirigiendo el cien por cien de nuestros recursos y pilotos al servicio exclusivo de Caballeros de Sion.",
+    "Vigilancia activa ante las tensiones de Powerplay",
+    "El repliegue responde a la necesidad de mantener la máxima alerta en este sistema, el cual se encuentra actualmente en el punto de mira debido a una intensa disputa de Powerplay.",
+    "Desde la comandancia se reitera la postura oficial de la facción: los Caballeros de Sion mantienen una estricta neutralidad y permanecen completamente ajenos a los conflictos de las grandes potencias galácticas. No obstante, nuestras defensas permanecerán en estado de alerta máxima, listas para intervenir con contundencia si el fuego cruzado de estas disputas amenaza la seguridad o la integridad de nuestros territorios.",
+    "¡Por la soberanía y la gloria de Sion! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  }
+ ],
+ "raxxla": null,
+ "excursion": null,
+ "nave": null,
+ "bitacora": [
+  {
+   "fecha": "2026-11-29",
+   "titulo": "¿QUE HA VENDIDO?",
+   "quien": "CERO PATATERO",
+   "texto": [
+    "Se rumorea que vendió su ANACONDA MKII totalmente ingenierizada, las prisas no son buenas"
+   ]
+  }
+ ],
+ "anuncios": [],
+ "ia": null
+}

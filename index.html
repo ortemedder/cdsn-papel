@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Crónica de Sion, en papel</title>
+<meta name="description" content="El periódico de Caballeros de Sion, escuadrón de Elite Dangerous, para leer, imprimir y guardar en PDF.">
+<link rel="icon" href="img/icono.png">
+<link rel="stylesheet" href="papel.css">
+</head>
+<body>
+<nav id="barra" aria-label="Edición">
+<button id="bAnt" aria-label="Edición anterior" disabled>‹</button><b id="num">La Crónica de Sion</b><button id="bSig" aria-label="Edición siguiente" disabled>›</button>
+<button id="bHem">Hemeroteca</button><button id="bVista">Leer</button><button id="bImp" class="pral">Imprimir o PDF</button>
+</nav>
+<p id="aviso" hidden></p>
+<main><div id="hojas"></div><article id="lectura"></article></main>
+<dialog id="hem" aria-labelledby="hemT"><button id="hemX">Cerrar</button><h2 id="hemT">Hemeroteca</h2><div id="hemL"></div></dialog>
+<script src="papel.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

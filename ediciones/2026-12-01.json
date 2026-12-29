@@ -1,0 +1,207 @@
+{
+ "id": "2026-12-01",
+ "tipo": "A",
+ "fecha": "2026-12-01",
+ "anio": 1,
+ "numero": 5,
+ "giro": 4,
+ "parte": {
+  "titular": "Día decisivo en [[Tascheter Sector YZ-Y b6]] con 0-3 y [[HIP 101655]] en caída: aquí se juega esta semana",
+  "entradilla": "El seguimiento de las 13:55 no ha dado resultado: [[HIP 101655]] bajó de 57,5 % a 50,4 % pese a dos visitas, y [[Tascheter Sector YZ-Y b6]] no se ha movido (25,6 %) con ocho. Hoy el peligro está en [[Tascheter Sector YZ-Y b6]], que va 0-3 en elecciones y empatada con THE AZGHARIE, y en [[HIP 101655]], donde Natural Atese Front ya está a 14,6 puntos y sube casi 7 por tick.",
+  "puntos": [
+   {
+    "titulo": "[[Tascheter Sector YZ-Y b6]]: el día decisivo decide el sistema",
+    "texto": "La elección contra THE AZGHARIE va 0-3 y estamos empatados al 25,6 %. Según el escucha, estamos en el día decisivo (aprox. día 5 de 7). Si lo perdemos, es derrota; si lo ganamos, seguimos. Solo cuenta lo que se haga sin violencia: misiones, comercio con beneficio y datos de exploración en estaciones de CDSN. Quedan unas 22 horas para el tick del 01/12 18:24, que es cuando se verá el resultado."
+   },
+   {
+    "titulo": "[[HIP 101655]]: la facción de al lado se acerca",
+    "texto": "La influencia de CDSN bajó a 50,4 % (-7,2 en un tick) y la ventaja cayó a 14,6 puntos. Natural Atese Front está en 35,7 % y sube 6,9. Hubo posible ataque con 16 pilotos (media 5,1). Si la diferencia baja de 5 puntos, empieza un conflicto. A este ritmo, eso podría pasar en dos ticks. Hay que subir ya con misiones, comercio y exploración. Si el próximo tick sigue igual, cambiamos de método."
+   },
+   {
+    "titulo": "Buenas noticias en [[Parrot's Head Sector DQ-Y c9]] y datos viejos en [[Lan Caihe]]",
+    "texto": "[[Parrot's Head Sector DQ-Y c9]] (sistema de KORZO1957) va 3-0 en la elección contra The Fatherhood y está en el día 5 de 7 aprox.: ganar aquí es victoria. En cambio, [[Lan Caihe]] aparece en guerra con día decisivo, pero sus datos son de hace 7 días. No sabemos cómo está, así que hace falta que alguien pase con EDMC antes de sacar conclusiones."
+   },
+   {
+    "titulo": "[[Burr]]: hueco en un bastión histórico de nivel 1",
+    "texto": "Beasts of Bestia (Beasts of Bestia) se retira de [[Burr]], lo que deja un hueco en un bastión histórico de nivel 1. Hay 8 facciones en expansión; la más cercana es THE AZGHARIE, a 5,4 al. Esto es una operación nuestra: subimos la influencia de Beasts para que no se retire. Está terminada y ahora esperamos a que salga de la retirada. Nuestra influencia es 40,4 %, con 25,4 de ventaja. Lo que nos toca es mantenerla alta para que quien entre lo haga lo más baja posible."
+   },
+   {
+    "titulo": "[[Ndabangluya]]: bajada grande en un bastión de nivel 1",
+    "texto": "[[Ndabangluya]] bajó de 56,7 % a 50,5 % en el último tick (-6,2), la mayor caída de nuestros bastiones. Seguimos 30,8 puntos por encima de la siguiente facción (Corporate, 19,7 %, en expansión), así que no hay conflicto. No es un peligro inmediato, pero es un bastión que cuidamos especialmente: cualquier bajada en él va primero."
+   }
+  ],
+  "hacer": [
+   "[[Hyades Sector DB-X d1-112]] · mantener la influencia de CDSN alta para que la facción que entre lo haga lo más baja posible · EXPANSIÓN ENEMIGA: Anti Xeno Initiative desde Hyades Sector SZ-N b7-0 (8,7 al) y 17 más · ◇ bastión",
+   "[[HIP 101655]] · subir influencia: misiones de CDSN, comercio con beneficio y datos de exploración · POSIBLE ATAQUE: 16 pilotos ayer (media 5,1) y la influencia baja 7,2 puntos · resistencia media · avisar a CERO PATATERO",
+   "[[Lan Caihe]] · zonas de conflicto y misiones de combate a favor de CDSN · DÍA DECISIVO: Guerra contra Lan Caihe Crimson Creative & Co · día ≥7/7 · 0-0 · ganar = victoria · perder = derrota · sin resultado = empate",
+   "[[Tascheter Sector YZ-Y b6]] · misiones, comercio con beneficio y datos de exploración en estaciones de CDSN (sin violencia) · DÍA DECISIVO: Elecciones contra THE AZGHARIE · día ≥5/7 · 0-3 · ganar = sigue · perder = derrota",
+   "[[Yin Sector WO-A b1]] · subir influencia: misiones de CDSN, comercio con beneficio y datos de exploración · POSIBLE ATAQUE: 10 pilotos ayer (media 1,9) y la influencia baja 1,5 puntos · resistencia media",
+   "[[Ndabangluya]] · misiones de CDSN, comercio con beneficio y datos de exploración · bastión nivel 1 que bajó 6,2 en el tick hasta 50,5 %; la siguiente facción (Corporate, en expansión) está en 19,7 %",
+   "[[Benapus]] · pasar con EDMC encendido (saltar y atracar) · bastión nivel 1 sin datos desde hace 4 días; no sabemos cómo está",
+   "[[Mau]] · pasar con EDMC encendido (saltar y atracar) · bastión nivel 1 sin datos desde hace 4 días; no sabemos cómo está",
+   "[[HIP 31451]] · misiones de CDSN, comercio con beneficio y datos de exploración · bastión nivel 2 con actividad inusual (6 pilotos ayer, media 1,7) · avisar a KASH VEGA",
+   "[[Hyades Sector SU-N b7-5]] · mantener la influencia de CDSN alta (54,4 %) para que quien entre lo haga lo más baja posible · expansión de Beasts of Bestia desde Fimbulwinter a 10,9 al y 32 más · bastión nivel 2 · avisar a ORTEM ED DER"
+  ],
+  "oportunidad": "[[Hyades Sector DB-X d1-112]]: minar painita en el anillo 2 A (metálico, virgen, láser). Es un ⭐ punto de minería con hotspot de painita ×5 y solape doble. Vende en una estación de CDSN de allí, mirando la demanda (no vendas más del 5 % de lo que pide) para subir la influencia de este bastión de nivel 2, que está en 15,5 % con expansión enemiga en camino.",
+  "riesgo": "alto",
+  "edicion": "PM",
+  "numero": 8,
+  "ctrl": 69,
+  "publicar_t": 1796067604
+ },
+ "hora": "20:40",
+ "diaParte": "2026-11-30",
+ "dibujo": "piloto",
+ "pie": "Un piloto, pendiente de las alertas.",
+ "cierre": [],
+ "influencia": {
+  "hora": "21:00",
+  "dia": {
+   "suben": [
+    [
+     "Burr",
+     "+2,9"
+    ],
+    [
+     "Swoilz HE-D c1-13",
+     "+2,3"
+    ],
+    [
+     "Tascheter Sector YZ-Y b6",
+     "+1,7"
+    ]
+   ],
+   "bajan": [
+    [
+     "HIP 101655",
+     "−7,2"
+    ],
+    [
+     "Parrot's Head Sector DQ-Y c9",
+     "−4,8"
+    ],
+    [
+     "Col 285 Sector PL-I b11-5",
+     "−3,9"
+    ]
+   ]
+  },
+  "semana": {
+   "suben": [],
+   "bajan": []
+  },
+  "conflictos": [
+   [
+    "Tascheter Sector ZZ-Y b1",
+    "Guerra pendiente contra Edenses Comms Incorporated"
+   ],
+   [
+    "Tascheter Sector YZ-Y b6",
+    "Elecciones contra THE AZGHARIE, día 5/7, 0-3"
+   ],
+   [
+    "Parrot's Head Sector DQ-Y c9",
+    "Elecciones contra The Fatherhood, día 5/7, 3-0"
+   ],
+   [
+    "Lan Caihe",
+    "Guerra contra Lan Caihe Crimson Creative & Co, día 7/7, 0-0"
+   ],
+   [
+    "Tastis",
+    "Elecciones contra Tastis Shared, día 5/7, 0-0"
+   ]
+  ]
+ },
+ "conflictos": [
+  [
+   "Parrot's Head Sector DQ-Y c9",
+   "Elecciones contra The Fatherhood · día ≥5/7 · 3-0 · ganar = victoria · perder = sigue"
+  ],
+  [
+   "Tascheter Sector YZ-Y b6",
+   "Elecciones contra THE AZGHARIE · día ≥5/7 · 0-3 · ganar = sigue · perder = derrota"
+  ],
+  [
+   "Lan Caihe",
+   "Guerra contra Lan Caihe Crimson Creative & Co · día ≥7/7 · 0-0 · ganar = victoria · perder = derrota · sin resultado = empate"
+  ],
+  [
+   "Tastis",
+   "Elecciones contra Tastis Shared · día ≥5/7 · 0-0"
+  ]
+ ],
+ "resultados": [
+  [
+   "2026-11-24",
+   "Hyades Sector AC-K b9-6",
+   "Astrobiology Research Cooperative",
+   "0-1",
+   "Perdido"
+  ],
+  [
+   "2026-11-23",
+   "Hyades Sector DB-X d1-112",
+   "Bundhar Group",
+   "4-0",
+   "Ganado"
+  ]
+ ],
+ "obras": [
+  [
+   "Parrot's Head Sector DQ-Y c23",
+   [
+    "Dawn Refinery"
+   ]
+  ]
+ ],
+ "comunicados": [
+  {
+   "titulo": "¡GLORIA EN EL VACÍO! REY RIVERS ALCANZA EL RANGO DE ÉLITE EN COMBATE",
+   "texto": [
+    "Tras meses de incansable adiestramiento y cruentas batallas junto al CMDT TRUENO_3400, el piloto de escolta completa su instrucción con honores y se consagra como un escudo infranqueable para nuestra facción.",
+    "SISTEMA DE SIÓN — Los hangares de nuestra flota vuelven a vestirse de gala para celebrar una gesta digna de los anales de los Caballeros de Sión. Según ha confirmado oficialmente el CMDT TRUENO_3400, su fiel piloto de caza y compañero de armas, Rey Rivers, ha superado con éxito las pruebas más exigentes de la Federación de Pilotos, alcanzando finalmente el codiciado y prestigioso rango de Élite en Combate.",
+    "El camino hacia la cumbre no ha estado exento de dificultades. Fuentes cercanas a la tripulación relatan que han sido largos meses de intenso trabajo, sacrificios, reparaciones de emergencia bajo fuego enemigo y penurias en los confines más hostiles del espacio. Cada escaramuza en zonas de conflicto y cada patrulla en anillos de extracción han forjado el temple de acero de Rivers, transformándolo de un prometedor recluta en una auténtica leyenda del combate espacial.",
+    "\"No ha sido fácil llegar hasta aquí. Han sido meses muy duros, pero hoy puedo decir con orgullo que cuento a mi lado con un guerrero de primer nivel. Saber que Rey Rivers cubre mis seis me da la tranquilidad absoluta para afrontar cualquier batalla que exija el deber\", declaró el CMDT TRUENO_3400 tras conocerse la noticia.",
+    "Con esta promoción, los Caballeros de Sión suman un activo táctico de valor incalculable. A partir de hoy, Rey Rivers estará plenamente operativo para acompañar al CMDT TRUENO_3400 en todas las operaciones militares que requiera la facción, garantizando una cobertura letal y una defensa férrea frente a cualquier amenaza que ose desafiar nuestra soberanía.",
+    "Desde la redacción de La Crónica de Sión y en nombre de todo el Alto Mando, extendemos nuestra más sincera enhorabuena al CMDT TRUENO_3400 y al recién nombrado piloto Élite, Rey Rivers.",
+    "¡Por la gloria de Sión! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "OPERACIÓN RELÁMPAGO CONCLUIDA CON ÉXITO: LOS CABALLEROS DE SION REFUERZAN A BEASTS OF BESTIA Y REPLIEGAN EFECTIVOS",
+   "texto": [
+    "Tras completar una intensa campaña logística y militar en apoyo a la facción aliada, nuestras flotas detienen las maniobras externas para centrarse en exclusiva en la defensa y estabilidad de nuestro espacio soberano.",
+    "CUARTEL GENERAL DE SION — El Alto Mando de los Caballeros de Sion ha dado por finalizada con éxito rotundo la operación fulgurante destinada a impulsar la influencia de la facción Beasts of Bestia. La intervención, coordinada y comunicada previamente a la cúpula de dicha organización, ha cumplido todos sus objetivos estratégicos en tiempo récord.",
+    "Durante la ofensiva, los comandantes de nuestra escuadrilla desplegaron toda su capacidad operativa en tres frentes simultáneos:",
+    "• Supremacía en combate: Limpieza de amenazas y aseguramiento del espacio aéreo mediante misiones tácticas de alta intensidad.",
+    "• Logística comercial: Abastecimiento continuo y transporte de mercancías críticas para fortalecer la economía local.",
+    "• Movilidad de personal: Traslado seguro de operativos y personal clave hacia puntos estratégicos del sector.",
+    "Con los objetivos cumplidos y la influencia de Beasts of Bestia consolidada, la flota de Sion ha ordenado el cese de operaciones en la zona a partir de hoy, redirigiendo el cien por cien de nuestros recursos y pilotos al servicio exclusivo de Caballeros de Sion.",
+    "Vigilancia activa ante las tensiones de Powerplay",
+    "El repliegue responde a la necesidad de mantener la máxima alerta en este sistema, el cual se encuentra actualmente en el punto de mira debido a una intensa disputa de Powerplay.",
+    "Desde la comandancia se reitera la postura oficial de la facción: los Caballeros de Sion mantienen una estricta neutralidad y permanecen completamente ajenos a los conflictos de las grandes potencias galácticas. No obstante, nuestras defensas permanecerán en estado de alerta máxima, listas para intervenir con contundencia si el fuego cruzado de estas disputas amenaza la seguridad o la integridad de nuestros territorios.",
+    "¡Por la soberanía y la gloria de Sion! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  }
+ ],
+ "raxxla": null,
+ "excursion": null,
+ "nave": null,
+ "bitacora": [
+  {
+   "fecha": "2026-11-29",
+   "titulo": "¿QUE HA VENDIDO?",
+   "quien": "CERO PATATERO",
+   "texto": [
+    "Se rumorea que vendió su ANACONDA MKII totalmente ingenierizada, las prisas no son buenas"
+   ]
+  }
+ ],
+ "anuncios": [],
+ "ia": null
+}

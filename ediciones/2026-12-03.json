@@ -1,0 +1,228 @@
+{
+ "id": "2026-12-03",
+ "tipo": "A",
+ "fecha": "2026-12-03",
+ "anio": 1,
+ "numero": 7,
+ "giro": 6,
+ "parte": {
+  "titular": "Haraka, en guerra y empatada; Catun sin recuperarse y dos bastiones sin datos",
+  "entradilla": "Parte de la tarde del 02/12, recién pasado el tick de las 18:07. Tenemos una guerra empatada en [[Haraka]] (13,0 contra 13,0) y otras dos pendientes para el próximo tick, además de la elección decisiva de [[Tastis]]. El siguiente tick es el 03/12 a las 18:07, dentro de unas 21 horas y media.",
+  "puntos": [
+   {
+    "titulo": "Elecciones: una decisiva y una perdida",
+    "texto": "[[Tastis]] (histórico) está en su día 7 de 7 con marcador 0-0. Ganar es victoria; perder es derrota y se pierde la estación en juego (Banach Bastion); sin resultado, empate. Lo que cuenta aquí son misiones, comercio con beneficio y datos de exploración en estaciones de CDSN, sin violencia. [[Tascheter Sector YZ-Y b6]] va 0-3 y el escucha la marca sin remedio: aunque subamos influencia no se gana, así que no gastéis allí lo que haga falta en Tastis."
+   },
+   {
+    "titulo": "Seguimiento del parte de ayer y datos viejos",
+    "texto": "[[Catun]] sigue en 62,8 tras 4 visitas: no se ha movido. [[HIP 31451]] subió 0,3 con 43 visitas: algo ayuda, poco. [[Hyades Sector SU-N b7-5]] sigue en 54,0 con 7 visitas. [[Hyades Sector DB-X d1-112]] bajó 0,6 (15,4 a 14,8) pese a 90 visitas, mientras Bundhar Group sube, así que propongo dejar las misiones allí y pasar a minar y a comercio con beneficio. [[Pirawoth]] y [[Chuntal]] llevan 4 días sin datos; no sabemos cómo están. [[Eluskapu]] no ha tenido visitas desde el parte y su dato es de hace 6 días."
+   },
+   {
+    "titulo": "Ventajas bajas en los vecinos",
+    "texto": "En [[HIP 101655]] solo llevamos algo más de 1 punto sobre Natural Atese Front, que lleva tres ticks subiendo: es la vigilancia más urgente después de los bastiones. En [[Wolf 280]] (histórico) llevamos 4,1 sobre Nagii Union. Un sistema solo cambia de control con un conflicto, así que estas subidas no nos quitan nada por sí solas, pero con 1 punto de margen cualquier movimiento puede abrir uno."
+   },
+   {
+    "titulo": "Guerra en Haraka, empatada",
+    "texto": "[[Haraka]] (histórico) está en guerra con BD+34 1378 Universal & Co, día 2 de 7, marcador 0-0. Nuestra influencia (13,0) iguala a la suya (13,0), así que cada combate cuenta. Dos guerras más empiezan en el próximo tick: [[LHS 5116]] (11,8 contra 11,8, también contra BD+34 1378 Universal & Co) y [[Tascheter Sector ZZ-Y b1]] (21,0 contra 21,0, contra Edenses Comms Incorporated)."
+   },
+   {
+    "titulo": "Pilotos que han empujado",
+    "texto": "Ortem Ed Der (4 misiones, +14 de influencia, 1,9 M Cr) y TRUENO_3400 (1 misión y 1 recompensa, +5 de influencia, 48,8 M Cr) son los que más han aportado esta semana. Solo dos pilotos usan el plugin, así que el resto del escuadrón no aparece en los números: si estáis subiendo influencia, activad el plugin."
+   }
+  ],
+  "hacer": [
+   "[[Catun]] · subir influencia con misiones de CDSN, comercio con beneficio y datos de exploración en sus estaciones · bastión de nivel 1, bajó -8,4 en el último tick y no se ha recuperado",
+   "[[Pirawoth]] y [[Chuntal]] · saltar con EDMC encendido y hacer el escáner de exploración (no hace falta atracar) · bastiones de nivel 1 con dato de hace 4 días; sin saber cómo están no podemos decidir",
+   "[[HIP 31451]] · misiones de CDSN y comercio con beneficio; si minas, el anillo 1 A con núcleo (monacita x5 y rodplumsita x4 en hotspots) y vendes en una estación de CDSN · bastión de nivel 2 con actividad inusual hoy (28 pilotos); avisar a KASH VEGA",
+   "[[Hyades Sector SU-N b7-5]] · misiones de CDSN y datos de exploración · bastión de nivel 2 con actividad inusual ayer (7 pilotos); avisar a ORTEM ED DER. Y en [[Hyades Sector DB-X d1-112]], bastión de nivel 2 y ⭐ punto de minería, minar painita en el anillo 2 A con láser (hotspot x5, doble solape) y vender en una estación de CDSN sin pasar del 5 % de la demanda",
+   "[[Tastis]] y [[Tascheter Sector YZ-Y b6]] · misiones, comercio con beneficio y datos de exploración en estaciones de CDSN, sin violencia · en Tastis es el día decisivo (0-0); en Tascheter YZ-Y b6 el escucha marca sin remedio (0-3), así que no gastéis allí lo de Tastis"
+  ],
+  "oportunidad": "Ruta de lepidolite: comprar en Miklouho-Maclay Settlement (Eluskapu) y vender en Hennen Port (Pirawoth), +2.741 cr/t con precios de hace 6 días. Si Hennen Port es estación de CDSN, sube nuestra influencia en Pirawoth, bastión de nivel 1 que hoy no tenemos al día.",
+  "riesgo": "alto",
+  "edicion": "PM",
+  "numero": 12,
+  "ctrl": 70,
+  "publicar_t": 1796239666
+ },
+ "hora": "20:27",
+ "diaParte": "2026-12-02",
+ "dibujo": "nave",
+ "pie": "Salida de una patrulla.",
+ "cierre": [
+  {
+   "hora": "06:08",
+   "titulo": "Termina el conflicto en Tascheter Sector ZZ-Y b1",
+   "texto": "Tascheter Sector ZZ-Y b1: terminó el conflicto contra Edenses Comms Incorporated (0-0 días, empate)."
+  },
+  {
+   "hora": "02:52",
+   "titulo": "Día decisivo en Tastis",
+   "texto": "Tastis: día decisivo contra Tastis Shared · día 7/7 (aprox.) · 1-1 · GANAR = victoria · PERDER = derrota · SIN RESULTADO = empate · en juego: Banach Bastion."
+  }
+ ],
+ "influencia": {
+  "hora": "21:00",
+  "dia": {
+   "suben": [
+    [
+     "Swoilz HE-D c1-13",
+     "+2,3"
+    ],
+    [
+     "LHS 5116",
+     "+2,0"
+    ],
+    [
+     "Hyades Sector UF-M b8-2",
+     "+1,5"
+    ]
+   ],
+   "bajan": [
+    [
+     "Catun",
+     "−8,4"
+    ],
+    [
+     "Col 285 Sector PL-I b11-5",
+     "−3,9"
+    ],
+    [
+     "Parrot's Head Sector DQ-Y c9",
+     "−3,3"
+    ]
+   ]
+  },
+  "semana": {
+   "suben": [],
+   "bajan": []
+  },
+  "conflictos": [
+   [
+    "Tascheter Sector ZZ-Y b1",
+    "Guerra pendiente contra Edenses Comms Incorporated"
+   ],
+   [
+    "Tascheter Sector YZ-Y b6",
+    "Elecciones contra THE AZGHARIE, día 7/7, 0-3"
+   ],
+   [
+    "LHS 5116",
+    "Guerra pendiente contra BD+34 1378 Universal & Co"
+   ],
+   [
+    "Tastis",
+    "Elecciones contra Tastis Shared, día 7/7, 0-0"
+   ],
+   [
+    "Haraka",
+    "Guerra contra BD+34 1378 Universal & Co, día 2/7, 0-0"
+   ]
+  ]
+ },
+ "conflictos": [
+  [
+   "Tascheter Sector YZ-Y b6",
+   "Elecciones contra THE AZGHARIE · día ≥7/7 · 0-3 (sin remedio) · ganar = derrota · perder = derrota · sin resultado = derrota"
+  ],
+  [
+   "Haraka",
+   "Guerra contra BD+34 1378 Universal & Co · día ≥2/7 · 0-0"
+  ],
+  [
+   "Tastis",
+   "Elecciones contra Tastis Shared · día ≥7/7 · 1-1 · ganar = victoria · perder = derrota · sin resultado = empate"
+  ]
+ ],
+ "resultados": [
+  [
+   "2026-12-02",
+   "Parrot's Head Sector DQ-Y c9",
+   "The Fatherhood",
+   "4-0",
+   "Ganado"
+  ],
+  [
+   "2026-11-24",
+   "Hyades Sector AC-K b9-6",
+   "Astrobiology Research Cooperative",
+   "0-1",
+   "Perdido"
+  ],
+  [
+   "2026-11-23",
+   "Hyades Sector DB-X d1-112",
+   "Bundhar Group",
+   "4-0",
+   "Ganado"
+  ]
+ ],
+ "obras": [
+  [
+   "HIP 41850",
+   [
+    "Trank Landing"
+   ]
+  ]
+ ],
+ "comunicados": [
+  {
+   "titulo": "¡GLORIA EN EL VACÍO! REY RIVERS ALCANZA EL RANGO DE ÉLITE EN COMBATE",
+   "texto": [
+    "Tras meses de incansable adiestramiento y cruentas batallas junto al CMDT TRUENO_3400, el piloto de escolta completa su instrucción con honores y se consagra como un escudo infranqueable para nuestra facción.",
+    "SISTEMA DE SIÓN — Los hangares de nuestra flota vuelven a vestirse de gala para celebrar una gesta digna de los anales de los Caballeros de Sión. Según ha confirmado oficialmente el CMDT TRUENO_3400, su fiel piloto de caza y compañero de armas, Rey Rivers, ha superado con éxito las pruebas más exigentes de la Federación de Pilotos, alcanzando finalmente el codiciado y prestigioso rango de Élite en Combate.",
+    "El camino hacia la cumbre no ha estado exento de dificultades. Fuentes cercanas a la tripulación relatan que han sido largos meses de intenso trabajo, sacrificios, reparaciones de emergencia bajo fuego enemigo y penurias en los confines más hostiles del espacio. Cada escaramuza en zonas de conflicto y cada patrulla en anillos de extracción han forjado el temple de acero de Rivers, transformándolo de un prometedor recluta en una auténtica leyenda del combate espacial.",
+    "\"No ha sido fácil llegar hasta aquí. Han sido meses muy duros, pero hoy puedo decir con orgullo que cuento a mi lado con un guerrero de primer nivel. Saber que Rey Rivers cubre mis seis me da la tranquilidad absoluta para afrontar cualquier batalla que exija el deber\", declaró el CMDT TRUENO_3400 tras conocerse la noticia.",
+    "Con esta promoción, los Caballeros de Sión suman un activo táctico de valor incalculable. A partir de hoy, Rey Rivers estará plenamente operativo para acompañar al CMDT TRUENO_3400 en todas las operaciones militares que requiera la facción, garantizando una cobertura letal y una defensa férrea frente a cualquier amenaza que ose desafiar nuestra soberanía.",
+    "Desde la redacción de La Crónica de Sión y en nombre de todo el Alto Mando, extendemos nuestra más sincera enhorabuena al CMDT TRUENO_3400 y al recién nombrado piloto Élite, Rey Rivers.",
+    "¡Por la gloria de Sión! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "OPERACIÓN RELÁMPAGO CONCLUIDA CON ÉXITO: LOS CABALLEROS DE SION REFUERZAN A BEASTS OF BESTIA Y REPLIEGAN EFECTIVOS",
+   "texto": [
+    "Tras completar una intensa campaña logística y militar en apoyo a la facción aliada, nuestras flotas detienen las maniobras externas para centrarse en exclusiva en la defensa y estabilidad de nuestro espacio soberano.",
+    "CUARTEL GENERAL DE SION — El Alto Mando de los Caballeros de Sion ha dado por finalizada con éxito rotundo la operación fulgurante destinada a impulsar la influencia de la facción Beasts of Bestia. La intervención, coordinada y comunicada previamente a la cúpula de dicha organización, ha cumplido todos sus objetivos estratégicos en tiempo récord.",
+    "Durante la ofensiva, los comandantes de nuestra escuadrilla desplegaron toda su capacidad operativa en tres frentes simultáneos:",
+    "• Supremacía en combate: Limpieza de amenazas y aseguramiento del espacio aéreo mediante misiones tácticas de alta intensidad.",
+    "• Logística comercial: Abastecimiento continuo y transporte de mercancías críticas para fortalecer la economía local.",
+    "• Movilidad de personal: Traslado seguro de operativos y personal clave hacia puntos estratégicos del sector.",
+    "Con los objetivos cumplidos y la influencia de Beasts of Bestia consolidada, la flota de Sion ha ordenado el cese de operaciones en la zona a partir de hoy, redirigiendo el cien por cien de nuestros recursos y pilotos al servicio exclusivo de Caballeros de Sion.",
+    "Vigilancia activa ante las tensiones de Powerplay",
+    "El repliegue responde a la necesidad de mantener la máxima alerta en este sistema, el cual se encuentra actualmente en el punto de mira debido a una intensa disputa de Powerplay.",
+    "Desde la comandancia se reitera la postura oficial de la facción: los Caballeros de Sion mantienen una estricta neutralidad y permanecen completamente ajenos a los conflictos de las grandes potencias galácticas. No obstante, nuestras defensas permanecerán en estado de alerta máxima, listas para intervenir con contundencia si el fuego cruzado de estas disputas amenaza la seguridad o la integridad de nuestros territorios.",
+    "¡Por la soberanía y la gloria de Sion! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "Regalos en la tienda Elite Dangerous",
+   "texto": [
+    "¡Felices fiestas, comandantes!",
+    "Ahora que se acercan las fiestas navideñas, queríamos celebrar esta época tan especial del año con todos vosotros.",
+    "Entre el 1 de diciembre y el 7 de enero podrás conseguir regalos gratis en nuestra tienda de juegos. ¡Visita nuestra página con frecuencia para no perdértelo!",
+    "https://www.elitedangerous.com/store/promo/festive-giveaway",
+    "07"
+   ],
+   "img": "",
+   "fijo": false
+  }
+ ],
+ "raxxla": null,
+ "excursion": null,
+ "nave": null,
+ "bitacora": [
+  {
+   "fecha": "2026-11-29",
+   "titulo": "¿QUE HA VENDIDO?",
+   "quien": "CERO PATATERO",
+   "texto": [
+    "Se rumorea que vendió su ANACONDA MKII totalmente ingenierizada, las prisas no son buenas"
+   ]
+  }
+ ],
+ "anuncios": [],
+ "ia": null
+}

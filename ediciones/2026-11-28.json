@@ -1,0 +1,183 @@
+{
+ "id": "2026-11-28",
+ "tipo": "B",
+ "fecha": "2026-11-28",
+ "anio": 1,
+ "numero": 2,
+ "giro": 1,
+ "parte": {
+  "titular": "Día decisivo con Lan Caihe, hueco en Burr y elección empatada en Parrot's Head",
+  "entradilla": "Lo que pedimos en el parte de la mañana apenas se ha notado: sin visitas en [[Parrot's Head Sector DQ-Y c9]] ni [[Col 285 Sector PL-I b11-5]], y la influencia sigue igual en [[Swoilz HE-D c1-13]] pese a 85 visitas. Hoy lo urgente es el hueco de [[Burr]] (Beasts of Bestia se retira con un 1,0 %) y el día decisivo de la guerra en [[Lan Caihe]], que hay que jugar antes del tick de mañana a las 18:37.",
+  "puntos": [
+   {
+    "titulo": "Hueco en un imprescindible: Burr",
+    "texto": "Beasts of Bestia se retira de [[Burr]] (nivel 1 e histórico) con un 1,0 %, y hay nueve facciones en expansión que pueden entrar. La más cercana es THE AZGHARIE, a 5,4 al. Nosotros tenemos 45,5 % frente al 23,1 % de Confederacy de la segunda facción, así que hay margen, pero el sistema tiene seguridad baja desde anoche. Es el primer frente de la semana."
+   },
+   {
+    "titulo": "Guerra decisiva en Lan Caihe",
+    "texto": "La guerra contra Lan Caihe Crimson Creative & Co está en su día 7 o posterior, con dos resultados seguidos en empate y el marcador a 0-0. Ganar es victoria, perder es derrota y sin resultado es empate. La estación en juego es Bierce Installation, frente a Cranfield Analytics Lab. Estamos empatados con ellos en 13,7 %, y [[Lan Caihe]] es histórico."
+   },
+   {
+    "titulo": "Elecciones empatadas: Parrot's Head y Tastis",
+    "texto": "En [[Parrot's Head Sector DQ-Y c9]] (CMDR KORZO1957) estamos empatados con The Fatherhood en 45,5 % y el día de la elección es el 2 de 7. Hemos bajado 4,8 puntos y ellos han subido 6,5 en un tick. Sin visitas desde el parte, esto es un peligro real para el control. Avisar a KORZO1957. En [[Tastis]] (histórico) la elección también está 0-0 con 12,2 % cada uno. Se gana sin violencia: misiones, comercio con beneficio y datos."
+   },
+   {
+    "titulo": "Posibles ataques: Col 285 PL-I, Hyades AC-K y Hyades VA-M",
+    "texto": "[[Col 285 Sector PL-I b11-5]] (CMDR ZEUS703) tiene 59,6 % con una ventaja de 36 puntos: el ataque baja la influencia pero no hay conflicto, así que el riesgo real es bajo. [[Hyades Sector AC-K b9-6]] (CMDR KERWIN LEN-DAO) está en 4,1 %, sin control nuestro, y ha bajado 3,9 puntos con 7 pilotos hoy. Estamos a 1,6 del umbral del 2,5 % en el que una facción puede empezar la retirada. [[Hyades Sector VA-M b8-3]] tiene 15,5 %, sin control nuestro y con resistencia baja. Avisar a ZEUS703 y KERWIN LEN-DAO."
+   },
+   {
+    "titulo": "Datos viejos y vigilancia",
+    "texto": "[[Tucanae Sector VP-O b6-0]] tiene datos de hace 10 días: la ventaja de -30 puntos no es el estado actual, aunque por las reglas sigue siendo nuestro. [[Wolf 280]] tiene datos de hace 7 días y una ventaja de solo 4,1 sobre Nagii Union. Hace falta que alguien pase con EDMC en ambos. En [[Ndabangluya]] (imprescindible nivel 1), Natural Ndabangluya League sube 4,8 → 6,9 → 9,9 en tres ticks: lo vigilamos. Y en [[Hyades Sector DB-X d1-112]] (nivel 2), Sirius Special Forces tiene 75,1 % y hay 20 facciones expandiendo hacia él: no es nuestro, pero es imprescindible."
+   }
+  ],
+  "hacer": [
+   "[[Burr]] · misiones de CDSN, comercio con beneficio y datos de exploración para mantener nuestra influencia alta (45,5 %) · hueco de Beasts of Bestia (1,0 %) y THE AZGHARIE a 5,4 al: cuanto más alta esté, más baja entrará la facción nueva",
+   "[[Lan Caihe]] · zonas de conflicto y misiones de combate a favor de CDSN ya · día decisivo de la guerra contra Lan Caihe Crimson Creative & Co: ganar = victoria, perder = derrota, sin resultado = empate · en juego Bierce Installation",
+   "[[Col 285 Sector PL-I b11-5]] · misiones de CDSN, comercio con beneficio y datos de exploración · posible ataque (20 pilotos ayer, -1,6 puntos) con ventaja de 36 · avisar a ZEUS703",
+   "[[Hyades Sector AC-K b9-6]] · misiones de CDSN, comercio con beneficio y datos de exploración · posible ataque (7 pilotos hoy, -3,9 puntos) y estamos en 4,1 % sin control · avisar a KERWIN LEN-DAO",
+   "[[Hyades Sector VA-M b8-3]] · misiones de CDSN, comercio con beneficio y datos de exploración · posible ataque (5 pilotos ayer, -2,2 puntos) con resistencia baja y 15,5 % sin control nuestro"
+  ],
+  "oportunidad": "El escucha marcó expansión de CDSN activa (26/11 20:18) en [[Col 285 Sector NQ-I b11-1]], [[Col 285 Sector OQ-I b11-1]] y otros sistemas. Si cuaja, cada sistema que entre es un sistema más, pero no lo damos por hecho sin datos nuevos.",
+  "riesgo": "alto",
+  "edicion": "PM",
+  "numero": 2,
+  "ctrl": 69,
+  "publicar_t": 1795810060
+ },
+ "hora": "21:07",
+ "diaParte": "2026-11-27",
+ "dibujo": "nave",
+ "pie": "Salida de una patrulla.",
+ "cierre": [
+  {
+   "hora": "06:13",
+   "titulo": "Posible ataque en Burr",
+   "texto": "Posible ataque en Burr: 39 pilotos ayer (media 13,0) y la influencia baja 10,2 puntos (35,3 %) · sube Beasts of Bestia (+17,2)."
+  }
+ ],
+ "influencia": {
+  "hora": "21:00",
+  "dia": {
+   "suben": [
+    [
+     "Benapus",
+     "+2,8"
+    ],
+    [
+     "Tastis",
+     "+2,0"
+    ],
+    [
+     "Hyades Sector XV-L b8-3",
+     "+1,3"
+    ]
+   ],
+   "bajan": [
+    [
+     "Swoilz HE-D c1-13",
+     "−14,3"
+    ],
+    [
+     "Tucanae Sector UP-O b6-0",
+     "−4,8"
+    ],
+    [
+     "Parrot's Head Sector DQ-Y c9",
+     "−4,8"
+    ]
+   ]
+  },
+  "semana": {
+   "suben": [],
+   "bajan": []
+  },
+  "conflictos": [
+   [
+    "Tascheter Sector ZZ-Y b1",
+    "Guerra pendiente contra Edenses Comms Incorporated"
+   ],
+   [
+    "Parrot's Head Sector DQ-Y c9",
+    "Elecciones contra The Fatherhood, día 2/7, 0-0"
+   ],
+   [
+    "Hyades Sector UF-M b8-2",
+    "Guerra pendiente contra Catun PLC"
+   ],
+   [
+    "Lan Caihe",
+    "Guerra contra Lan Caihe Crimson Creative & Co, día 7/7, 0-0"
+   ],
+   [
+    "Tastis",
+    "Elecciones contra Tastis Shared, día 2/7, 0-0"
+   ]
+  ]
+ },
+ "conflictos": [
+  [
+   "Parrot's Head Sector DQ-Y c9",
+   "Elecciones contra The Fatherhood · día ≥2/7 · 0-0"
+  ],
+  [
+   "Lan Caihe",
+   "Guerra contra Lan Caihe Crimson Creative & Co · día ≥7/7 · 0-0 · ganar = victoria · perder = derrota · sin resultado = empate"
+  ],
+  [
+   "Tastis",
+   "Elecciones contra Tastis Shared · día ≥2/7 · 0-0"
+  ]
+ ],
+ "resultados": [
+  [
+   "2026-11-24",
+   "Hyades Sector AC-K b9-6",
+   "Astrobiology Research Cooperative",
+   "0-1",
+   "Perdido"
+  ],
+  [
+   "2026-11-23",
+   "Hyades Sector DB-X d1-112",
+   "Bundhar Group",
+   "4-0",
+   "Ganado"
+  ]
+ ],
+ "obras": [
+  [
+   "Swoilz HE-D c1-13",
+   [
+    "Pollas Vista"
+   ]
+  ],
+  [
+   "Col 285 Sector PL-I b11-5",
+   [
+    "Ernst's Pride"
+   ]
+  ]
+ ],
+ "comunicados": [
+  {
+   "titulo": "¡GLORIA EN EL VACÍO! REY RIVERS ALCANZA EL RANGO DE ÉLITE EN COMBATE",
+   "texto": [
+    "Tras meses de incansable adiestramiento y cruentas batallas junto al CMDT TRUENO_3400, el piloto de escolta completa su instrucción con honores y se consagra como un escudo infranqueable para nuestra facción.",
+    "SISTEMA DE SIÓN — Los hangares de nuestra flota vuelven a vestirse de gala para celebrar una gesta digna de los anales de los Caballeros de Sión. Según ha confirmado oficialmente el CMDT TRUENO_3400, su fiel piloto de caza y compañero de armas, Rey Rivers, ha superado con éxito las pruebas más exigentes de la Federación de Pilotos, alcanzando finalmente el codiciado y prestigioso rango de Élite en Combate.",
+    "El camino hacia la cumbre no ha estado exento de dificultades. Fuentes cercanas a la tripulación relatan que han sido largos meses de intenso trabajo, sacrificios, reparaciones de emergencia bajo fuego enemigo y penurias en los confines más hostiles del espacio. Cada escaramuza en zonas de conflicto y cada patrulla en anillos de extracción han forjado el temple de acero de Rivers, transformándolo de un prometedor recluta en una auténtica leyenda del combate espacial.",
+    "\"No ha sido fácil llegar hasta aquí. Han sido meses muy duros, pero hoy puedo decir con orgullo que cuento a mi lado con un guerrero de primer nivel. Saber que Rey Rivers cubre mis seis me da la tranquilidad absoluta para afrontar cualquier batalla que exija el deber\", declaró el CMDT TRUENO_3400 tras conocerse la noticia.",
+    "Con esta promoción, los Caballeros de Sión suman un activo táctico de valor incalculable. A partir de hoy, Rey Rivers estará plenamente operativo para acompañar al CMDT TRUENO_3400 en todas las operaciones militares que requiera la facción, garantizando una cobertura letal y una defensa férrea frente a cualquier amenaza que ose desafiar nuestra soberanía.",
+    "Desde la redacción de La Crónica de Sión y en nombre de todo el Alto Mando, extendemos nuestra más sincera enhorabuena al CMDT TRUENO_3400 y al recién nombrado piloto Élite, Rey Rivers.",
+    "¡Por la gloria de Sión! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  }
+ ],
+ "raxxla": null,
+ "excursion": null,
+ "nave": null,
+ "bitacora": [],
+ "anuncios": [],
+ "ia": null
+}

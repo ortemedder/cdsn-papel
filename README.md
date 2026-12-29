@@ -1,0 +1,26 @@
+# La Crónica de Sion en papel
+
+El periódico diario de Caballeros de Sion (CDSN), escuadrón de Elite Dangerous, con aspecto de periódico impreso. Se lee en el móvil o en el ordenador, se imprime en A4 y se guarda en PDF.
+
+- **De lunes a viernes:** portada clásica. **Sábados y domingos:** edición fin de semana. **SITREP FLASH y balances:** edición especial.
+- Los datos se leen de `cdsn-datos`, sin modificarlo. Las ediciones hechas quedan en `ediciones/` y salen en la hemeroteca.
+
+## Ajustes (`config.json`)
+
+- `hora`: a partir de qué hora de Madrid sale la edición del día. Si no hay parte nuevo, espera a que llegue.
+- `ia.activa`: con `false` el periódico sale igual, con los textos del parte.
+- `ia.tope_usd_mes`: gasto máximo al mes en dólares. Al llegar, sigue sin IA hasta el mes siguiente. Lo gastado se apunta en `gasto.json`.
+
+La IA escribe titulares, entradilla, pies y el reportaje del sábado. Necesita el secreto `ANTHROPIC_API_KEY` en Settings › Secrets and variables › Actions. Un texto con una cifra o un sistema que no esté en los datos se descarta.
+
+## Probar
+
+```
+cd tools && npm ci && cd ..
+node tools/generar.mjs
+python3 -m http.server
+```
+
+## Créditos
+
+Periódico de aficionados, no oficial y sin ánimo de lucro, creado con material de Elite Dangerous con permiso de Frontier Developments plc, que no lo respalda. Detalle en [creditos.html](creditos.html).

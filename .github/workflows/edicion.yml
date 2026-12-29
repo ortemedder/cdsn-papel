@@ -16,7 +16,7 @@ concurrency:
 jobs:
   edicion:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 50
     permissions:
       contents: write
       pages: read

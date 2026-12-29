@@ -10,6 +10,7 @@ El periódico diario de Caballeros de Sion (CDSN), escuadrón de Elite Dangerous
 - `hora`: a partir de qué hora de Madrid sale la edición del día. Si no hay parte nuevo, espera a que llegue.
 - `ia.activa`: con `false` el periódico sale igual, con los textos del parte.
 - `ia.tope_usd_mes`: gasto máximo al mes en dólares. Al llegar, sigue sin IA hasta el mes siguiente. Lo gastado se apunta en `gasto.json`.
+- `ia.espera_min`: minutos que espera a la IA. Se envía por lotes, que cuesta la mitad; si no llega a tiempo, sale sin IA.
 
 La IA escribe titulares, entradilla, pies y el reportaje del sábado. Necesita el secreto `ANTHROPIC_API_KEY` en Settings › Secrets and variables › Actions. Un texto con una cifra o un sistema que no esté en los datos se descarta.
 

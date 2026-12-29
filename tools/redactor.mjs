@@ -1,7 +1,7 @@
 // Redacción con IA: titulares cortos, entradilla, pie de foto y, los sábados, el reportaje de la semana.
 // Las cifras no las decide la IA: todo texto con un número o un sistema que no esté en los datos se descarta y sale el del parte.
 import fs from 'node:fs';import path from 'node:path';
-const PRECIO={'claude-haiku-5-5':[0.10,0.50]};   // $ por millón de tokens (entrada, salida), sin descuento
+const PRECIO={'claude-haiku-5-5':[0.10,0.50],'claude-sonnet-5-6':[2,10],'claude-opus-5-6':[4,20]};   // $ por millón de tokens (entrada, salida), sin descuento
 const LOTE=.5;   // la API por lotes cuesta la mitad
 const MAX_SALIDA=8000;
 

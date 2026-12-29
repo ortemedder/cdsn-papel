@@ -4,8 +4,8 @@
   "pliegues": false,
   "ia": {
     "activa": true,
-    "modelo": "claude-haiku-5-5",
+    "modelo": "claude-sonnet-5-6",
     "espera_min": 30,
-    "tope_usd_mes": 0.5
+    "tope_usd_mes": 1
   }
 }

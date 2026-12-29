@@ -1,0 +1,25 @@
+# Solo en esta rama: escribe los textos de una edición con varios modelos para compararlos. No publica ni guarda nada.
+name: prueba-modelos
+on:
+  push:
+    branches: [prueba-modelos]
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        modelo: [claude-haiku-5-5, claude-sonnet-5-6, claude-opus-5-6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: tools
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node tools/prueba.mjs ${{ matrix.modelo }}

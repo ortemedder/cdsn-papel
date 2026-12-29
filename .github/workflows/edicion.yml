@@ -64,7 +64,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.web.outputs.page_url }}
+      url: ${{ steps.web.outputs.page_url || steps.web2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -74,4 +74,11 @@ jobs:
         with:
           path: _web
       - id: web
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Esperar, si GitHub no ha encontrado la web
+        if: steps.web.outcome == 'failure'
+        run: sleep 60
+      - id: web2
+        if: steps.web.outcome == 'failure'
         uses: actions/deploy-pages@v4

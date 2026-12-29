@@ -26,3 +26,6 @@ python3 -m http.server
 ## Créditos
 
 Periódico de aficionados, no oficial y sin ánimo de lucro, creado con material de Elite Dangerous con permiso de Frontier Developments plc, que no lo respalda. Detalle en [creditos.html](creditos.html).
+
+## Noticias al día («Al cierre»)
+Al hacer la edición, `alDia` (tools/generar.mjs) compara el `faccion.json` que había al escribirse el parte (historial de cdsn-datos) con el de ahora, para cada sistema marcado con `[[ ]]` en el parte. Si cambia un conflicto, el marcador, el control o la influencia (1 punto o más), o si llega un dato nuevo donde el parte avisaba de que era viejo, añade una línea «Al cierre» en esa noticia. El texto del parte no se toca. Si el historial no se puede leer, la edición sale sin esas líneas.

@@ -50,6 +50,35 @@ function cierre(F,p){   // conflictos posteriores al parte
   return(F.noticias||[]).filter(n=>n[0]>p.publicar_t&&n[0]<=AHORA&&(n[2]=='conflictos'||/nuevo sistema para/.test(n[1]))&&peso(n[1])<9).sort((a,b)=>peso(a[1])-peso(b[1])||b[0]-a[0]).filter(n=>{const k=n[4]||n[1];if(V.has(k))return false;V.add(k);return true}).slice(0,2)
     .map(n=>{const s=n[4]||'',t=n[1];return{hora:hora(n[0]),titulo:/🏁/u.test(t)?`Termina el conflicto en ${s}`:/nuevo sistema/.test(t)?`Llegamos a ${s}`:/🔻/u.test(t)?`Ventaja mínima en ${s}`:/POSIBLE ATAQUE/.test(t)?`Posible ataque en ${s}`:/DÍA DECISIVO/.test(t)?`Día decisivo en ${s}`:`Nuevo marcador en ${s}`,texto:limpia(t).replace(/POSIBLE ATAQUE/,'Posible ataque').replace(/DÍA DECISIVO/,'día decisivo').replace(/EMPATE/,'empate').replace(/VICTORIA/,'victoria').replace(/DERROTA/,'derrota').replace(/([^.])$/,'$1.')}})}
 
+// ---- lo que ha cambiado desde que se escribió el parte ----
+// Compara los datos que había entonces (historial de cdsn-datos) con los de ahora, sistema a sistema. El texto del parte no se toca.
+async function datosDeEntonces(t){
+  if(FUENTE){const f=arg('base');return f&&fs.existsSync(f)?json(fs.readFileSync(f,'utf8')):null}
+  try{const u=`https://api.github.com/repos/ortemedder/cdsn-datos/commits?path=faccion.json&per_page=1&until=${new Date((t-600)*1000).toISOString()}`;   // 10 minutos antes: lo que tarda en escribirse
+    const r=await fetch(u,{headers:{accept:'application/vnd.github+json','user-agent':'cdsn-papel',...(process.env.GITHUB_TOKEN?{authorization:'Bearer '+process.env.GITHUB_TOKEN}:{})}});if(!r.ok)throw Error(r.status);
+    const c=await r.json();if(!c[0])return null;const b=await baja(`https://raw.githubusercontent.com/ortemedder/cdsn-datos/${c[0].sha}/faccion.json`);return b?json(b.toString('utf8')):null
+  }catch(e){console.log('No se puede comparar con los datos del parte:',e.message);return null}}
+const pct=x=>Number(x).toFixed(1).replace('.',',')+' %',TIPO={war:'la guerra',civilwar:'la guerra civil',election:'las elecciones'};
+export function cambios(F0,F1,s,texto=''){
+  const a=(F0.sistemas||{})[s],b=(F1.sistemas||{})[s];if(!a||!b||a.inf==null||b.inf==null)return null;const L=[],vivo=c=>c&&!c.terminado;
+  const A=(a.conflictos||[]).filter(vivo),B=(b.conflictos||[]).filter(vivo),que=c=>`${TIPO[String(c.tipo).replace(/\W/g,'')]||'el conflicto'} contra ${c.contra}`,son=c=>c.tipo=='election';
+  for(const c of A){const d=B.find(x=>x.contra==c.contra);
+    if(!d){const h=(F1.conflictos_hist||[]).filter(h=>h.sys==s&&h.contra==c.contra&&h.fin>=(c.desde||0)&&!(F0.conflictos_hist||[]).some(o=>o.sys==s&&o.contra==h.contra&&o.fin==h.fin)).pop();
+      if(h)L.push([0,`${son(c)?'han terminado':'ha terminado'} ${que(c)}`+(RES[h.res]?`, con ${{ganado:'victoria',perdido:'derrota',empate:'empate'}[h.res]} ${h.g}-${h.p}${COMO[h.como]||''}`:', con resultado desconocido')]);continue}
+    if(c.estado!='active'&&d.estado=='active')L.push([1,`${son(d)?'han empezado':'ha empezado'} ${que(d)}`+(d.ganados+d.perdidos?`, y CDSN va ${d.ganados}-${d.perdidos}`:'')]);
+    else if(c.ganados!=d.ganados||c.perdidos!=d.perdidos)L.push([1,`CDSN va ${d.ganados}-${d.perdidos} en ${que(d)}`])}
+  for(const d of B)if(!A.some(c=>c.contra==d.contra)&&(d.estado=='active'||d.estado=='pending'))L.push([1,d.estado=='active'?`${son(d)?'han empezado':'ha empezado'} ${que(d)}`:`${son(d)?'quedan pendientes':'queda pendiente'} ${que(d)}`]);
+  if(typeof a.ctrl=='boolean'&&typeof b.ctrl=='boolean'&&a.ctrl!=b.ctrl&&b.t>a.t)L.push([0,b.ctrl?'CDSN ya controla el sistema':`CDSN ya no controla el sistema${b.ctrl_n&&b.ctrl_n!=F1.faccion?`: lo controla ${b.ctrl_n}`:''}`]);
+  if(b.t>a.t&&Math.abs(b.inf-a.inf)>=1)L.push([2,`la influencia pasa del ${pct(a.inf)} al ${pct(b.inf)}`]);
+  if(!L.length&&b.t>a.t&&(F0.t||0)-a.t>86400&&/sin datos|datos? (de hace|viejos?|obsoletos?)|DATO OBSOLETO|sin confirmar|escáner|visita/i.test(texto))L.push([3,`ya hay datos nuevos, con la influencia en el ${pct(b.inf)}`]);
+  return L.length?{s,t:b.t,n:Math.min(...L.map(x=>x[0])),x:L.sort((x,y)=>x[0]-y[0]).map(x=>x[1]).join('; ')}:null}
+const nombres=t=>[...new Set([...String(t||'').matchAll(/\[\[(.+?)\]\]/g)].map(m=>m[1]))];
+export function alDia(F0,F1,p){
+  if(!F0)return null;const linea=(S,texto,max=3)=>{const C=S.map(s=>cambios(F0,F1,s,texto)).filter(Boolean).sort((a,b)=>a.n-b.n).slice(0,max);return C.length?C.map(c=>`en [[${c.s}]], ${c.x} (${hora(c.t)})`).join('. ').replace(/(^|\. )en /g,'$1En ')+'.':''};
+  const P=(p.puntos||[]).map(x=>`${x.titulo||''} ${x.texto||''}`),en=new Set(P.flatMap(nombres)),ent=`${p.titular||''} ${p.entradilla||''}`;
+  const o={entradilla:linea(nombres(ent).filter(s=>!en.has(s)),ent),puntos:P.map(t=>linea(nombres(t),t)),hacer:(p.hacer||[]).map(h=>linea(nombres(h.split(' · ')[0]),h,2))};
+  return o.entradilla||o.puntos.some(Boolean)||o.hacer.some(Boolean)?o:null}
+
 async function copiaImagen(f){   // las imágenes de la web se copian aquí para que las ediciones antiguas no se rompan
   const d=path.join(RAIZ,'img/web',f);if(fs.existsSync(d))return`img/web/${f}`;
   const p=WEBDIR&&path.join(WEBDIR,f),b=WEBDIR?(fs.existsSync(p)?fs.readFileSync(p):null):await baja(WEB+f);if(!b)return'';
@@ -90,12 +119,14 @@ async function main(){
       comunicados:C,raxxla:RX?q(RX,['n','desde','hasta','senal','abiertas','cerradas','frase']):null,excursion:exc,
       nave:nv?{nombre:nombreNave[nv.nombre]||nv.nombre[0].toUpperCase()+nv.nombre.slice(1),historia:nv.historia||'',sirve:nv.sirve||''}:null,
       bitacora:on('bitacora')?bitacora(tb).filter(b=>b.fecha<=fecha).sort((a,b)=>a.fecha<b.fecha?1:-1).slice(0,3).map(b=>q(b,['fecha','titulo','quien','texto'])):[],anuncios:sel};
+    if(!esp)e.aldia=alDia(await datosDeEntonces(p.publicar_t),F,e.parte);
+    if(e.aldia)console.log('Al cierre:',[e.aldia.entradilla,...e.aldia.puntos,...e.aldia.hacer].filter(Boolean).length,'líneas');
     const mio=q(p,['titular','entradilla','puntos','hacer','riesgo']);
-    e.ia=await redacta({cfg,raiz:RAIZ,mes:hoy.slice(0,7),parte:mio,cierre:e.cierre,raxxla:e.raxxla,dibujo:DIBUJOS[giro%DIBUJOS.length][2],semana:tipo=='B'&&dia==6?partes.filter(x=>x.publicar_t>AHORA-7*86400).map(x=>({fecha:madrid(x.publicar_t),...q(x,['titular','entradilla','puntos'])})):null});
+    e.ia=await redacta({cfg,raiz:RAIZ,mes:hoy.slice(0,7),parte:mio,cierre:e.aldia?{avisos:e.cierre,...e.aldia}:e.cierre,raxxla:e.raxxla,dibujo:DIBUJOS[giro%DIBUJOS.length][2],semana:tipo=='B'&&dia==6?partes.filter(x=>x.publicar_t>AHORA-7*86400).map(x=>({fecha:madrid(x.publicar_t),...q(x,['titular','entradilla','puntos'])})):null});
     if(escribe(f,e))console.log('Edición',id,'· tipo',tipo,'· parte n.º',p.numero)}
   // índice de la hemeroteca
   const I=indice()
     .sort((a,b)=>a.fecha===b.fecha?(a.parte.publicar_t||0)-(b.parte.publicar_t||0):a.fecha<b.fecha?-1:1).map(e=>({id:e.id,tipo:e.tipo,fecha:e.fecha,numero:e.numero,titular:limpia(e.parte.titular).replace(/\[\[|\]\]/g,''),...(e.rotulo?{rotulo:e.rotulo}:{})}));
   if(escribe('ediciones/indice.json',I))console.log('Hemeroteca:',I.length,'ediciones');
 }
-await main();
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))await main();

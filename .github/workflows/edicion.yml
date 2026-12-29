@@ -34,6 +34,7 @@ jobs:
       - name: Hacer la edición
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: node tools/generar.mjs
       - name: Guardar
         id: guarda

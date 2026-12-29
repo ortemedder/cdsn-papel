@@ -14,6 +14,7 @@ async function lee(f){if(FUENTE){const p=path.join(FUENTE,f);return fs.existsSyn
 const json=t=>{try{return JSON.parse(t)}catch{return null}};
 const madrid=t=>new Date(t*1000).toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'});
 const hora=t=>new Date(t*1000).toLocaleTimeString('es-ES',{timeZone:'Europe/Madrid',hour:'2-digit',minute:'2-digit'});
+const anios=(a,b)=>a?Number(b.slice(0,4))-Number(a.slice(0,4))+(b.slice(5)>=a.slice(5)?1:0):1;   // año de publicación: cambia en el aniversario del primer número
 const dias=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/864e5);
 const limpia=s=>String(s||'').replace(/\*\*/g,'').replace(/[\p{Extended_Pictographic}\uFE0F\u200D▲▼➖]/gu,'').replace(/\s+/g,' ').trim();
 const escribe=(f,o)=>{const t=JSON.stringify(o,null,1)+'\n',p=path.join(RAIZ,f);if(fs.existsSync(p)&&fs.readFileSync(p,'utf8')===t)return false;fs.writeFileSync(p,t);return true};
@@ -83,7 +84,7 @@ async function main(){
     const conImg=AN.filter(a=>a.img),sel=[];for(let i=0;i<Math.min(4,conImg.length);i++)sel.push(conImg[(giro+i)%conImg.length]);
     for(const a of sel)a.img=await copiaImagen(a.img);
     const q=(o,K)=>Object.fromEntries(K.filter(k=>o[k]!==undefined).map(k=>[k,o[k]]));
-    const e={id,tipo,fecha,anio:Number(fecha.slice(0,4))+1286-3311,numero:P.inicio?dias(P.inicio,fecha)+1:null,giro,
+    const e={id,tipo,fecha,anio:anios(P.inicio,fecha),numero:P.inicio?dias(P.inicio,fecha)+1:null,giro,
       parte:q(p,['titular','entradilla','puntos','hacer','oportunidad','riesgo','edicion','numero','ctrl','publicar_t']),hora:hora(p.publicar_t),diaParte:madrid(p.publicar_t),dibujo:DIBUJOS[giro%DIBUJOS.length][0],pie:DIBUJOS[giro%DIBUJOS.length][1],
       cierre:esp?[]:cierre(F,p),influencia:R,conflictos:conflictos(A,R),resultados:resultados(F,AHORA),obras:obras(F),
       comunicados:C,raxxla:RX?q(RX,['n','desde','hasta','senal','abiertas','cerradas','frase']):null,excursion:exc,

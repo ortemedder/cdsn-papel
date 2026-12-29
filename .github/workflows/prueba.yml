@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 22}
-      - run: npm ci --prefix tools
+      - run: cd tools && npm ci --ignore-scripts
       - run: node tools/generar.mjs --semana 2026-12-30
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

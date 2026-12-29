@@ -7,6 +7,8 @@ El periódico diario de Caballeros de Sion (CDSN), escuadrón de Elite Dangerous
 
 ## Ajustes (`config.json`)
 
+- `diaria_hasta`: último día con edición diaria. Después solo salen los SITREP FLASH y la edición semanal.
+- `prueba`: aviso de «edición de prueba» para las ediciones entre `desde` y `hasta`.
 - `hora`: a partir de qué hora de Madrid sale la edición del día. Si no hay parte nuevo, espera a que llegue.
 - `pliegues`: con `true` se ven las marcas de doblez en pantalla. Al imprimir no salen.
 - `ia.activa`: con `false` el periódico sale igual, con los textos del parte.

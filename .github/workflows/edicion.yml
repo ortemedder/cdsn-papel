@@ -52,7 +52,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ steps.guarda.outputs.nuevo }}" != "si" ] && [ "${{ github.event_name }}" = "schedule" ]; then exit 0; fi
+          if [ "${{ steps.guarda.outputs.nuevo }}" != "si" ] && [ "${{ github.event_name }}" != "push" ]; then exit 0; fi
           if gh api "repos/$GITHUB_REPOSITORY/pages" >/dev/null 2>&1; then echo "publicar=si" >> "$GITHUB_OUTPUT"; else echo "GitHub Pages está apagado: no se publica"; fi
   publicar:
     needs: edicion

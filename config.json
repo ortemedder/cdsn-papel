@@ -1,6 +1,12 @@
 {
-  "_ayuda": "Ajustes del periódico. hora: a partir de qué hora de Madrid sale la edición del día (si esa noche no hubo parte nuevo, espera a que llegue). pliegues: true dibuja las marcas de doblez en pantalla (al imprimir no salen). ia.activa: false apaga la redacción con IA y el periódico sale igual, con los textos del parte. ia.espera_min: minutos que espera al lote (la API por lotes cuesta la mitad); si no llega, sale sin IA. ia.tope_usd_mes: gasto máximo de IA al mes en dólares; al llegar, sigue sin IA hasta el mes siguiente.",
+  "_ayuda": "Ajustes del periódico. hora: a partir de qué hora de Madrid sale la edición del día (si esa noche no hubo parte nuevo, espera a que llegue). diaria_hasta: último día con edición diaria; después solo salen los SITREP FLASH y la semanal. prueba: aviso de «edición de prueba» que llevan las ediciones entre esas dos fechas. pliegues: true dibuja las marcas de doblez en pantalla (al imprimir no salen). ia.activa: false apaga la redacción con IA y el periódico sale igual, con los textos del parte. ia.espera_min: minutos que espera al lote (la API por lotes cuesta la mitad); si no llega, sale sin IA. ia.tope_usd_mes: gasto máximo de IA al mes en dólares; al llegar, sigue sin IA hasta el mes siguiente.",
   "hora": "07:00",
+  "diaria_hasta": "2026-12-31",
+  "prueba": {
+    "desde": "2026-12-30",
+    "hasta": "2026-12-31",
+    "texto": "Buscamos fallos antes de la edición semanal. Si ves alguno, cuéntaselo a Ortem Ed Der."
+  },
   "pliegues": false,
   "ia": {
     "activa": true,

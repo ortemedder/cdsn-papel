@@ -98,6 +98,7 @@ async function main(){
   const flash=p=>p.edicion=='FLASH',hacer=[],normal=partes.filter(p=>!flash(p)).pop(),fl=partes.filter(flash).pop();
   const ya=indice().filter(e=>e.tipo!='C').map(e=>e.parte.publicar_t),ultimo=Math.max(0,...ya);
   if(existe(hoy))console.log('La edición de hoy ya está hecha.');
+  else if(cfg.diaria_hasta&&hoy>cfg.diaria_hasta)console.log('La edición diaria terminó el',cfg.diaria_hasta+'.');
   else if(hora(AHORA)<(cfg.hora||'07:00'))console.log('Aún no son las',cfg.hora||'07:00','en Madrid.');
   else if(!normal||normal.publicar_t<=ultimo||AHORA-normal.publicar_t>36*3600)console.log('No hay parte nuevo desde la última edición: se espera al siguiente.');
   else hacer.push([normal,hoy,false]);
@@ -119,6 +120,7 @@ async function main(){
       comunicados:C,raxxla:RX?q(RX,['n','desde','hasta','senal','abiertas','cerradas','frase']):null,excursion:exc,
       nave:nv?{nombre:nombreNave[nv.nombre]||nv.nombre[0].toUpperCase()+nv.nombre.slice(1),historia:nv.historia||'',sirve:nv.sirve||''}:null,
       bitacora:on('bitacora')?bitacora(tb).filter(b=>b.fecha<=fecha).sort((a,b)=>a.fecha<b.fecha?1:-1).slice(0,3).map(b=>q(b,['fecha','titulo','quien','texto'])):[],anuncios:sel};
+    const pb=cfg.prueba;if(pb?.texto&&!esp&&fecha>=pb.desde&&fecha<=pb.hasta)e.prueba=pb.texto;
     if(!esp)e.aldia=alDia(await datosDeEntonces(p.publicar_t),F,e.parte);
     if(e.aldia)console.log('Al cierre:',[e.aldia.entradilla,...e.aldia.puntos,...e.aldia.hacer].filter(Boolean).length,'líneas');
     const mio=q(p,['titular','entradilla','puntos','hacer','riesgo']);

@@ -25,6 +25,7 @@ const CRED=e=>LEGAL+credIA(e)+' Excursiones: catálogo GEC de EDAstro, CC BY-NC-
 // ---- lo que ha cambiado desde que se escribió el parte: va delante del texto, para que el corte de portada no lo esconda ----
 const acP=t=>t?`<p class="ac"><b>Al cierre.</b> ${T(t)}</p>`:'',cu=x=>(x.ac||'')+parrafos(x.x);
 
+const prueba=e=>e.prueba?`<div class="prueba"><b>Edición de prueba</b> ${esc(e.prueba)}</div>`:'';
 // ---- piezas comunes: salen de la edición y las usan las hojas y la lectura ----
 function piezas(e){
   const p=e.parte,ia=e.ia||{},al=e.aldia||{},z={e,p,ac:acP(al.entradilla)};
@@ -90,7 +91,7 @@ function paginasA(z,pg){const{e,p}=z,ANU=e.anuncios||[],c0=z.com[0],P=z.puntos,L
   const huecos=P.slice(1).slice(-3),ult=z.rx?{t:z.rxT,h:parrafos(z.rx.senal),s:'raxxla'}:P[1]&&{t:P[1].t,h:parrafos(P[1].x),s:'frentes'};
   const caja=(t,h,s,c='',st='')=>`<div class="col bnd ${c}"${st}><h2>${T(corto(t),false)}</h2><div class="txt f1" data-sig="${pg(s)}">${h}</div></div>`;
   L.push(['portada',()=>`<div class="cab"><div class="oreja"><b>${p.edicion=='ESP'?'Especial':'Diario'}</b>${parteDe}</div><div><div class="man">La Crónica de Sion</div><div class="lema">Veritas est vita</div></div><div class="oreja"><b>${esc(p.ctrl??'')} sistemas</b>bajo control de<br>Caballeros de Sion</div></div>
-<div class="fecha"><span>Año ${romano(e.anio)} · Número ${e.numero}</span><span>Phillips Hub, Benapus. ${DIA(e.fecha)}</span><span>Ejemplar gratuito</span></div><hr>
+<div class="fecha"><span>Año ${romano(e.anio)} · Número ${e.numero}</span><span>Phillips Hub, Benapus. ${DIA(e.fecha)}</span><span>Ejemplar gratuito</span></div><hr>${prueba(e)}
 <div class="g" style="grid-template-rows:minmax(0,1fr) 45mm auto"><div class="col p"><h3>Órdenes del día</h3><h2>Qué hacer hoy</h2><div class="txt f1" data-items>${hacerL(z,6)}</div>${cierreH(e).slice(0,1).map(c=>`<div class="fl"></div><h3>Al cierre</h3><h2>${T(c.titulo,false)}</h2><p>${T(c.texto)}</p>`).join('')}</div>
 <div class="col lead" style="grid-column:2/5">${h1(z.titular)}${z.dk?`<div class="dk">${T(z.dk,false)}</div>`:''}${foto(`img/${e.dibujo}.jpg`,'',36)}<div class="pie">${T(z.pie,false)} Dibujo de La Crónica.</div><div class="txt kk" style="height:33mm" data-sig="${pg('frentes')}">${z.ac+parrafos(z.entr)}${P[0]?`<h4>${T(P[0].t,false)}</h4>${cu(P[0])}`:''}</div></div>
 <div class="col u">${c0?`<h3>Comunicado</h3>${c0.img?img(c0.img):''}<h2 style="margin-top:1.5mm">${T(c0.titulo,false)}</h2><div class="txt f1" data-sig="${pg('comunicados')}">${parrafos(c0.texto)}</div>`:`<h3>Bitácora</h3><div class="txt f1">${bitH(e)||parrafos(p.oportunidad)}</div>`}</div>
@@ -117,7 +118,7 @@ function reporta(z){   // página 3 del fin de semana: el reportaje de la semana
 function paginasB(z,pg){const{e,p}=z,P=z.puntos,A=e.anuncios||[],rp=reporta(z),x=e.excursion,f=z.fotoB,L=[],so=sopa(e);
   const tz=[rp&&{k:rp.k,t:rp.t,h:parrafos(rp.dk||rp.x),s:'reportaje'},x&&{k:'Excursión',t:x.nombre,h:parrafos(x.texto),s:'ocio'},z.rx&&{k:'Raxxla',t:z.rxT,h:parrafos(z.rx.senal),s:'ocio'},P[2]&&{k:'Conflictos',t:P[2].t,h:parrafos(P[2].x),s:'semana'},P[3]&&{k:'Conflictos',t:P[3].t,h:parrafos(P[3].x),s:'semana'}].filter(Boolean).slice(0,3);
   const ci=cierreH(e).slice(0,2);
-  L.push(['portada',()=>`<div class="fds"><b>Edición fin de semana</b><span>Dentro: los frentes, ${pg.n('semana')} · ${rp?`${rp.k=='La semana'?'la semana':'reportaje'}, ${pg.n('reportaje')} · `:''}${z.rx?'Raxxla y ocio':'ocio y sopa de letras'}, ${pg.n('ocio')}</span></div><div class="man">La Crónica de Sion</div><div class="fecha"><span>${DIA(e.fecha)}</span><span>Año ${romano(e.anio)} · Número ${e.numero}</span><span>Phillips Hub, Benapus</span><span>Ejemplar gratuito</span></div>
+  L.push(['portada',()=>`<div class="fds"><b>Edición fin de semana</b><span>Dentro: los frentes, ${pg.n('semana')} · ${rp?`${rp.k=='La semana'?'la semana':'reportaje'}, ${pg.n('reportaje')} · `:''}${z.rx?'Raxxla y ocio':'ocio y sopa de letras'}, ${pg.n('ocio')}</span></div><div class="man">La Crónica de Sion</div><div class="fecha"><span>${DIA(e.fecha)}</span><span>Año ${romano(e.anio)} · Número ${e.numero}</span><span>Phillips Hub, Benapus</span><span>Ejemplar gratuito</span></div>${prueba(e)}
 <div class="g" style="grid-template-rows:minmax(0,1fr) 74mm 37mm"><div class="col" style="grid-column:1/7">${foto(f.u,'',50)}<div class="pie" style="margin-bottom:0">${f.t}${f.s?` Página ${pg.n(f.s)}.`:''} <span class="cr">${f.c}</span></div></div>
 <div class="col lead" style="grid-column:1/5">${h1(z.titular)}${z.dk?`<div class="dk">${T(z.dk,false)}</div>`:''}<div class="txt kk f1" style="--k:2" data-sig="${pg('semana')}">${z.ac+parrafos(z.entr)}${P.slice(0,2).map(x=>`<h4>${T(x.t,false)}</h4>${cu(x)}`).join('')}</div></div>
 <div class="col rail" style="grid-column:5/7">${ci.map((c,i)=>`<div class="bl"${i?' data-op':''}><h3>Al cierre</h3><h2>${T(c.titulo,false)}</h2><div class="ni"><p>${T(c.texto)}</p></div></div>`).join('')}<div class="bl col f1" style="margin:0"><h3>Qué hacer hoy</h3><div class="txt f1" data-items>${hacerL(z,6)}</div></div></div>
@@ -167,7 +168,7 @@ function monta(e,cont){
 // ---- lectura: todo en una columna ----
 function lectura(e,c){const z=piezas(e),{p}=z,S=[],s=(k,t,h)=>h&&S.push(`<section>${k?`<h3>${k}</h3>`:''}${t?`<h2>${T(t,false)}</h2>`:''}${h}</section>`),x=e.excursion,C=e.tipo=='C';
   const im=(u,pie,cl='g')=>u?img(u,cl)+(pie?`<div class="pie">${pie}</div>`:''):'',rp=e.tipo=='B'?reporta(z):null;
-  let h=`${e.tipo=='B'?'<div class="fds">Edición fin de semana</div>':''}<div class="man">${C?'LA CRÓNICA DE SION':'La Crónica de Sion'}</div><div class="fechaL"><span>${DIA(e.fecha)}</span><span>Año ${romano(e.anio)} · N.º ${e.numero}</span></div>${C?`<h1>${T(granTitular(z),false)}</h1><div class="dk">${T(z.titular,false)}</div>`:`<h1>${T(z.titular,false)}</h1>${z.dk?`<div class="dk">${T(z.dk,false)}</div>`:''}`}
+  let h=`${e.tipo=='B'?'<div class="fds">Edición fin de semana</div>':''}<div class="man">${C?'LA CRÓNICA DE SION':'La Crónica de Sion'}</div><div class="fechaL"><span>${DIA(e.fecha)}</span><span>Año ${romano(e.anio)} · N.º ${e.numero}</span></div>${prueba(e)}${C?`<h1>${T(granTitular(z),false)}</h1><div class="dk">${T(z.titular,false)}</div>`:`<h1>${T(z.titular,false)}</h1>${z.dk?`<div class="dk">${T(z.dk,false)}</div>`:''}`}
 <div>${e.tipo=='B'?im(z.fotoB.u,`${z.fotoB.t} <span class="cr">${z.fotoB.c}</span>`,''):im(`img/${e.dibujo}${C?'-trama.png':'.jpg'}`,T(z.pie,false)+' Dibujo de La Crónica.','')}${z.ac+parrafos(z.entr)}</div>`;
   cierreH(e).forEach(k=>s('Al cierre',k.titulo,`<p>${T(k.texto)}</p>`));s('Órdenes del día','Qué hacer hoy',z.hacer.length?hacerL(z,12,true):'');
   z.puntos.forEach((q,i)=>s(i?'':'Los frentes',q.t,cu(q)));s('','La oportunidad',p.oportunidad?parrafos(p.oportunidad):'');

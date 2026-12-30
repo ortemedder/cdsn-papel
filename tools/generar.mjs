@@ -30,6 +30,11 @@ function semanal(t,claves,fecha){const ini=(String(t).match(/^inicio:\s*(\d{4}-\
   const B=bloques(String(t).replace(/^inicio:.*$/m,'')).filter(L=>!apagado(L));if(!B.length)return null;const L=B[Math.floor(dias(ini,fecha)/7)%B.length].filter(Boolean);return{nombre:L[0],...campos(L.slice(1),claves)}}
 function bitacora(t){return bloques(t).filter(L=>!apagado(L)).map(L=>campos(L.filter(Boolean),['fecha','icono','titulo','sistema','quien','id'])).filter(b=>b.titulo&&b.fecha)}
 
+function cargos(t){   // cargos.txt: «cargo: plural | singular» y debajo «Nombre | lo que se cuenta»
+  const C=[];let g='',u='';for(const b of String(t||'').split('\n')){const l=b.trim();if(!l||l.startsWith('#'))continue;const m=l.match(/^cargo:\s*(.+)$/i),[a,...r]=(m?m[1]:l).split('|').map(x=>x.trim());
+    if(m){g=a;u=r[0]||a}else if(g&&a)C.push({nombre:a,cargo:u,grupo:g,frase:r.join(' | ')})}return C}
+const slug=n=>n.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+
 // ---- parte ----
 const roto=p=>!!(p.roto||p.perdido||/^\s*\{/.test(p.entradilla||'')||(!(p.puntos||[]).length&&!(p.hacer||[]).length));
 const nombreNave={cobramkiii:'Cobra Mk III',panthermkii:'Panther Clipper Mk II',ferdelance:'Fer-de-Lance'};
@@ -89,7 +94,7 @@ const indice=()=>fs.readdirSync(path.join(RAIZ,'ediciones')).filter(f=>/^\d{4}-\
 const DIBUJOS=[['mesa','Oficiales ante el mapa del sector.','Tres oficiales con traje espacial alrededor de una mesa con un mapa estelar holográfico, en un puente de mando'],['nave','Salida de una patrulla.','Una nave de combate sale de una estación con anillo giratorio; al fondo, un planeta con anillos'],['vigia','Un observador sigue el paso de la flota.','Un astronauta con prismáticos en una luna mira pasar una nave ante un planeta con anillos'],['bandera','La bandera de la facción, sobre el cañón.','Un astronauta planta una bandera que dice Territorio CDSN al borde de un cañón con una ciudad al fondo'],['piloto','Un piloto, pendiente de las alertas.','Un piloto con casco a los mandos de su cabina, con avisos y un mapa estelar holográfico']];
 
 async function main(){
-  const[ia,al,fa,aj,tn,ta,tb,tr,te,tv]=await Promise.all(['cronica_ia.json','alertas.json','faccion.json','ajustes.json','noticia_fija.txt','anuncios.txt','bitacora.txt','raxxla_parte.json','excursiones.txt','nave_semana.txt'].map(lee));
+  const[ia,al,fa,aj,tn,ta,tb,tr,te,tv,tc]=await Promise.all(['cronica_ia.json','alertas.json','faccion.json','ajustes.json','noticia_fija.txt','anuncios.txt','bitacora.txt','raxxla_parte.json','excursiones.txt','nave_semana.txt','cargos.txt'].map(lee));
   const P=json(ia),F=json(fa)||{},A=json(al);if(!P||!Array.isArray(P.partes))throw Error('cronica_ia.json no se puede leer');
   const AJ=json(aj)||{},on=k=>AJ[k]!==false;
   const partes=P.partes.filter(p=>!roto(p)&&(p.publicar_t||p.t||0)<=AHORA).map(p=>({...p,publicar_t:p.publicar_t||p.t}));
@@ -117,13 +122,15 @@ async function main(){
     for(const c of C)if(c.img)c.img=await copiaImagen(c.img);
     const conImg=AN.filter(a=>a.img),sel=[];for(let i=0;i<Math.min(4,conImg.length);i++)sel.push(conImg[(giro+i)%conImg.length]);
     for(const a of sel)a.img=await copiaImagen(a.img);
+    const CG=!esp&&on('cargos')?cargos(tc):[];for(const c of CG)c.img=await copiaImagen(`miembros/${slug(c.nombre)}.jpg`);   // los mandos, y una persona por turno para «Conoce a tus mandos»
+    const GE=CG.filter(c=>c.frase),con=GE.length?GE[(sem?Math.floor(giro/7):giro)%GE.length]:null;
     const q=(o,K)=>Object.fromEntries(K.filter(k=>o[k]!==undefined).map(k=>[k,o[k]]));
     const e={id,tipo,fecha,anio:anios(P.inicio,fecha),numero:cfg.diaria_hasta&&fecha>cfg.diaria_hasta?Math.max(0,...indice().map(x=>x.numero||0))+1:P.inicio?dias(P.inicio,fecha)+1:null,giro,
       parte:q(p,['titular','entradilla','puntos','hacer','oportunidad','riesgo','edicion','numero','ctrl','publicar_t']),hora:hora(p.publicar_t),diaParte:madrid(p.publicar_t),dibujo:DIBUJOS[giro%DIBUJOS.length][0],pie:DIBUJOS[giro%DIBUJOS.length][1],
       cierre:esp?[]:cierre(F,p),influencia:R,conflictos:conflictos(A,R),resultados:resultados(F,AHORA),obras:obras(F),
       comunicados:C,raxxla:RX?q(RX,['n','desde','hasta','senal','abiertas','cerradas','frase']):null,excursion:exc,
       nave:nv?{nombre:nombreNave[nv.nombre]||nv.nombre[0].toUpperCase()+nv.nombre.slice(1),historia:nv.historia||'',sirve:nv.sirve||''}:null,
-      bitacora:on('bitacora')?bitacora(tb).filter(b=>b.fecha<=fecha).sort((a,b)=>a.fecha<b.fecha?1:-1).slice(0,3).map(b=>q(b,['fecha','titulo','quien','texto'])):[],anuncios:sel};
+      bitacora:on('bitacora')?bitacora(tb).filter(b=>b.fecha<=fecha).sort((a,b)=>a.fecha<b.fecha?1:-1).slice(0,3).map(b=>q(b,['fecha','titulo','quien','texto'])):[],anuncios:sel,...(CG.length?{cargos:CG.map(c=>q(c,['nombre','cargo','grupo','img'])),conoce:con}:{})};
     const pb=cfg.prueba;if(pb?.texto&&!esp&&fecha>=pb.desde&&fecha<=pb.hasta)e.prueba=pb.texto;
     if(tipo=='S'){
       const pil=partes.filter(x=>x.publicar_t>=AHORA-7*86400).flatMap(x=>x.puntos||[]).filter(x=>/piloto/i.test(x.titulo||'')&&/acciones|misiones/.test(x.texto||'')).pop();e.pilotos=pil?pil.texto:'';

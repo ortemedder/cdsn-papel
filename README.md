@@ -53,6 +53,7 @@ Al hacer la edición, `alDia` (tools/generar.mjs) compara el `faccion.json` que 
 - `Hemeroteca/AÑO/MES`: un PDF por edición, el mismo que da «Imprimir o PDF» (`tools/pdf/pdf.mjs`).
 - `Copia completa`: por cada edición semanal, un zip de este repositorio, otro de `cdsn-web` y otro de `cdsn-datos`.
 - `Datos diarios` (`tools/archivo.sh`): `cdsn-datos` como estaba al acabar cada día, desde el 8 de noviembre de 2026, y en `Contribuciones` el resumen diario de esa pestaña de la web.
+- `Datos anuales` (`tools/archivo.sh`): el año entero sacado de EDDN (`anual/original`).
 - `Imagenes en grande` (`tools/archivo.sh`): todas las versiones de las imágenes de `cdsn-web`, y las fotos de las excursiones como están en el catálogo GEC de EDAstro.
 - `Copia completa/Historial`: los cambios de `cdsn-web` y `cdsn-datos` semana a semana (`tools/copias.sh`). Para recuperar el historial entero, con los archivos en una carpeta: `git clone -b main "cdsn-datos historial hasta 2026-12-26.bundle" datos` y, dentro de `datos`, `git pull "../ARCHIVO" main` con los demás, por orden de fecha.
 

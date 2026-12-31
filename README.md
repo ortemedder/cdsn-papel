@@ -41,3 +41,12 @@ Periódico de aficionados, no oficial y sin ánimo de lucro, creado con material
 
 ## Noticias al día («Al cierre»)
 Al hacer la edición, `alDia` (tools/generar.mjs) compara el `faccion.json` que había al escribirse el parte (historial de cdsn-datos) con el de ahora, para cada sistema marcado con `[[ ]]` en el parte. Si cambia un conflicto, el marcador, el control o la influencia (1 punto o más), o si llega un dato nuevo donde el parte avisaba de que era viejo, añade una línea «Al cierre» en esa noticia. El texto del parte no se toca. Si el historial no se puede leer, la edición sale sin esas líneas.
+
+## Archivo en MEGA
+
+`.github/workflows/mega.yml` guarda el periódico en una cuenta de MEGA con MEGAcmd, en la carpeta `Cronica de Sion`:
+
+- `Hemeroteca/AÑO/MES`: un PDF por edición, el mismo que da «Imprimir o PDF» (`tools/pdf/pdf.mjs`).
+- `Copia completa`: un zip con todo el repositorio por cada edición semanal.
+
+Se lanza al salir cada edición y en un repaso diario. Sube solo lo que falta y no borra nada. Si falla, el periódico sale igual. Necesita los secretos `MEGA_EMAIL` y `MEGA_PASSWORD`, y la cuenta sin verificación en dos pasos. Para volver a subir una edición corregida: Actions › mega › Run workflow, con su fecha en `rehacer`.

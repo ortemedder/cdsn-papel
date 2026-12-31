@@ -37,7 +37,7 @@ Para probar otro día: `node tools/generar.mjs --semana AAAA-MM-DD` (escribe en 
 
 ## El año entero (`anual/`)
 
-`anual/2026.json` resume un año de datos de EDDN: influencia de CDSN por sistema, sus dos grandes rivales y los conflictos. Se hace una vez con `node tools/anual.mjs CARPETA 2026`. De ahí salen «Tal día como hoy» (diaria y semanal) y «La biografía de un sistema» (un sistema distinto cada sábado). Los textos los escribe el programa, sin IA. Si falta el archivo o ese día no hay datos, la sección no sale.
+`anual/2026.json` resume un año de datos de EDDN: influencia de CDSN por sistema, sus dos grandes rivales y los conflictos. Se hace una vez con `node tools/anual.mjs CARPETA 2026`. De ahí salen «Tal día como hoy» (diaria y semanal) y «La biografía de un sistema» (un sistema distinto cada sábado). Los conflictos y su final son los del historial original; del 27 al 30 de diciembre se completó con `cdsn-datos`. Los textos los escribe el programa, sin IA. Si falta el archivo o ese día no hay datos, la sección no sale.
 
 ## Créditos
 

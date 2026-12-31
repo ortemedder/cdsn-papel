@@ -47,6 +47,7 @@ Al hacer la edición, `alDia` (tools/generar.mjs) compara el `faccion.json` que 
 `.github/workflows/mega.yml` guarda el periódico en una cuenta de MEGA con MEGAcmd, en la carpeta `Cronica de Sion`:
 
 - `Hemeroteca/AÑO/MES`: un PDF por edición, el mismo que da «Imprimir o PDF» (`tools/pdf/pdf.mjs`).
-- `Copia completa`: un zip con todo el repositorio por cada edición semanal.
+- `Copia completa`: por cada edición semanal, un zip de este repositorio, otro de `cdsn-web` y otro de `cdsn-datos`.
+- `Copia completa/Historial`: los cambios de `cdsn-web` y `cdsn-datos` semana a semana (`tools/copias.sh`). Para recuperar el historial entero, con los archivos en una carpeta: `git clone -b main "cdsn-datos historial hasta 2026-12-26.bundle" datos` y, dentro de `datos`, `git pull "../ARCHIVO" main` con los demás, por orden de fecha.
 
 Se lanza al salir cada edición y en un repaso diario. Sube solo lo que falta y no borra nada. Si falla, el periódico sale igual. Necesita los secretos `MEGA_EMAIL` y `MEGA_PASSWORD`, y la cuenta sin verificación en dos pasos. Para volver a subir una edición corregida: Actions › mega › Run workflow, con su fecha en `rehacer`.

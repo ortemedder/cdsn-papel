@@ -1,8 +1,10 @@
-# Archivo del periódico en MEGA. Hemeroteca: un PDF por edición. Copia completa: un zip con todo, uno por semanal.
+# Archivo del periódico en MEGA. Hemeroteca: un PDF por edición. Copia completa: un zip por semanal del periódico, la web y los datos del clan.
 # Sube solo lo que falta, así que un día fallido se recupera en la siguiente. No borra nada de MEGA.
 # Los registros son públicos: aquí no se escribe nunca lo que responde MEGA al entrar.
 name: mega
 on:
+  push:      # PRUEBA: quitar antes de fusionar
+    branches: [claude/project-thread-xvcbji]
   workflow_dispatch:
     inputs:
       rehacer:
@@ -89,6 +91,8 @@ jobs:
             const no = ids.filter(i=>!hay.has(`La Cronica de Sion ${i}.pdf`));
             console.log(`${ids.length-no.length} de ${ids.length} periódicos están en MEGA`);
             if (no.length) { console.log("::error::Faltan: "+no.join(", ")); process.exit(1); }'
+      - name: Copia de la web y de los datos del clan
+        run: tools/copias.sh /tmp/cop.txt "$COP"
       - name: Salir de MEGA
         if: always()
         run: mega-logout >/dev/null 2>&1 || true

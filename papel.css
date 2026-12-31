@@ -106,3 +106,4 @@ table{border-collapse:collapse;width:100%}.bolsa td:last-child{text-align:right;
 
 /* ---- «Al cierre»: dato posterior al parte ---- */
 p.ac{border-left:.7mm solid;padding-left:1.6mm;margin-bottom:.9mm}.hoja p.ac{text-indent:0;text-align:left}.hoja p.ac+p{text-indent:0}.tB p.ac{border-color:var(--acento)}
+.hc{font-size:.82em;font-weight:400;opacity:.8;margin-left:.35em;white-space:nowrap}

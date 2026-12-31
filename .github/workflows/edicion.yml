@@ -22,6 +22,7 @@ jobs:
       pages: read
     outputs:
       publicar: ${{ steps.pub.outputs.publicar }}
+      nuevo: ${{ steps.guarda.outputs.nuevo }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -83,3 +84,16 @@ jobs:
       - id: web2
         if: steps.web.outcome == 'failure'
         uses: actions/deploy-pages@v4
+  # Avisa a mega.yml de que hay edición nueva. Va aparte: si MEGA falla, el periódico ya ha salido.
+  mega:
+    needs: edicion
+    if: needs.edicion.outputs.nuevo == 'si'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    continue-on-error: true
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run mega.yml --repo "$GITHUB_REPOSITORY" --ref main

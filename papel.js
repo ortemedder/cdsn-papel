@@ -70,9 +70,13 @@ function sopa(e){   // sopa de letras con sistemas del parte: siempre igual para
 
 // ---- detalles de periódico: código QR que abre la edición, el tiempo, sumario y mancheta ----
 const WEB='https://ortemedder.github.io/cdsn-papel/';
-function codigo(e,t='Esta edición, en tu móvil'){const q=qrcode(0,'M');q.addData(WEB+'#'+e.id);q.make();const n=q.getModuleCount();let d='';
+const PDFS='https://mega.nz/folder/BO9kVLwZ#ahae4t_EZxDf5sBBwjwegQ';   // hemeroteca en PDF: carpeta de MEGA de solo lectura; lo que va tras # es la clave del enlace
+function codigo(e,t='Esta edición, en tu móvil',u=WEB+'#'+e.id){const q=qrcode(0,'M');q.addData(u);q.make();const n=q.getModuleCount();let d='';
   for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x)){let k=1;while(x+k<n&&q.isDark(y,x+k))k++;d+=`M${x} ${y}h${k}v1h-${k}z`;x+=k-1}
-  return`<div class="qr"><svg viewBox="-3 -3 ${n+6} ${n+6}" shape-rendering="crispEdges" role="img" aria-label="Código QR de esta edición"><path d="${d}"/></svg><span>${t}</span></div>`}
+  return`<div class="qr"><svg viewBox="-3 -3 ${n+6} ${n+6}" shape-rendering="crispEdges" role="img" aria-label="Código QR: ${esc(t)}"><path d="${d}"/></svg><span>${t}</span></div>`}
+// aviso propio del periódico (config.json, «aviso»): en las hojas ocupa el sitio de un anuncio, con un QR a la hemeroteca en PDF
+const avisoH=(e,c='ad')=>`<div class="${c} avi">${codigo(e,'Ábrela en el móvil',PDFS)}<div><b>${T(e.aviso.titulo,false)}</b><i>${T(e.aviso.sub,false)}</i>${parrafos(e.aviso.texto)}</div></div>`;
+const pdfsL=()=>`<section class="pdfs"><h2>La hemeroteca, en PDF</h2><p>Todos los números, por año y mes, para leer, descargar o imprimir.</p><a href="${PDFS}" target="_blank" rel="noopener">Hemeroteca en PDF</a></section>`;
 const ICO={sol:'<circle cx="12" cy="12" r="4.6" fill="currentColor"/><path d="M12 1.5v3.6M12 18.9v3.6M1.5 12h3.6M18.9 12h3.6M4.6 4.6l2.5 2.5M16.9 16.9l2.5 2.5M4.6 19.4l2.5-2.5M16.9 7.1l2.5-2.5"/>',lluvia:'<path d="M6.5 13.5a4 4 0 0 1 .4-8 5.4 5.4 0 0 1 10.2 1.1 3.5 3.5 0 0 1 .4 6.9z"/><path d="M8 16.5l-1.4 4M12.4 16.5l-1.4 4M16.8 16.5l-1.4 4"/>',rayo:'<path d="M6.5 12.5a4 4 0 0 1 .4-8 5.4 5.4 0 0 1 10.2 1.1 3.5 3.5 0 0 1 .4 6.9z" fill="currentColor"/><path d="M13 13.5l-3.4 4.6h4l-2.6 4.6"/>',viento:'<path d="M2 8.5h12a3 3 0 1 0-3-3M2 13h17a3 3 0 1 1-3 3M2 17.5h9a2.3 2.3 0 1 1-2.3 2.3"/>'};
 const ico=k=>`<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[k]}</svg>`;
 function tiempo(e,n){const S=e.influencia&&e.influencia.semana;if(!S||!(S.suben.length+S.bajan.length))return'';const v=new Set(),F=[];
@@ -101,7 +105,7 @@ function paginasA(z,pg){const{e,p}=z,ANU=e.anuncios||[],c0=z.com[0],P=z.puntos,L
 <div class="col lead" style="grid-column:2/5">${h1(z.titular)}${z.dk?`<div class="dk">${T(z.dk,false)}</div>`:''}${foto(`img/${e.dibujo}.jpg`,'',36)}<div class="pie">${T(z.pie,false)} Dibujo de La Crónica.</div><div class="txt kk" style="height:33mm" data-sig="${pg('frentes')}">${z.ac+parrafos(z.entr)}${P[0]?`<h4>${T(P[0].t,false)}</h4>${cu(P[0])}`:''}</div></div>
 <div class="col u">${c0?`<h3>Comunicado</h3>${c0.img?img(c0.img):''}<h2 style="margin-top:1.5mm">${T(c0.titulo,false)}</h2><div class="txt f1" data-sig="${pg('comunicados')}">${parrafos(c0.texto)}</div>`:`<h3>Bitácora</h3><div class="txt f1">${bitH(e)||parrafos(p.oportunidad)}</div>`}</div>
 ${huecos.map((x,i)=>caja(x.t,cu(x),'frentes',i?'':'p',huecos.length==3&&i==1||huecos.length<3&&!i?` style="grid-column:span ${huecos.length==3?2:4-huecos.length+1}"`:'')).join('')}${ult?caja(ult.t,ult.h,ult.s,'u',huecos.length?'':' style="grid-column:1/6"'):''}
-<div class="ads">${ANU.length?anun(ANU[0]):''}${sumario(z,pg)}</div></div><div class="legal">${LEGAL}${credIA(e)}</div>`]);
+<div class="ads">${e.aviso?avisoH(e):ANU.length?anun(ANU[0]):''}${sumario(z,pg)}</div></div><div class="legal">${LEGAL}${credIA(e)}</div>`]);
   L.push(['frentes',n=>`${folio(pg.n('frentes'),'Los frentes',e)}<div class="g" style="grid-template-rows:minmax(0,1fr) auto ${n<1&&ANU[2]?'auto':''}">
 <div class="col p" style="grid-column:1/4">${h1(P[0]?P[0].t:'El parte del día')}<div class="pie">Viene de la portada</div>${n<6?foto(`img/${DIB[(DIB.indexOf(e.dibujo)+2)%DIB.length]}.jpg`,'',n<2?34:18)+'<div class="pie">Dibujo de La Crónica.</div>':''}<div class="txt kk">${n<2?z.ac+parrafos(p.entradilla):''}${P.map((x,i)=>(i?`<h4>${T(x.t,false)}</h4>`:'')+cu(x)).join('')}</div></div>
 <div class="col u" style="grid-column:4/6">${e.conflictos.length?`<h3>Cuadro de conflictos</h3>${conflT(e,n<2?8:5)}<div style="height:3mm"></div>`:''}${e.influencia&&bolsa(e.influencia.semana,1)?`<h3>El tiempo en los sistemas</h3>${tiempo(e,n<2?4:3)}`:''}${n<2&&e.resultados.length?`<h3>Últimos resultados</h3>${tabla([],e.resultados.slice(0,4).map(r=>[r[1],r[2],r[4]]))}`:''}</div>
@@ -184,4 +188,4 @@ function lectura(e,c){const z=piezas(e),{p}=z,S=[],s=(k,t,h)=>h&&S.push(`<sectio
     if(z.rx)s('¿Dónde está Raxxla?',z.rxT,im('img/sonda.jpg',rxP(z.rx)+' Dibujo de La Crónica.','')+rxH(z.rx));if(x)s('La excursión de la semana',x.nombre,(x.foto?im(x.foto.img,fotoEx(x),e.tipo=='B'?'':'g'):'')+parrafos(x.texto)+ficha(x));
     if(e.nave)s('La nave de la semana',e.nave.nombre,parrafos(e.nave.historia)+parrafos(e.nave.sirve));s('','Bitácora del escuadrón',bitH(e));s('','Obras nuevas',obrasH(e));if(e.puesto)s('','Conoce a tus mandos',conoceH(e.conoce));s('','Últimos resultados',e.resultados.length?tabla([],e.resultados.slice(0,6).map(r=>[CORTA(r[0]),r[1],r[4]])):'');
     if(e.tipo=='B'){const o=sopa(e);s('Pasatiempo','Sopa de letras',o.h+`<div class="pie" style="margin-top:8px">Busca ${o.n}.</div>`)}(e.anuncios||[]).slice(0,2).forEach(a=>S.push(`<div class="ad">${img(a.img)}<b>${T(a.titulo,false)}</b><i>${T(a.sub)}</i>${parrafos(a.texto)}</div>`))}
-  c.className='t'+e.tipo;c.innerHTML=h+S.join('')+`<div class="legal">${CRED(e)} <a href="creditos.html">Créditos y privacidad</a></div>`}
+  c.className='t'+e.tipo;c.innerHTML=h+S.join('')+pdfsL()+`<div class="legal">${CRED(e)} <a href="creditos.html">Créditos y privacidad</a></div>`}

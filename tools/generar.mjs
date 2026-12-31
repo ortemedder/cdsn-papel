@@ -132,6 +132,7 @@ async function main(){
       nave:nv?{nombre:nombreNave[nv.nombre]||nv.nombre[0].toUpperCase()+nv.nombre.slice(1),historia:nv.historia||'',sirve:nv.sirve||''}:null,
       bitacora:on('bitacora')?bitacora(tb).filter(b=>b.fecha<=fecha).sort((a,b)=>a.fecha<b.fecha?1:-1).slice(0,3).map(b=>q(b,['fecha','titulo','quien','texto'])):[],anuncios:sel,...(CG.length?{cargos:CG.map(c=>q(c,['nombre','cargo','grupo','img'])),conoce:con}:{})};
     const pb=cfg.prueba;if(pb?.texto&&!esp&&fecha>=pb.desde&&fecha<=pb.hasta)e.prueba=pb.texto;
+    const av=cfg.aviso;if(av?.titulo&&!esp&&fecha>=av.desde&&fecha<=av.hasta)e.aviso=q(av,['titulo','sub','texto']);
     if(tipo=='S'){
       const pil=partes.filter(x=>x.publicar_t>=AHORA-7*86400).flatMap(x=>x.puntos||[]).filter(x=>/piloto/i.test(x.titulo||'')&&/acciones|misiones/.test(x.texto||'')).pop();e.pilotos=pil?pil.texto:'';
       e.textos=await redactaSemana({cfg,raiz:RAIZ,mes:hoy.slice(0,7),S:sem,raxxla:e.raxxla,pilotos:e.pilotos,partes:partes.filter(x=>madrid(x.publicar_t)>=sem.desde&&madrid(x.publicar_t)<=sem.hasta).map(x=>({fecha:madrid(x.publicar_t),...q(x,['titular','entradilla'])}))});e.ia=e.textos?{}:null;

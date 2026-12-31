@@ -3,17 +3,21 @@
 # Uso: tools/archivo.sh RAIZ    RAIZ: la carpeta de MEGA, por ejemplo «/Cronica de Sion». Nada de esto va a Hemeroteca, que la ve el clan.
 # - Datos diarios/AÑO/MES/datos FECHA.zip: cdsn-datos como estaba al acabar ese día (hora de Madrid), desde el 8-nov-2026.
 # - Datos diarios/Contribuciones/AÑO/contribuciones FECHA.json: el resumen de la pestaña Contribuciones. Solo se puede guardar el mismo día.
+# - Datos anuales/historial-eddn-AAAA.zip: el año entero sacado de EDDN (los originales de anual/).
 # - Imagenes en grande/...: cada versión de cada imagen de cdsn-web, con la fecha en que se subió, y las fotos de las excursiones
 #   como están en el catálogo GEC de EDAstro (CC BY-NC-SA 3.0).
 set -euo pipefail
-DIA="$1/Datos diarios"; IMG="$1/Imagenes en grande"; PRIMERO=2026-11-08
+DIA="$1/Datos diarios"; IMG="$1/Imagenes en grande"; ANU="$1/Datos anuales"; PRIMERO=2026-11-08
 CTB=${CTB:-https://cdsn.ortemedder-de7.workers.dev/resumen}
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT; SAL=$TMP/sal; mkdir -p "$SAL"
 export TZ=Europe/Madrid; HOY=${HOY:-$(date +%F)}
-mega-mkdir -p "$DIA" >/dev/null 2>&1 || true; mega-mkdir -p "$IMG" >/dev/null 2>&1 || true
-mega-find "$DIA" --type=f > "$TMP/hay"; mega-find "$IMG" --type=f >> "$TMP/hay"
+mega-mkdir -p "$DIA" >/dev/null 2>&1 || true; mega-mkdir -p "$IMG" >/dev/null 2>&1 || true; mega-mkdir -p "$ANU" >/dev/null 2>&1 || true
+mega-find "$DIA" --type=f > "$TMP/hay"; mega-find "$IMG" --type=f >> "$TMP/hay"; mega-find "$ANU" --type=f >> "$TMP/hay"
 hay(){ grep -qF "/$1" "$TMP/hay"; }
 trae(){ git clone -q --bare --single-branch --branch main "https://github.com/ortemedder/$1" "$TMP/$1.git"; }
+
+# el año entero, como se sacó de EDDN
+for f in anual/original/*.zip; do [ -f "$f" ] || continue; hay "${f##*/}" || { mkdir -p "$SAL/Datos anuales"; cp "$f" "$SAL/Datos anuales/"; }; done
 
 # datos de cada día ya terminado
 faltan=(); d=$PRIMERO; while [[ $d < $HOY ]]; do hay "datos $d.zip" || faltan+=("$d"); d=$(date -d "$d 12:00 + 1 day" +%F); done
@@ -54,7 +58,7 @@ if [ -d "$o" ] && ! hay "Excursiones del catalogo GEC/CREDITOS.txt"; then echo "
 n=0; while IFS= read -r -d '' c; do mapfile -d '' -t F < <(find "$SAL/$c" -maxdepth 1 -type f -print0 | sort -z); [ ${#F[@]} -gt 0 ] || continue
   timeout 900 mega-put -c "${F[@]}" "$1/$c/" >/dev/null 2>&1 || { echo "::error::No se ha podido subir $c"; exit 1; }
   echo "Subido: $c, ${#F[@]} archivos"; n=$((n+${#F[@]})); done < <(cd "$SAL" && find . -mindepth 1 -type d -printf '%P\0' | sort -z)
-mega-find "$DIA" --type=f > "$TMP/hay"; mega-find "$IMG" --type=f >> "$TMP/hay"; mal=0
+mega-find "$DIA" --type=f > "$TMP/hay"; mega-find "$IMG" --type=f >> "$TMP/hay"; mega-find "$ANU" --type=f >> "$TMP/hay"; mal=0
 while IFS= read -r f; do hay "$f" || { echo "::error::No aparece en MEGA: $f"; mal=1; }; done < <(cd "$SAL" && find . -type f -printf '%P\n')
 echo "Archivo: $n subidos hoy; en MEGA hay $(grep -c '/datos ' "$TMP/hay" || true) días de datos, $(grep -c '/contribuciones ' "$TMP/hay" || true) de contribuciones y $(grep -c 'Imagenes en grande' "$TMP/hay" || true) imágenes"
 exit $mal

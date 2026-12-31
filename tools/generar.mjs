@@ -2,7 +2,7 @@
 // Datos y cifras los pone este programa; la IA (tools/redactor.mjs) solo escribe titulares y pies, y se puede apagar en config.json.
 //   node tools/generar.mjs                      -> lee cdsn-datos por internet y escribe en ediciones/
 //   node tools/generar.mjs --fuente DIR --ahora 2026-12-28T23:55:00+01:00   -> con una copia local (pruebas y ediciones antiguas)
-import fs from 'node:fs';import path from 'node:path';import{fileURLToPath}from'node:url';import{redacta,redactaSemana}from'./redactor.mjs';import{semana}from'./semana.mjs';
+import fs from 'node:fs';import path from 'node:path';import{fileURLToPath}from'node:url';import{redacta,redactaSemana}from'./redactor.mjs';import{semana}from'./semana.mjs';import{talDia,biografia}from'./anual.mjs';
 const RAIZ=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const arg=n=>{const i=process.argv.indexOf('--'+n);return i<0?null:process.argv[i+1]};
 const DATOS='https://raw.githubusercontent.com/ortemedder/cdsn-datos/main/',WEB='https://raw.githubusercontent.com/ortemedder/cdsn-web/main/';
@@ -133,6 +133,7 @@ async function main(){
       bitacora:on('bitacora')?bitacora(tb).filter(b=>b.fecha<=fecha).sort((a,b)=>a.fecha<b.fecha?1:-1).slice(0,3).map(b=>q(b,['fecha','titulo','quien','texto'])):[],anuncios:sel,...(CG.length?{cargos:CG.map(c=>q(c,['nombre','cargo','grupo','img'])),conoce:con}:{})};
     const pb=cfg.prueba;if(pb?.texto&&!esp&&fecha>=pb.desde&&fecha<=pb.hasta)e.prueba=pb.texto;
     const av=cfg.aviso;if(av?.titulo&&!esp&&fecha>=av.desde&&fecha<=av.hasta)e.aviso=q(av,['titulo','sub','texto']);
+    try{if(!esp){const td=talDia(fecha,F);if(td)e.taldia=td;const bi=sem&&biografia(fecha);if(bi)e.biografia=bi}}catch(x){console.log('Sin las secciones del año:',x.message)}   // son un extra: nunca paran la edición
     if(tipo=='S'){
       const pil=partes.filter(x=>x.publicar_t>=AHORA-7*86400).flatMap(x=>x.puntos||[]).filter(x=>/piloto/i.test(x.titulo||'')&&/acciones|misiones/.test(x.texto||'')).pop();e.pilotos=pil?pil.texto:'';
       e.textos=await redactaSemana({cfg,raiz:RAIZ,mes:hoy.slice(0,7),S:sem,raxxla:e.raxxla,pilotos:e.pilotos,partes:partes.filter(x=>madrid(x.publicar_t)>=sem.desde&&madrid(x.publicar_t)<=sem.hasta).map(x=>({fecha:madrid(x.publicar_t),...q(x,['titular','entradilla'])}))});e.ia=e.textos?{}:null;

@@ -35,6 +35,10 @@ Desde `semanal_desde` (2 de enero de 2027) sale los sábados a la hora de `hora`
 
 Para probar otro día: `node tools/generar.mjs --semana AAAA-MM-DD` (escribe en `ediciones/`; no subas la prueba).
 
+## El año entero (`anual/`)
+
+`anual/2026.json` resume un año de datos de EDDN: influencia de CDSN por sistema, sus dos grandes rivales y los conflictos. Se hace una vez con `node tools/anual.mjs CARPETA 2026`. De ahí salen «Tal día como hoy» (diaria y semanal) y «La biografía de un sistema» (un sistema distinto cada sábado). Los textos los escribe el programa, sin IA. Si falta el archivo o ese día no hay datos, la sección no sale.
+
 ## Créditos
 
 Periódico de aficionados, no oficial y sin ánimo de lucro, creado con material de Elite Dangerous con permiso de Frontier Developments plc, que no lo respalda. Detalle en [creditos.html](creditos.html).

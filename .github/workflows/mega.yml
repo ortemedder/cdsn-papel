@@ -3,6 +3,8 @@
 # Los registros son públicos: aquí no se escribe nunca lo que responde MEGA al entrar.
 name: mega
 on:
+  push:      # PRUEBA: quitar antes de fusionar
+    branches: [claude/project-thread-xvcbji]
   workflow_dispatch:
     inputs:
       rehacer:
@@ -99,6 +101,8 @@ jobs:
           echo "ids=$ids" >> "$GITHUB_OUTPUT"
       - name: Copia de la web y de los datos del clan
         run: tools/copias.sh /tmp/cop.txt "$COP"
+      - name: Datos de cada día e imágenes en grande
+        run: tools/archivo.sh "/Cronica de Sion"
       - name: Salir de MEGA
         if: always()
         run: mega-logout >/dev/null 2>&1 || true

@@ -20,14 +20,24 @@ async function frontier(ahora){const pide=async(l,n,c)=>{try{const r=await fetch
   const[g,n]=await Promise.all([pide('es-ES','galnet_article',12),pide('es-ES','news_article',40)]);
   return{galnet:sel(g,31,3500).slice(0,6),novedades:sel(n.filter(a=>/elite dangerous|commanders|comandantes?\b/i.test(a.title+' '+(a.body&&a.body.value))&&!/planet (zoo|coaster)|jurassic|warhammer/i.test(a.title)),31,4000).slice(0,4)}}
 
+// Powerplay va por ciclos: los puntos vuelven a empezar los jueves, tras la parada del juego. Entre las 9 y las 12 UTC del jueves un dato puede ser de cualquiera de los dos, así que no se usa.
+const JUE=Date.UTC(2026,10,19,10)/1000,SEM=7*86400,cicloDe=t=>Math.floor((t-JUE)/SEM);
+function ciclosPP(dir,H,ahora){const n=cicloDe(ahora),L=[];for(let i=n-5;i<=n;i++){const a=JUE+i*SEM,fin=Math.min(a+SEM-3600,ahora),h=H.filter(x=>x[1]>a+7200&&x[1]<=fin).pop();if(h)L.push([a,h[0],i==n])}
+  const R=[],V=new Map(versiones(dir,L.map(x=>x[1])));for(const[a,h,curso]of L){const o=V.get(h);if(!o)continue;const C=Object.entries(o.sistemas).filter(([,s])=>s.ctrl),P=C.filter(([,s])=>s.t>=a+7200);
+    const sis=P.filter(([,s])=>s.pp?.pot).map(([k,s])=>[k,s.pp.pot,s.pp.est,s.pp.ref||0,s.pp.soc||0]).filter(x=>x[3]||x[4]).sort((x,y)=>y[3]+y[4]-x[3]-x[4]);
+    R.push({desde:dia(a),hasta:dia(a+SEM),curso,ref:suma(sis.map(x=>x[3])),soc:suma(sis.map(x=>x[4])),vistos:P.length,total:C.length,sis})}return R}
+
 export async function semana({dir,sabado,ahora,partes,lee,on}){
-  const D=Array.from({length:7},(_,i)=>mas(sabado,i-7)),N=[mas(sabado,-8),...D],propio=!dir;if(propio)dir=clona(N[0]);
+  const D=Array.from({length:7},(_,i)=>mas(sabado,i-7)),N=[mas(sabado,-8),...D],propio=!dir;if(propio)dir=clona(mas(sabado,-46));   // seis semanas: la gráfica de Powerplay compara ciclos
   const H=historial(dir,ahora),fin=N.map(d=>H.filter(h=>dia(h[1])<=d).pop());if(fin.some((f,i)=>!f||dia(f[1])<mas(N[i],-1)))throw Error('al historial le faltan días de la semana');
   const horas=[];let u='';for(const h of H){const k=dia(h[1])+horaN(h[1]);if(dia(h[1])>=N[0]&&k!=u){horas.push(h);u=k}}
   const pideV=[...new Map([...fin,...horas,H.at(-1)].map(h=>[h[0],h])).values()].sort((a,b)=>a[1]-b[1]),quiero=new Set(fin.map(f=>f[0])),t=new Map(pideV),F0={},calor=Object.fromEntries(D.map(d=>[d,Array(24).fill(0)])),nuevos=Object.fromEntries(D.map(d=>[d,new Set()]));let ant=null,F;
+  const gana={};let antP={};   // puntos de Powerplay sumados cada día, por sistema
   for(const[h,o]of versiones(dir,pideV.map(x=>x[0]))){if(quiero.has(h))F0[h]=o;F=o;let n=0;
+    for(const[k,s]of Object.entries(o.sistemas)){const p=s.pp;if(!p?.pot||!s.t)continue;const x=antP[k],v=[p.ref||0,p.soc||0];if(x&&s.t>x[2]){const nuevo=cicloDe(s.t)>cicloDe(x[2]),d=dia(s.t),z=(gana[k]??={})[d]??=[0,0];for(const i of[0,1])z[i]+=nuevo&&v[i]<=x[i]?v[i]:Math.max(0,v[i]-x[i])}antP[k]=[...v,s.t]}
     for(const[k,s]of Object.entries(o.sistemas)){for(const[d,v]of Object.entries(s.trafico||{}))if(d>=N[0])n+=v||0;const d=s.t&&dia(s.t);if(nuevos[d])nuevos[d].add(k)}
     if(ant){const d=dia(ant[0]);if(calor[d])calor[d][horaN(ant[0])]+=Math.max(0,n-ant[1])}ant=[t.get(h),n]}
+  let CI=[];try{CI=ciclosPP(dir,H,ahora)}catch(e){console.log('Powerplay: sin historial de ciclos:',e.message)}
   if(propio)fs.rmSync(dir,{recursive:true,force:true});
   const V=fin.map(f=>F0[f[0]]);if(V.some(v=>!v))throw Error('no se puede leer el historial');
   const a=V[0].sistemas,b=V[7].sistemas,K=Object.keys(b),S={desde:D[0],hasta:D[6],noches:N,dias:D};
@@ -68,7 +78,10 @@ export async function semana({dir,sabado,ahora,partes,lee,on}){
   const AR={},cu={h:0,o:0,c:0};for(const[k,v]of Object.entries(arq)){if(!b[k])continue;const n=nomA(v);if(n=='Heredado')cu.h++;else if(n=='Oculto')cu.o++;else{cu.c++;AR[n]=(AR[n]||0)+1}}S.arq=Object.entries(AR).sort((x,y)=>y[1]-x[1]||x[0].localeCompare(y[0])).slice(0,7);S.arqn=cu;
   // powerplay
   const PP={};for(const k of K)if(ctrl(b[k])){const p=b[k].pp?.pot||'Sin potencia';PP[p]=(PP[p]||0)+1}S.pp=Object.entries(PP).sort((x,y)=>y[1]-x[1]);const ES={Exploited:'Explotado',Fortified:'Fortificado',Stronghold:'Bastión'};
-  S.pps=K.filter(k=>ctrl(b[k])&&b[k].pp?.pot&&(b[k].pp.ref||b[k].pp.soc)).map(k=>[k,b[k].pp.pot,ES[b[k].pp.est]||'',b[k].pp.ref||0,b[k].pp.soc||0]).sort((x,y)=>y[3]+y[4]-x[3]-x[4]).slice(0,5);
+  const cer=CI.filter(c=>!c.curso).at(-1);S.ppd=cer?[cer.desde,cer.hasta]:null;   // el último ciclo terminado: el que está en curso lleva solo un par de días
+  S.pps=(cer?cer.sis:[]).slice(0,5).map(x=>[x[0],x[1],ES[x[2]]||'',x[3],x[4]]);S.ppci=CI.map(c=>({desde:c.desde,hasta:c.hasta,curso:c.curso,ref:c.ref,soc:c.soc,vistos:c.vistos,total:c.total,primero:c.sis[0]?[c.sis[0][0],c.sis[0][3],c.sis[0][4]]:null}));
+  const gt=Object.entries(gana).filter(([k])=>ctrl(b[k])).map(([k,g])=>[k,D.map(d=>[d,...(g[d]||[0,0])])]).map(x=>[...x,suma(x[1].map(y=>y[1]+y[2]))]).sort((x,y)=>y[2]-x[2])[0];
+  S.ppf=gt&&gt[2]>0?{s:gt[0],pot:b[gt[0]].pp.pot,dias:gt[1]}:null;
   S.ppc=K.filter(k=>ctrl(b[k])&&a[k]?.pp?.est&&b[k].pp?.est&&a[k].pp.est!=b[k].pp.est).map(k=>[k,b[k].pp.pot,ES[a[k].pp.est]||a[k].pp.est,ES[b[k].pp.est]||b[k].pp.est]);
   S.exp=['pendientes','activos'].map(q=>K.filter(k=>(b[k][q]||[]).includes('Expansion')).length);
   S.porv=(F.por_visitar||[]).slice(0,10).map(p=>[p[0],nomA(arq[p[0]]||p[3]),Math.floor(p[2]/24)]);

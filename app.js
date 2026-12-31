@@ -5,7 +5,8 @@ async function trae(u){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw 
 function escala(){const w=document.documentElement.clientWidth,A=210*96/25.4,H=297*96/25.4,k=Math.min(1,(w-16)/A);for(const x of HOJAS.children){x.style.width=A*k+'px';x.style.height=H*k+'px';x.firstElementChild.style.transform=k<1?`scale(${k})`:''}}
 function vista(v){document.body.classList.toggle('lee',v=='lee');$('#bVista').textContent=v=='lee'?'Ver hojas':'Leer';guarda('vista',v)}
 async function imagenes(){await document.fonts.ready;await Promise.all([...HOJAS.querySelectorAll('img')].map(i=>i.decode().catch(()=>{})))}
-async function abre(id){const mio=++turno,i=INDICE.findIndex(x=>x.id==id);if(i<0)return aviso('Esa edición no está en la hemeroteca.');
+const antigua=id=>/^\d{4}-\d\d-\d\d/.test(id)&&id<INDICE[0].id;
+async function abre(id){const mio=++turno,i=INDICE.findIndex(x=>x.id==id);if(i<0){aviso(antigua(id)?'Este número tiene más de un año y ya no está en la web. Búscalo en la ':'Esa edición no está en la hemeroteca. Mira en la ');$('#aviso').insertAdjacentHTML('beforeend',`<a href="${PDFS}" target="_blank" rel="noopener">hemeroteca en PDF</a>.`);return}
   try{const e=await trae(`ediciones/${encodeURIComponent(id)}.json`);if(mio!=turno)return;$('#aviso').hidden=true;
     await Promise.all(['51pt Chomsky','700 20pt Old','8pt Old','italic 8pt Old','700 20pt Play','900 40pt Play','8pt Frank','700 8pt Frank','8pt PTS','700 8pt PTS','20pt League','40pt Anton'].map(f=>document.fonts.load(f,'Aáñ1')));if(mio!=turno)return;
     ACT=id;if(e.tipo=='S'){window.AVISOS=SEM.monta(e,HOJAS);SEM.lectura(e,LECT)}else{window.AVISOS=monta(e,HOJAS);lectura(e,LECT)}escala();$('#bAnt').disabled=i==0;$('#bSig').disabled=i==INDICE.length-1;$('#num').textContent=(e.rotulo||(e.tipo=='C'?'Flash':'N.º '+e.numero))+' · '+CORTA(e.fecha);
@@ -21,4 +22,4 @@ $('#bImp').onclick=async()=>{const b=$('#bImp');b.disabled=true;await imagenes()
 addEventListener('resize',escala);addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(id&&id!=ACT)abre(id)});
 trae('config.json').then(c=>document.body.classList.toggle('pliegues',!!c.pliegues)).catch(()=>{});
 (async()=>{vista(lee('vista')||(innerWidth<700?'lee':'hojas'));try{INDICE=await trae('ediciones/indice.json')}catch{return aviso('No se ha podido cargar el periódico. Comprueba la conexión y vuelve a cargar la página.')}
-  if(!INDICE.length)return aviso('El primer número está en la imprenta.');const id=location.hash.slice(1);abre(INDICE.some(x=>x.id==id)?id:INDICE.at(-1).id)})();
+  if(!INDICE.length)return aviso('El primer número está en la imprenta.');const id=location.hash.slice(1);abre(INDICE.some(x=>x.id==id)||antigua(id)?id:INDICE.at(-1).id)})();

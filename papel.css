@@ -99,5 +99,10 @@ table{border-collapse:collapse;width:100%}.bolsa td:last-child{text-align:right;
 #lectura.tC{font:17px/1.45 PTS,serif}#lectura.tC .man{font:400 min(9vw,54px)/1 Anton,sans-serif;background:var(--rojo);color:#fff;margin:-16px -16px 0;padding:14px;text-align:center;white-space:nowrap}#lectura.tC h1{font:400 min(19vw,104px)/1.08 Anton,sans-serif;text-align:center;overflow-wrap:anywhere}#lectura.tC .dk{font:400 25px/1.15 League,sans-serif;text-align:center}#lectura.tC h2{font:400 34px/1.02 League,sans-serif;margin-bottom:8px}#lectura.tC h3{display:inline-block;background:var(--rojo);color:#fff;font:700 13px/1 Frank,sans-serif;padding:6px 9px;margin-bottom:8px}#lectura.tC h4{font:400 24px/1.1 League,sans-serif}#lectura.tC .fechaL{font:700 13px Frank,sans-serif}
 @media print{html,body{background:#fff!important}#barra,#lectura,#hem,#aviso{display:none!important}body #hojas,body.lee #hojas{position:static!important;visibility:visible!important;padding:0}.esc{width:auto!important;height:auto!important;margin:0;box-shadow:none;overflow:visible}.hoja{transform:none!important;background:#fff!important;break-after:page;break-inside:avoid}.esc:last-child .hoja{break-after:auto}.hoja img{mix-blend-mode:normal}}
 
+/* ---- aviso propio y hemeroteca en PDF ---- */
+.tA .ad.avi{grid-template-columns:29mm minmax(0,1fr);gap:3mm;padding:2mm 3mm}.tA .ad.avi b{font-size:12.5pt}.tB .ad.avi{justify-content:center}.tB .avi .qr{width:31mm;margin:0 auto}
+#lectura .ad{display:block;height:auto;overflow:visible;padding:12px}#lectura .ad>img{width:100%;height:auto}#lectura .ad p{display:block}#lectura .ad p b{display:inline;font:inherit;font-weight:700}
+.pdfs a{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;padding:0 16px;border-radius:3px;background:#26231e;color:#f0ebde;font:700 15px/1.2 Frank,sans-serif;text-decoration:none}
+
 /* ---- «Al cierre»: dato posterior al parte ---- */
 p.ac{border-left:.7mm solid;padding-left:1.6mm;margin-bottom:.9mm}.hoja p.ac{text-indent:0;text-align:left}.hoja p.ac+p{text-indent:0}.tB p.ac{border-color:var(--acento)}

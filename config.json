@@ -1,11 +1,20 @@
 {
-  "_ayuda": "Ajustes del periódico. hora: a partir de qué hora de Madrid sale la edición del día (si esa noche no hubo parte nuevo, espera a que llegue). diaria_hasta (opcional, AAAA-MM-DD): último día con edición diaria; si no está, la diaria sale todos los días menos el sábado. semanal_desde: desde ese día, los sábados sale la semanal en lugar de la diaria. prueba: aviso de «edición de prueba» que llevan las ediciones entre esas dos fechas. pliegues: true dibuja las marcas de doblez en pantalla (al imprimir no salen). ia.activa: false apaga la redacción con IA y el periódico sale igual, con los textos del parte. ia.espera_min: minutos que espera al lote (la API por lotes cuesta la mitad); si no llega, sale sin IA. ia.tope_usd_mes: gasto máximo de IA al mes en dólares; al llegar, sigue sin IA hasta el mes siguiente.",
+  "_ayuda": "Ajustes del periódico. hora: a partir de qué hora de Madrid sale la edición del día (si esa noche no hubo parte nuevo, espera a que llegue). diaria_hasta (opcional, AAAA-MM-DD): último día con edición diaria; si no está, la diaria sale todos los días menos el sábado. semanal_desde: desde ese día, los sábados sale la semanal en lugar de la diaria. prueba: aviso de «edición de prueba» que llevan las ediciones entre esas dos fechas. aviso: anuncio propio del periódico, con un QR a la hemeroteca en PDF, en las ediciones entre desde y hasta. pliegues: true dibuja las marcas de doblez en pantalla (al imprimir no salen). ia.activa: false apaga la redacción con IA y el periódico sale igual, con los textos del parte. ia.espera_min: minutos que espera al lote (la API por lotes cuesta la mitad); si no llega, sale sin IA. ia.tope_usd_mes: gasto máximo de IA al mes en dólares; al llegar, sigue sin IA hasta el mes siguiente.",
   "hora": "07:00",
   "semanal_desde": "2027-01-02",
   "prueba": {
     "desde": "2026-12-30",
     "hasta": "2026-12-31",
     "texto": "Buscamos fallos antes de la edición semanal. Si ves alguno, cuéntaselo a Ortem Ed Der."
+  },
+  "aviso": {
+    "desde": "2027-01-01",
+    "hasta": "2027-01-02",
+    "titulo": "HEMEROTECA EN PDF",
+    "sub": "Todos nuestros números, desde el 28 de noviembre",
+    "texto": [
+      "Ya se pueden descargar, por año y mes, para leerlos con calma o imprimirlos. Cada edición llega a la carpeta el día que sale."
+    ]
   },
   "pliegues": false,
   "ia": {

@@ -3,8 +3,6 @@
 # Los registros son públicos: aquí no se escribe nunca lo que responde MEGA al entrar.
 name: mega
 on:
-  push:      # PRUEBA: quitar antes de fusionar
-    branches: [claude/project-thread-xvcbji]
   workflow_dispatch:
     inputs:
       rehacer:

@@ -1,0 +1,719 @@
+{
+ "id": "2026-12-31",
+ "tipo": "A",
+ "fecha": "2026-12-31",
+ "anio": 1,
+ "numero": 35,
+ "giro": 34,
+ "parte": {
+  "titular": "Tres guerras empatadas en [[Tucanae Sector HR-W d1-68]], [[HIP 37216]] y [[Polecteri]]: sin combate no las ganamos",
+  "entradilla": "Tres guerras están empatadas en influencia: 37,9 % en [[Tucanae Sector HR-W d1-68]], 25,9 % en [[HIP 37216]] y 9,2 % en [[Polecteri]]. En las dos primeras llevamos días sin acciones de combate registradas, y ahí se decide la guerra. Además, [[Catun]] ha bajado 4,6 puntos en un tick y es bastión de nivel 1.",
+  "puntos": [
+   {
+    "titulo": "Bastiones y contribuciones",
+    "texto": "[[Swoilz HE-D c1-13]] sube (82,3 a 83,2) tras 137 visitas y las acciones de los últimos días: es lo que funciona. En [[Hyades Sector DB-X d1-112]] (bastión de nivel 2) la influencia baja (15,8 a 15,6 %) con 57 visitas, aunque el control se mantiene. Cero patatero aportó 870 acciones (+94 de influencia en misiones) y TRUENO_3400 502 acciones, casi todas de combate, pero solo +4 de influencia; los datos no dicen en qué sistema."
+   },
+   {
+    "titulo": "Conflictos con datos viejos",
+    "texto": "Elecciones en [[SPOCS 253]] (dato de hace 3 días), elecciones en [[Yin Sector WO-A b1]] (dato de hace 1 día), guerra en [[Diaguthivar]] (dato de hace 8 días, ya debía acabar) y guerra pendiente en [[Swoilz BM-C d34]] (dato de hace 7 días). No sacamos conclusiones de ellos: hace falta que alguien salte con EDMC encendido. En las elecciones no hay violencia: misiones, comercio con beneficio y datos de exploración."
+   },
+   {
+    "titulo": "Guerra en Tucanae Sector HR-W d1-68 (día 3 de 7)",
+    "texto": "Contra Natural Atese Front vamos 1-0, pero nuestra influencia ha caído de 55,6 % (23/12) a 37,9 % y ahora empata con ellos (37,9 %). Los datos de los días 28, 29 y 30 no registran acciones de CDSN en el sistema. Es la guerra más urgente: hay que ir a combate ya. El CMDR de este sistema es GASTON-B, avisarle."
+   },
+   {
+    "titulo": "Guerra en HIP 37216 (día 3 de 7, aprox.)",
+    "texto": "Contra CROSS Corp vamos 1-0, con influencia empatada a 25,9 %. No hay acciones registradas el 29 y el 30. Desde el parte de ayer ha habido 59 visitas y la influencia no se ha movido (25,9 a 25,9), así que esa actividad no está rindiendo en este conflicto."
+   },
+   {
+    "titulo": "Guerra en Polecteri (día 3/7 sin resultado)",
+    "texto": "Contra Polecteri Fortune Company vamos 2-1 y el día 2 lo perdimos. Empatamos a 9,2 %. Es un sistema histórico y, si perdemos esta guerra, lo perdemos. Sigue con combate."
+   }
+  ],
+  "hacer": [
+   "[[Swoilz HE-D c1-13]] · mantener la influencia de CDSN alta para que la facción que entre lo haga lo más baja posible · EXPANSIÓN ENEMIGA: Storm Seekers desde Swoilz BM-C d52 (12,0 al) · ◇ bastión · avisar a TRUENO_3400",
+   "[[HIP 31451]] · mantener la influencia de CDSN alta para que la facción que entre lo haga lo más baja posible · EXPANSIÓN ENEMIGA: Sirius Special Forces desde Quaqu (16,5 al) y 1 más · ◇ bastión · avisar a KASH VEGA",
+   "[[Hyades Sector SU-N b7-5]] · mantener la influencia de CDSN alta para que la facción que entre lo haga lo más baja posible · EXPANSIÓN ENEMIGA: The Fatherhood desde Kwaraseti (17,4 al) y 4 más · ◇ bastión · avisar a ORTEM ED DER",
+   "[[Hyades Sector DB-X d1-112]] · mantener la influencia de CDSN alta para que la facción que entre lo haga lo más baja posible · EXPANSIÓN ENEMIGA: Flat Galaxy Society desde Hyades Sector IC-U c3-8 (17,2 al) y 11 más · ◇ bastión",
+   "[[Pirawoth]] · misiones de CDSN, comercio con beneficio y datos de exploración · bastión de nivel 1 con ventaja de 65,0 puntos; actividad inusual ayer (6 pilotos, media 1,3)",
+   "[[Catun]] · misiones de CDSN, comercio con beneficio y datos de exploración · bastión de nivel 1 que bajó 4,6 puntos (72,8 a 68,2); la ventaja sobre Sirius Special Forces (10,3 %) sigue siendo de 57,9 puntos (estimación)",
+   "[[Kunuvii]] · misiones de CDSN, comercio con beneficio y datos de exploración · bastión de nivel 1 con actividad inusual hoy (5 pilotos, media 0,3); la influencia sube y la de Corporate rival baja (18,6 a 17,1 en cinco ticks)",
+   "[[Prajau]] · misiones de CDSN y comercio con beneficio · bastión de nivel 1 con actividad inusual ayer (5 pilotos, media 0,7); en el parte anterior no subió (50,3 a 50,3) pese a 5 visitas: si sigue igual, cambiar a datos de exploración",
+   "[[Jitabed]] · saltar con EDMC encendido y hacer el escáner de exploración (no hace falta atracar) · bastión de nivel 1 sin datos desde hace 4 días"
+  ],
+  "oportunidad": "Minar painita en el anillo 2 A de [[Hyades Sector DB-X d1-112]] (doble solape de painita, de los mejores puntos del juego) y vender en una estación de CDSN: cuenta entero como beneficio y sube nuestra influencia en un bastión de nivel 2 que sufre expansión enemiga.",
+  "riesgo": "alto",
+  "edicion": "PM",
+  "numero": 42,
+  "ctrl": 73,
+  "publicar_t": 1798662530
+ },
+ "hora": "21:28",
+ "diaParte": "2026-12-30",
+ "dibujo": "piloto",
+ "pie": "Un piloto, pendiente de las alertas.",
+ "cierre": [
+  {
+   "hora": "23:57",
+   "titulo": "Nuevo marcador en Tucanae Sector HR-W d1-68",
+   "texto": "Tucanae Sector HR-W d1-68: Guerra contra Natural Atese Front · día 2/7 ganado · van 1-0."
+  }
+ ],
+ "influencia": {
+  "hora": "21:00",
+  "dia": {
+   "suben": [
+    [
+     "HIP 102444",
+     "+5,4"
+    ],
+    [
+     "HIP 31451",
+     "+2,2"
+    ],
+    [
+     "Kamilagro",
+     "+1,6"
+    ]
+   ],
+   "bajan": [
+    [
+     "Catun",
+     "−4,6"
+    ],
+    [
+     "Tastis",
+     "−4,0"
+    ],
+    [
+     "Tucanae Sector HR-W d1-68",
+     "−2,8"
+    ]
+   ]
+  },
+  "semana": {
+   "suben": [
+    [
+     "Tascheter Sector CG-X b1-2",
+     "+12,3"
+    ],
+    [
+     "Swoilz HE-D c1-13",
+     "+8,1"
+    ],
+    [
+     "HIP 102444",
+     "+8,0"
+    ],
+    [
+     "HIP 37216",
+     "+5,3"
+    ],
+    [
+     "Hyades Sector VA-M b8-2",
+     "+5,3"
+    ]
+   ],
+   "bajan": [
+    [
+     "Tucanae Sector HR-W d1-68",
+     "−17,7"
+    ],
+    [
+     "HIP 31451",
+     "−10,9"
+    ],
+    [
+     "Tastis",
+     "−4,0"
+    ],
+    [
+     "Tascheter Sector YZ-Y b6",
+     "−2,4"
+    ],
+    [
+     "Trianguli Sector SU-O a6-1",
+     "−2,2"
+    ]
+   ]
+  },
+  "conflictos": [
+   [
+    "SPOCS 253",
+    "Elecciones pendiente contra SPOCS 253 Free"
+   ],
+   [
+    "Yin Sector WO-A b1",
+    "Elecciones pendiente contra LP 254-27 Free"
+   ],
+   [
+    "Diaguthivar",
+    "Guerra contra Diaguthivar Industry, día 7/7, 0-0"
+   ],
+   [
+    "HIP 37216",
+    "Guerra contra CROSS Corp, día 3/7, 1-0"
+   ],
+   [
+    "Tucanae Sector HR-W d1-68",
+    "Guerra contra Natural Atese Front, día 3/7, 1-0"
+   ],
+   [
+    "Swoilz BM-C d34",
+    "Guerra pendiente contra Atese Industries"
+   ],
+   [
+    "Polecteri",
+    "Guerra contra Polecteri Fortune Company, día 4/7, 2-1"
+   ]
+  ]
+ },
+ "conflictos": [
+  [
+   "Tucanae Sector HR-W d1-68",
+   "Guerra contra Natural Atese Front · día 3/7 · 1-0"
+  ],
+  [
+   "HIP 37216",
+   "Guerra contra CROSS Corp · día ≥3/7 · 1-0"
+  ],
+  [
+   "SPOCS 253",
+   "Elecciones contra SPOCS 253 Free · día 1/7 · 0-1"
+  ],
+  [
+   "Polecteri",
+   "Guerra contra Polecteri Fortune Company · día ≥4/7 · 2-1"
+  ],
+  [
+   "Yin Sector WO-A b1",
+   "Elecciones contra LP 254-27 Free · dato de hace 1 día: ya debió empezar, hay que visitarlo"
+  ],
+  [
+   "Diaguthivar",
+   "Guerra contra Diaguthivar Industry · dato de hace 8 días: ya debió terminar, hay que visitarlo"
+  ],
+  [
+   "Swoilz BM-C d34",
+   "Guerra contra Atese Industries · dato de hace 8 días: ya debió terminar, hay que visitarlo"
+  ]
+ ],
+ "resultados": [
+  [
+   "2026-12-28",
+   "Ngargambo",
+   "Co-op of Ngargambo",
+   "0-0",
+   "Empate"
+  ],
+  [
+   "2026-12-26",
+   "Trianguli Sector SU-O a6-1",
+   "Sirius Corporation",
+   "2-1",
+   "Ganado (sin confirmar)"
+  ],
+  [
+   "2026-12-21",
+   "Ngargambo",
+   "Ngargambo Pro-Independent League",
+   "1-0",
+   "Ganado (deducido)"
+  ],
+  [
+   "2026-12-21",
+   "Swoilz BM-C d34",
+   "Atese Industries",
+   "1-0",
+   "Ganado (deducido)"
+  ],
+  [
+   "2026-12-19",
+   "HIP 102444",
+   "Wolves of Jonai",
+   "4-0",
+   "Ganado"
+  ],
+  [
+   "2026-12-11",
+   "HIP 101655",
+   "Natural Atese Front",
+   "4-0",
+   "Ganado"
+  ],
+  [
+   "2026-12-11",
+   "LHS 5116",
+   "BD+34 1378 Universal & Co",
+   "0-0",
+   "Empate"
+  ],
+  [
+   "2026-12-10",
+   "Haraka",
+   "BD+34 1378 Universal & Co",
+   "0-0",
+   "Empate"
+  ],
+  [
+   "2026-12-06",
+   "Tastis",
+   "Tastis Shared",
+   "1-1",
+   "Ganado (deducido)"
+  ]
+ ],
+ "obras": [
+  [
+   "HIP 102444",
+   [
+    "Picasso Vision"
+   ]
+  ],
+  [
+   "Parrot's Head Sector DQ-Y c23",
+   [
+    "Clark Enterprise",
+    "Feustel Point"
+   ]
+  ]
+ ],
+ "comunicados": [
+  {
+   "titulo": "¡GLORIA EN EL VACÍO! REY RIVERS ALCANZA EL RANGO DE ÉLITE EN COMBATE",
+   "texto": [
+    "Tras meses de incansable adiestramiento y cruentas batallas junto al CMDT TRUENO_3400, el piloto de escolta completa su instrucción con honores y se consagra como un escudo infranqueable para nuestra facción.",
+    "SISTEMA DE SIÓN — Los hangares de nuestra flota vuelven a vestirse de gala para celebrar una gesta digna de los anales de los Caballeros de Sión. Según ha confirmado oficialmente el CMDT TRUENO_3400, su fiel piloto de caza y compañero de armas, Rey Rivers, ha superado con éxito las pruebas más exigentes de la Federación de Pilotos, alcanzando finalmente el codiciado y prestigioso rango de Élite en Combate.",
+    "El camino hacia la cumbre no ha estado exento de dificultades. Fuentes cercanas a la tripulación relatan que han sido largos meses de intenso trabajo, sacrificios, reparaciones de emergencia bajo fuego enemigo y penurias en los confines más hostiles del espacio. Cada escaramuza en zonas de conflicto y cada patrulla en anillos de extracción han forjado el temple de acero de Rivers, transformándolo de un prometedor recluta en una auténtica leyenda del combate espacial.",
+    "\"No ha sido fácil llegar hasta aquí. Han sido meses muy duros, pero hoy puedo decir con orgullo que cuento a mi lado con un guerrero de primer nivel. Saber que Rey Rivers cubre mis seis me da la tranquilidad absoluta para afrontar cualquier batalla que exija el deber\", declaró el CMDT TRUENO_3400 tras conocerse la noticia.",
+    "Con esta promoción, los Caballeros de Sión suman un activo táctico de valor incalculable. A partir de hoy, Rey Rivers estará plenamente operativo para acompañar al CMDT TRUENO_3400 en todas las operaciones militares que requiera la facción, garantizando una cobertura letal y una defensa férrea frente a cualquier amenaza que ose desafiar nuestra soberanía.",
+    "Desde la redacción de La Crónica de Sión y en nombre de todo el Alto Mando, extendemos nuestra más sincera enhorabuena al CMDT TRUENO_3400 y al recién nombrado piloto Élite, Rey Rivers.",
+    "¡Por la gloria de Sión! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "OPERACIÓN RELÁMPAGO CONCLUIDA CON ÉXITO: LOS CABALLEROS DE SION REFUERZAN A BEASTS OF BESTIA Y REPLIEGAN EFECTIVOS",
+   "texto": [
+    "Tras completar una intensa campaña logística y militar en apoyo a la facción aliada, nuestras flotas detienen las maniobras externas para centrarse en exclusiva en la defensa y estabilidad de nuestro espacio soberano.",
+    "CUARTEL GENERAL DE SION — El Alto Mando de los Caballeros de Sion ha dado por finalizada con éxito rotundo la operación fulgurante destinada a impulsar la influencia de la facción Beasts of Bestia. La intervención, coordinada y comunicada previamente a la cúpula de dicha organización, ha cumplido todos sus objetivos estratégicos en tiempo récord.",
+    "Durante la ofensiva, los comandantes de nuestra escuadrilla desplegaron toda su capacidad operativa en tres frentes simultáneos:",
+    "• Supremacía en combate: Limpieza de amenazas y aseguramiento del espacio aéreo mediante misiones tácticas de alta intensidad.",
+    "• Logística comercial: Abastecimiento continuo y transporte de mercancías críticas para fortalecer la economía local.",
+    "• Movilidad de personal: Traslado seguro de operativos y personal clave hacia puntos estratégicos del sector.",
+    "Con los objetivos cumplidos y la influencia de Beasts of Bestia consolidada, la flota de Sion ha ordenado el cese de operaciones en la zona a partir de hoy, redirigiendo el cien por cien de nuestros recursos y pilotos al servicio exclusivo de Caballeros de Sion.",
+    "Vigilancia activa ante las tensiones de Powerplay",
+    "El repliegue responde a la necesidad de mantener la máxima alerta en este sistema, el cual se encuentra actualmente en el punto de mira debido a una intensa disputa de Powerplay.",
+    "Desde la comandancia se reitera la postura oficial de la facción: los Caballeros de Sion mantienen una estricta neutralidad y permanecen completamente ajenos a los conflictos de las grandes potencias galácticas. No obstante, nuestras defensas permanecerán en estado de alerta máxima, listas para intervenir con contundencia si el fuego cruzado de estas disputas amenaza la seguridad o la integridad de nuestros territorios.",
+    "¡Por la soberanía y la gloria de Sion! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "Regalos en la tienda Elite Dangerous",
+   "texto": [
+    "¡Felices fiestas, comandantes!",
+    "Ahora que se acercan las fiestas navideñas, queríamos celebrar esta época tan especial del año con todos vosotros.",
+    "Entre el 1 de diciembre y el 7 de enero podrás conseguir regalos gratis en nuestra tienda de juegos. ¡Visita nuestra página con frecuencia para no perdértelo!",
+    "https://www.elitedangerous.com/store/promo/festive-giveaway",
+    "07"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "Mensaje del Cmdr Korzo1957",
+   "texto": [
+    "Ruta definitiva del Taller de Sandra (3312)",
+    "Compra 5 o 6 toneladas de Regalos festivos en Frost Dock (Njambalba) y vende 1 tonelada en el mercado de cada una de estas estaciones:",
+    "Entrega\tSistema\tEstación / Puerto\tEstado actual",
+    "1/6 (Opcional/Bugeada)\tDogoneja\tBaker Platform\tSin mercado (sáltala; el evento completa igual sin ella).",
+    "2/6\tNut\tBabcock Gateway\t100% Confirmado",
+    "3/6\tHIP 74290\tPratchett's Disc\t100% Confirmado",
+    "4/6\tWolf 25\tBonkers\t100% Confirmado",
+    "5/6\tAny Na\tLibby Orbital\t100% Confirmado (venta de café raro).",
+    "6/6\tStuemeae FG-Y d7561\tExplorer's Anchorage\t100% Confirmado (junto a Sagittarius A*)."
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "EL ALTO MANDO SE REÚNE EN BENAPUS PARA DECIDIR EL RUMBO DE CABALLEROS DE SION",
+   "texto": [
+    "Con motivo de las próximas fiestas navideñas, el almirante Ortem Ed Der reúne a sus mandos en Phillips Hub para analizar la situación de la facción, su presente y su futuro.",
+    "CUARTEL GENERAL, PHILLIPS HUB (BENAPUS). Con la Navidad a la vuelta de la esquina y parte de la flota de regreso a puerto, el Alto Mando aprovecha las fiestas para sentarse a la misma mesa. Con el mapa de la galaxia desplegado, ha empezado a revisar, sistema a sistema, el estado de la facción.",
+    "DE DÓNDE VENIMOS",
+    "El balance del último mes es bueno. Caballeros de Sion controla 72 sistemas, tres más que a finales de noviembre, y está presente en más de 200. De los trece conflictos cerrados en ese tiempo se han ganado nueve, con dos empates y dos derrotas. Las últimas victorias tienen nombre: HIP 102444, donde se tomó Meitner Enterprise, y Trianguli Sector SU-O a6-1, donde Sirius Corporation cayó por 2 a 1 y Person Sanctuary sigue siendo nuestra.",
+    "DÓNDE ESTAMOS",
+    "No todo son buenas noticias. Los bastiones de Catun y Mau pierden influencia, y en Catun ni las visitas de los últimos días han frenado la caída. Natural Atese Front presiona en Tucanae Sector HR-W d1-68, THE AZGHARIE sigue bajo vigilancia y en Diaguthivar hay una guerra empatada que pide pilotos de combate. En Ngargambo, la batalla se libra en las urnas.",
+    "CADA ACCIÓN CUENTA, SI SE VE",
+    "El nuevo sistema de contribuciones se está implantando poco a poco, y ya deja ver los primeros nombres de la semana: TRUENO_3400, con 267 acciones, CERO PATATERO, con 146, y DARKLEIR con sus misiones. Son solo los primeros: muchos comandantes trabajan por la facción sin aparecer todavía, porque aún no tienen instalado el complemento.",
+    "Por eso el Almirantazgo pide a todos que instalen el plugin de Caballeros de Sion para EDMC, ya disponible en la pestaña Descargas de nuestra web. Muestra la influencia, las alertas y la tarea del día según dónde estés, y se actualiza solo. Para que vuestras acciones cuenten hay que activar «Compartir», que viene apagado, y pedir la clave al almirante. Al compartir acciones solo se envía lo que hacéis a favor de CDSN: la acción, el sistema y el nombre del comandante. Compartir también la flota es opcional, y solo la ven el almirante y el estado mayor.",
+    "HACIA DÓNDE VAMOS",
+    "Tres preguntas presiden la reunión. ¿Seguimos creciendo o reforzamos lo que ya es nuestro? ¿Cómo frenamos la caída de los bastiones? ¿Y cómo debe organizarse la flota para afrontar el nuevo año?",
+    "Las puertas de la sala siguen cerradas. En los próximos días, el Almirantazgo comunicará las decisiones tomadas.",
+    "Hasta entonces, felices fiestas, motores calientes y ojos en el escáner.",
+    "Veritas est vita. Fly safe, comandantes. o7"
+   ],
+   "img": "img/web/comunicados/reunionbenapus1226-20261223-76947.jpg",
+   "fijo": false,
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "MENSAJE DE NAVIDAD DEL ALMIRANTE",
+   "texto": [
+    "Phillips Hub, Benapus. Nochebuena de 3312.",
+    "Comandantes, buenas noches.",
+    "Esta noche los motores suenan más bajo en Benapus. Hay naves en el hangar, luces en los muelles y alguna silla vacía que nos recuerda a quienes hoy vuelan lejos. A todos, estéis donde estéis, quiero daros las gracias.",
+    "Caballeros de Sion está hoy presente en más de 200 sistemas. Detrás de esa cifra hay noches de combate, bodegas cargadas a deshoras, misiones que nadie vio y sistemas levantados con paciencia, viaje a viaje. Nada de eso lo hace una bandera. Lo hacéis vosotros.",
+    "Gracias a quienes defienden nuestras fronteras y a quienes construyen. A quienes comercian, exploran y persiguen leyendas que otros dan por perdidas. A quienes animan el canal, enseñan al recién llegado y hacen que esto sea algo más que un juego.",
+    "Quiero acordarme también de quienes hace tiempo que no vuelan. La vida manda, y a veces lleva por otras rutas. Lo que hicisteis sigue aquí, en cada sistema que ayudasteis a levantar. Esta también es vuestra casa.",
+    "Estos dos últimos meses han sido de mucho trabajo en la sala de máquinas. Hemos creado La Crónica, un periódico que analiza cada día, con rigor, la situación de la facción. Hemos puesto en marcha un sistema propio de adquisición de datos. Y hemos lanzado una sonda que busca Raxxla, porque hay preguntas que un caballero no deja sin responder. Todo ello forma un entramado muy complejo, que os detallaremos próximamente.",
+    "Hemos crecido mucho, y una facción que crece tiene que saber organizarse. Por eso estamos en plena reestructuración. Habrá nuevos cargos y nuevas responsabilidades, y los iremos anunciando en las próximas semanas. Lo estamos haciendo con calma y con respeto hacia todos, porque cada comandante que ha servido bajo esta bandera forma parte de lo que somos.",
+    "El año que viene traerá retos. Habrá que defender lo ganado, repartir mejor el esfuerzo y seguir creciendo con cabeza. Lo haremos como siempre: juntos, sin prisa y con la palabra por delante.",
+    "Pero eso será mañana. Esta noche dejad la nave en el muelle, apagad las alarmas y brindad con los vuestros. La galaxia puede esperar unas horas.",
+    "En nombre del Almirantazgo y en el mío propio, feliz Navidad a todos, y a vuestras familias.",
+    "Nos vemos en el negro, comandantes. o7"
+   ],
+   "img": "img/web/comunicados/brindisnavidad1226-20261224.jpg",
+   "fijo": false,
+   "fecha": "2026-12-24"
+  },
+  {
+   "titulo": "NACE EL CONSEJO DE ESTADO DE SION",
+   "texto": [
+    "El almirante Ortem Ed Der reconoce a cinco comandantes de los primeros años.",
+    "CUARTEL GENERAL, PHILLIPS HUB (BENAPUS). 29 de diciembre de 3312.",
+    "Hubo un tiempo en que esta bandera apenas la conocía nadie. En aquellos primeros años, un puñado de comandantes decidió que merecía la pena defenderla.",
+    "Algunos siguen volando. A otros la vida los llevó por rutas que no salen en el mapa. Pero toda casa recuerda a quienes ayudaron a levantarla.",
+    "Por eso el almirante ha creado el Consejo de Estado de Sion, con un agradecimiento especial a cada uno de sus miembros:",
+    "ARIKM TAYLOR e IOGNAID TELLER, líderes, que marcaron el rumbo cuando había que decidirlo todo.",
+    "JAVIROM, embajador y gran explorador, que llevó nuestro nombre lejos y volvió para contarlo.",
+    "RIPADOR, maestro divulgador, que con sus contenidos enseñó el camino a muchos otros.",
+    "JMALONSO, maestro en los años de la minería de asteroides y pieza clave en la batalla por la conquista de Ndabangluya.",
+    "LAS TRES GUERRAS DE BURR",
+    "Los cinco compartieron trinchera en las tres guerras contra Quebecois Patriots, que contaba con el respaldo de los federales de Zachary Hudson. Tres veces vinieron a por Burr y tres veces la victoria fue para Caballeros de Sion.",
+    "Hoy Burr sigue siendo nuestro. No fue suerte: fue la perseverancia y la obstinación de nuestros pilotos.",
+    "UNA CASA PARA EL CONSEJO",
+    "A los cinco, gracias por su labor, por su dedicación y por tantas horas entregadas. Horas que no figuran en ningún registro, pero que sostienen cada estación donde hoy ondea nuestra bandera.",
+    "El Consejo tendrá función consultiva. No dará órdenes ni cargará con el día a día: aportará memoria, criterio y buen consejo cuando el Almirantazgo se lo pida.",
+    "Este Consejo no nace cerrado. Con el tiempo se irán sumando los comandantes que, después de años al timón, decidan entregar el mando y cambiar el puente por una buena butaca con vistas a las estrellas. Aquí nadie se retira: se asciende a la calma.",
+    "Y como la memoria es larga pero no perfecta, puede que nos hayamos dejado a algún comandante por el camino. Si es así, no es olvido: es un asiento que le está esperando. Quedan sillas libres alrededor de la mesa, y el propio Consejo podrá proponer la incorporación de nuevos miembros.",
+    "Su primera sede estará en BD+34 1378, nuestro sistema turístico, entre campos de cultivo y muelles tranquilos. En Scortia Port habrá un hangar reservado y una mesa puesta para quienes se han ganado el descanso.",
+    "Pero un consejo de pilotos no sabe estarse quieto. Su sede irá viajando por los sistemas y estaciones de nuestros dominios, para que cada puerto que ayudaron a levantar pueda recibirlos alguna vez como se merecen.",
+    "Y las puertas quedan abiertas. Si algún día deciden volver a volar, la baliza seguirá encendida y la radio, activada en nuestra frecuencia. Bastará una llamada para que alguien responda: «Adelante, comandante. Le estábamos esperando».",
+    "Consejeros: gracias. Esta casa es vuestra.",
+    "Veritas est vita. Fly safe. o7"
+   ],
+   "img": "img/web/comunicados/consejodeestado1226-20261229.jpg",
+   "fijo": false,
+   "fecha": "2026-12-29"
+  },
+  {
+   "titulo": "NUEVOS MANDOS PARA UNA FLOTA QUE CRECE",
+   "texto": [
+    "El almirante Ortem Ed Der anuncia los nombramientos de Caballeros de Sion.",
+    "CUARTEL GENERAL, PHILLIPS HUB (BENAPUS). 30 de diciembre de 3312.",
+    "Ayer dimos las gracias a quienes abrieron el camino. Hoy toca presentar a quienes llevan el timón.",
+    "SEGUNDOS COMANDANTES: KASH VEGA y KERWIN LEN-DAO",
+    "Años de dedicación constante, sin ruido y sin faltar. Estuvieron en las guerras de Burr y siguen estando hoy. Cuando el almirante no esté en el puente, la flota estará en buenas manos.",
+    "LUGARTENIENTE: KORZO1957",
+    "Sabiduría, paciencia y sensatez. Tres virtudes que nadie esperaría de quien se dedica a probar naves poniendo en riesgo su propia integridad. Si una nave vuelve entera de sus manos, es que está lista para la flota. Si no vuelve entera, también hemos aprendido algo.",
+    "JEFES DE OPERACIONES",
+    "Veteranos todos de las guerras de Burr.",
+    "BAYKKO, CERO PATATERO, PIRATEMOON y CANNAXPLORER son, además, expertos ingenieros de taller. Lo que sale de sus manos corre más, pega más fuerte y aguanta mejor.",
+    "CANNAXPLORER domina también el vuelo libre, sin asistencia. Donde otros ven un asteroide, CANNAXPLORER ve una curva.",
+    "PIRATEMOON es el alma de las veladas. Siempre con alegría y con un chiste a punto, incluso cuando los escudos dicen lo contrario.",
+    "PACO99 luchó en Burr como el que más, pero no nació para el estrés. Es nuestro piloto más pacífico, y toda flota necesita a alguien que recuerde que la galaxia también se puede disfrutar despacio.",
+    "JEFES DE ESCUADRA: GYPSY1968 y MK1 EL PADRINO",
+    "También ellos llevan Burr en la hoja de servicios.",
+    "GYPSY1968 vive en tierras muy lejanas, pero nunca está lejos cuando hace falta una mano. Pregunta sin reparo todo lo que no sabe, y esa es la forma más rápida de acabar sabiendo más que nadie.",
+    "MK1 EL PADRINO persigue Raxxla cuando otros ya la dan por perdida, y ha dado a esta escuadra historia, juego y sentido. Si algún día aparece, sabremos a quién preguntar.",
+    "CAPITANES DE SION: GASTON-B, TRUENO_3400 y TZANQUOL",
+    "Los constructores. Entre los tres han levantado 22 sistemas, viaje a viaje y carga a carga. Buena parte del mapa que hoy defendemos lleva su firma.",
+    "EL COMPROMISO DEL CARGO",
+    "Un galón no es un adorno: es un compromiso. La dedicación es fundamental para ocupar cualquiera de estos puestos de responsabilidad, porque detrás de cada uno hay pilotos que esperan una respuesta, una orden o una mano.",
+    "También sabemos que la vida manda y que nadie puede estar siempre de guardia. Por eso, como siempre se ha hecho en esta casa, la entrada y salida de cargos dependerá de la disponibilidad de cada comandante y de las necesidades de la flota.",
+    "Dejar un puesto a tiempo no es un paso atrás, sino una forma de cuidar a la escuadra. Quien necesite soltar el timón lo hará con la gratitud de todos, y quien pueda tomarlo encontrará su oportunidad.",
+    "A TODOS LOS DEMÁS",
+    "Un cargo no hace mejor a nadie: solo reparte el trabajo. Detrás de cada nombre de esta lista hay muchos otros que vuelan, combaten, comercian y exploran cada semana. Esta escala está viva, y siempre habrá sitio para quien quiera dar un paso al frente.",
+    "Enhorabuena, comandantes. Y ahora, a trabajar.",
+    "Veritas est vita. Fly safe. o7"
+   ],
+   "img": "img/web/comunicados/nombramientos1226-20261230.jpg",
+   "fijo": true,
+   "fecha": "2026-12-30"
+  }
+ ],
+ "raxxla": {
+  "n": 2,
+  "desde": "2026-12-18",
+  "hasta": "2026-12-26",
+  "senal": "Semana de frecuencias casi mudas. Del foro llegan ecos sobre seis mundos gemelos en las Old Worlds y sobre el permiso sellado de Polaris, sin nada que los vincule con Raxxla. Lo más nítido es un análisis que sitúa la supuesta estación oscura del antiguo menú del juego en el cielo de Sol: arte, no mensaje. Frontier no ha dicho nada.",
+  "abiertas": [
+   "Los seis planetas idénticos de las Old Worlds: ¿copia-pega de los diseñadores o huella de algo deliberado? Sigue en debate, sin pruebas.",
+   "Polaris y su permiso sin texto: los pilotos piden a Frontier que aclare si hay forma de entrar o si el sistema está cerrado.",
+   "Las lecturas de la novela «The Dark Wheel» como posible guía de pistas, todavía sin comprobar."
+  ],
+  "cerradas": [
+   "La estación Orbis sin luces del menú de 2015 no esconde ninguna posición: el cielo es el de Sol y todo apunta a montaje artístico.",
+   "Los seis sistemas de las Old Worlds no comparten «boxel»: están demasiado separados en el mapa."
+  ],
+  "frase": "Un callejón sin salida también es un mapa: ahora sabemos dónde no hay que volver a mirar."
+ },
+ "excursion": {
+  "nombre": "La luna con anillos de Fuca Point",
+  "sis": "LHS 200",
+  "cuerpo": "1 a",
+  "llevar": "Un traje con buen propulsor y ganas de trepar.",
+  "autor": "CMDR Marx, en nombre de la Federación de Pilotos",
+  "url": "https://edastro.com/gec/view/251",
+  "texto": [
+   "Una luna habitada **con anillos propios** y una atmósfera fina de oxígeno, algo raro dentro de la burbuja. Encima asoma un gigante gaseoso que también lleva anillos. En Fuca Point hay cúpulas de cristal con cultivos y una torre de más de 500 metros. Se puede trepar por ella, aunque la gravedad de 0,34 g no lo pone fácil y a la punta no se llega. A las autoridades parece darles igual."
+  ],
+  "foto": {
+   "img": "img/web/excursiones/fuca-point.jpg",
+   "autor": "CMDR Marx",
+   "gec": true
+  }
+ },
+ "nave": {
+  "nombre": "Cobra Mk III",
+  "historia": "En el primer Elite, el de 1984, era tu nave: salías al espacio con una Cobra Mk III, cien créditos y mucha inocencia. Más de cuarenta años después sigue en el catálogo.",
+  "sirve": "Para casi todo cuando se empieza: comercio, misiones y, sobre todo, salir corriendo."
+ },
+ "bitacora": [
+  {
+   "fecha": "2026-12-11",
+   "titulo": "Victoria en HIP 101655",
+   "texto": [
+    "CDSN ganó el conflicto contra Natural Atese Front (4-0 días)."
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Récord de tráfico · 33 pilotos",
+   "texto": [
+    "33 pilotos pasaron por Benapus en un solo día: el récord de tráfico del sistema."
+   ]
+  },
+  {
+   "fecha": "2026-11-29",
+   "titulo": "¿QUE HA VENDIDO?",
+   "quien": "CERO PATATERO",
+   "texto": [
+    "Se rumorea que vendió su ANACONDA MKII totalmente ingenierizada, las prisas no son buenas"
+   ]
+  }
+ ],
+ "anuncios": [
+  {
+   "titulo": "ACADEMIA DE VUELO EXTREMO CDSN",
+   "sub": "Domina el modo Flight Assist Off sin marear a tu mascota",
+   "texto": [
+    "¿Tu nave da más vueltas que la ruleta del Almirantazgo cada vez que apagas el asistente de vuelo? ¿Tu gato ya no quiere subir a bordo? En la Academia aprenderás a derrapar alrededor de una estación, a girar sobre tu propio eje sin soltar el refresco y a aterrizar en un portanaves sin rayar la pintura.",
+    "Clases dirigidas por **CannaXplorer**, instructor veterano: maniobras imposibles garantizadas o te devolvemos la dignidad.",
+    "**Primera clase gratis** para Caballeros de Sion. Bolsa para el mareo incluida."
+   ],
+   "pie": "Clases particulares en órbita · Simulador integral · Instructores veteranos",
+   "img": "img/web/anuncio-academia.jpg"
+  },
+  {
+   "titulo": "¡NO HAY EXCUSAS PARA NO JUGAR!",
+   "sub": "Si CeroPatatero puede ser ÉLITE V, tú también",
+   "texto": [
+    "Ocho niños, una radio a todo volumen, coches de juguete por el suelo y un robot que no deja de pitar… y aun así **CeroPatatero** no suelta los mandos. Con los cascos puestos y la mirada en el radar, sube influencia mientras la merienda se enfría.",
+    "¿Que tienes cena familiar? ¿Que mañana madrugas? ¿Que el gato se ha subido al teclado? **Excusas de piloto de Sidewinder.**",
+    "**Método CeroPatatero:** cascos con cancelación de ruido, sillón reclinable con su nombre y el tick de la galaxia apuntado en la nevera.",
+    "**Inscripción gratuita** para Caballeros de Sion. Los niños se quedan; las excusas, no."
+   ],
+   "pie": "Cero distracciones · Cero excusas · Cero patatero",
+   "img": "img/web/anuncio-ceropatatero.jpg"
+  },
+  {
+   "titulo": "TALLER DE INGENIERÍA BAYKKO",
+   "sub": "Si tu nave puede rendir un 1 % más, él ya lo sabe",
+   "texto": [
+    "Ha visitado cientos de veces a todos los ingenieros de la galaxia. Más de una vez tuvo que volver a por su perro; otras, lo dejaba allí a propósito para que le copiara los planos al ingeniero. **Baykko**, comandante veterano y maestro de la combinación de módulos y armas, no acepta un G4 si existe un G5, ni un G5 si la tirada pudo salir mejor.",
+    "¿Que falla? Lo vuelve a intentar. ¿Que se acaban los materiales? Sale a recoger más. ¿Que el bebé se despierta? Lo duerme con el zumbido del distribuidor de energía y sigue calculando.",
+    "**Servicios:** configuraciones de combate, minería y exploración; diagnóstico de naves «de serie»; consultas de madrugada sin cita previa.",
+    "**Primera revisión gratis** para Caballeros de Sion. Las cajas de azulejos no se tocan: llevan ahí desde la última reforma."
+   ],
+   "pie": "Incansable · Lo sabe todo · Si no está al máximo, no está terminado",
+   "img": "img/web/anuncio-baykko.jpg"
+  },
+  {
+   "titulo": "LABORATORIO DE CÓDIGO KASH VEGA",
+   "sub": "Cada fotograma cuenta",
+   "texto": [
+    "Habla COBOL con los mainframes, discute en Pascal, piensa en C, calcula en Fortran y sueña en Python. Le saca los datos a SQL sin preguntar y a Java sin quejarse. Linux, AmigaOS, Windows 95 o Apple: **Kash Vega** conoce todos los sistemas, incluidos los que ya nadie recuerda.",
+    "Su taller es un mar de papel continuo e impresoras que no paran, todo en busca del código perfecto: **ese fotograma por segundo de más** y esa iluminación tan nítida que no sabrás si estás en la cabina o en el salón.",
+    "**Servicios:** optimización de equipos, gráficos al límite y rescate de ordenadores que «ya no daban más». Mientras tanto, su copiloto de prácticas ya pilota mejor que muchos veteranos.",
+    "**Diagnóstico gratis** para Caballeros de Sion. Si tu ordenador hace ruido de reactor, tráelo."
+   ],
+   "pie": "Ningún lenguaje se le resiste · Ningún sistema le es ajeno · Más FPS, menos excusas",
+   "img": "img/web/anuncio-kash.jpg"
+  }
+ ],
+ "cargos": [
+  {
+   "nombre": "Ortem Ed Der",
+   "cargo": "Almirante",
+   "grupo": "Almirante",
+   "img": "img/web/miembros/ortem-ed-der.jpg"
+  },
+  {
+   "nombre": "Kash Vega",
+   "cargo": "Segundo comandante",
+   "grupo": "Segundos comandantes",
+   "img": "img/web/miembros/kash-vega.jpg"
+  },
+  {
+   "nombre": "Kerwin Len-Dao",
+   "cargo": "Segundo comandante",
+   "grupo": "Segundos comandantes",
+   "img": "img/web/miembros/kerwin-len-dao.jpg"
+  },
+  {
+   "nombre": "Korzo1957",
+   "cargo": "Lugarteniente",
+   "grupo": "Lugarteniente",
+   "img": "img/web/miembros/korzo1957.jpg"
+  },
+  {
+   "nombre": "Baykko",
+   "cargo": "Jefe de Operaciones",
+   "grupo": "Jefes de Operaciones",
+   "img": "img/web/miembros/baykko.jpg"
+  },
+  {
+   "nombre": "CannaXplorer",
+   "cargo": "Jefe de Operaciones",
+   "grupo": "Jefes de Operaciones",
+   "img": "img/web/miembros/cannaxplorer.jpg"
+  },
+  {
+   "nombre": "Cero Patatero",
+   "cargo": "Jefe de Operaciones",
+   "grupo": "Jefes de Operaciones",
+   "img": "img/web/miembros/cero-patatero.jpg"
+  },
+  {
+   "nombre": "Paco99",
+   "cargo": "Jefe de Operaciones",
+   "grupo": "Jefes de Operaciones",
+   "img": "img/web/miembros/paco99.jpg"
+  },
+  {
+   "nombre": "Piratemoon",
+   "cargo": "Jefe de Operaciones",
+   "grupo": "Jefes de Operaciones",
+   "img": "img/web/miembros/piratemoon.jpg"
+  },
+  {
+   "nombre": "Arikm Taylor",
+   "cargo": "Consejero de Estado",
+   "grupo": "Consejo de Estado",
+   "img": "img/web/miembros/arikm-taylor.jpg"
+  },
+  {
+   "nombre": "Iognaid Teller",
+   "cargo": "Consejero de Estado",
+   "grupo": "Consejo de Estado",
+   "img": "img/web/miembros/iognaid-teller.jpg"
+  },
+  {
+   "nombre": "JaviRom",
+   "cargo": "Consejero de Estado",
+   "grupo": "Consejo de Estado",
+   "img": "img/web/miembros/javirom.jpg"
+  },
+  {
+   "nombre": "Jmalonso",
+   "cargo": "Consejero de Estado",
+   "grupo": "Consejo de Estado",
+   "img": "img/web/miembros/jmalonso.jpg"
+  },
+  {
+   "nombre": "Ripador",
+   "cargo": "Consejero de Estado",
+   "grupo": "Consejo de Estado",
+   "img": "img/web/miembros/ripador.jpg"
+  },
+  {
+   "nombre": "Gypsy1968",
+   "cargo": "Jefe de Escuadra",
+   "grupo": "Jefes de Escuadra",
+   "img": "img/web/miembros/gypsy1968.jpg"
+  },
+  {
+   "nombre": "MK1 El Padrino",
+   "cargo": "Jefe de Escuadra",
+   "grupo": "Jefes de Escuadra",
+   "img": "img/web/miembros/mk1-el-padrino.jpg"
+  },
+  {
+   "nombre": "Gaston-B",
+   "cargo": "Capitán de Sion",
+   "grupo": "Capitanes de Sion",
+   "img": "img/web/miembros/gaston-b.jpg"
+  },
+  {
+   "nombre": "Trueno_3400",
+   "cargo": "Capitán de Sion",
+   "grupo": "Capitanes de Sion",
+   "img": "img/web/miembros/trueno-3400.jpg"
+  },
+  {
+   "nombre": "Tzanquol",
+   "cargo": "Capitán de Sion",
+   "grupo": "Capitanes de Sion",
+   "img": "img/web/miembros/tzanquol.jpg"
+  }
+ ],
+ "conoce": {
+  "nombre": "Trueno_3400",
+  "cargo": "Capitán de Sion",
+  "grupo": "Capitanes de Sion",
+  "frase": "Constructor de siete de nuestros sistemas, viaje a viaje y carga a carga. Buena parte del mapa que hoy defendemos lleva su firma.",
+  "img": "img/web/miembros/trueno-3400.jpg"
+ },
+ "prueba": "Buscamos fallos antes de la edición semanal. Si ves alguno, cuéntaselo a Ortem Ed Der.",
+ "aldia": {
+  "entradilla": "En [[Catun]], la influencia pasa del 68,2 % al 59,4 % (05:34).",
+  "puntos": [
+   "",
+   "En [[SPOCS 253]], han empezado las elecciones contra SPOCS 253 Free, y CDSN va 0-1 (22:19).",
+   "",
+   "",
+   ""
+  ],
+  "hacer": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "En [[Catun]], la influencia pasa del 68,2 % al 59,4 % (05:34).",
+   "",
+   "En [[Prajau]], ya hay datos nuevos, con la influencia en el 50,5 % (03:21).",
+   ""
+  ]
+ },
+ "ia": {
+  "titular": "Tres guerras siguen empatadas en influencia y piden combate",
+  "grande": "Guerras empatadas",
+  "entradilla": "La igualdad marca los tres frentes abiertos y, al cierre, la influencia en [[Catun]] pasa del 68,2 % al 59,4 %",
+  "puntos": [
+   "[[Swoilz HE-D c1-13]] sube a 83,2",
+   "CDSN va 0-1 en las elecciones de [[SPOCS 253]]",
+   "[[Tucanae Sector HR-W d1-68]] urge combate",
+   "Empate a 25,9 % en la guerra de [[HIP 37216]]",
+   "CDSN va 2-1 en la guerra de [[Polecteri]]"
+  ],
+  "pie": "Un piloto con casco, a los mandos de su cabina, entre avisos y un mapa estelar holográfico.",
+  "raxxla": "Un análisis sitúa la estación oscura en Sol"
+ }
+}

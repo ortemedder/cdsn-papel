@@ -7,7 +7,7 @@ El periódico diario de Caballeros de Sion (CDSN), escuadrón de Elite Dangerous
 
 ## Ajustes (`config.json`)
 
-- `diaria_hasta`: último día con edición diaria. Después solo salen los SITREP FLASH y la edición semanal.
+- `diaria_hasta` (opcional): último día con edición diaria. Si no está, la diaria sale de domingo a viernes.
 - `prueba`: aviso de «edición de prueba» para las ediciones entre `desde` y `hasta`.
 - `hora`: a partir de qué hora de Madrid sale la edición del día. Si no hay parte nuevo, espera a que llegue.
 - `pliegues`: con `true` se ven las marcas de doblez en pantalla. Al imprimir no salen.
@@ -27,7 +27,7 @@ python3 -m http.server
 
 ## Edición semanal
 
-Desde `semanal_desde` (2 de enero de 2027) sale los sábados a la hora de `hora`. La diaria se para en `diaria_hasta`; los SITREP FLASH siguen aparte.
+Desde `semanal_desde` (2 de enero de 2027) sale los sábados a la hora de `hora`. Ese día sustituye a la diaria, que sigue saliendo de domingo a viernes. Los SITREP FLASH van aparte.
 
 - `tools/semana.mjs` calcula las cifras de los siete días con el historial de `cdsn-datos` y recoge GalNet y las noticias oficiales de Frontier en español.
 - `tools/redactor.mjs` pide a la IA los textos, en una sola petición por lotes (unos 0,07 $). Las cifras y las gráficas las pone el programa.

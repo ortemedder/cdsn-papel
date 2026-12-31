@@ -17,6 +17,19 @@
     ]
   },
   "pliegues": false,
+  "laminas": {
+    "explanada1226-20261231.jpg": {
+      "pie": "Los dos obeliscos de Sion, en la explanada. Los nombres, en las láminas de las páginas interiores."
+    },
+    "obeliscocmdr1226-20261231.jpg": {
+      "titulo": "Los nombres de Sion",
+      "pie": "El obelisco de los comandantes."
+    },
+    "obeliscosistemas1226-20261231.jpg": {
+      "titulo": "Los sistemas de Sion",
+      "pie": "El obelisco de los sistemas bajo nuestro control."
+    }
+  },
   "ia": {
     "activa": true,
     "modelo": "claude-sonnet-5-6",

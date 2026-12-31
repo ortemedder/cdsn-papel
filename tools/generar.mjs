@@ -24,7 +24,7 @@ const bloques=t=>String(t||'').split(/^---\s*$/m).map(b=>b.split('\n').filter(l=
 const apagado=L=>L.some(l=>/^\[off\]$/i.test(l));
 const imagenOk=f=>/^[\w./-]+\.(jpe?g|png|webp)$/i.test(f)&&!f.includes('..')&&!f.startsWith('/');
 function campos(L,claves){const o={texto:[]};for(const l of L){const m=l.match(/^(\w+):\s*(.*)$/);if(m&&claves.includes(m[1].toLowerCase()))o[m[1].toLowerCase()]=m[2];else if(l&&!/^\[\w+\]$/.test(l))o.texto.push(l)}return o}
-function comunicados(t){return bloques(t).filter(L=>!apagado(L)).map(L=>{const fijo=L.some(l=>/^\[fijo\]$/i.test(l));let img='';const T=[];for(const l of L){const m=l.match(/^img:\s*(\S+)$/i);if(m){if(!img&&imagenOk(m[1]))img=m[1]}else if(l&&!/^\[\w+\]$/.test(l))T.push(l)}const f=img.match(/-(20\d\d)(\d\d)(\d\d)(?!\d)/);return{titulo:T[0]||'',texto:T.slice(1),img,fijo,...(f?{fecha:f.slice(1).join('-')}:{})}}).filter(c=>c.titulo)}
+function comunicados(t){return bloques(t).filter(L=>!apagado(L)).map(L=>{const fijo=L.some(l=>/^\[fijo\]$/i.test(l));let img='';const T=[],mas=[];for(const l of L){const m=l.match(/^img:\s*(\S+)$/i);if(m){if(imagenOk(m[1])){if(!img)img=m[1];else mas.push(m[1])}}else if(l&&!/^\[\w+\]$/.test(l))T.push(l)}const f=img.match(/-(20\d\d)(\d\d)(\d\d)(?!\d)/);return{titulo:T[0]||'',texto:T.slice(1),img,fijo,...(mas.length?{mas}:{}),...(f?{fecha:f.slice(1).join('-')}:{})}}).filter(c=>c.titulo)}
 function anuncios(t){return bloques(t).filter(L=>!apagado(L)).map(L=>{const a={titulo:'',sub:'',texto:[],pie:'',img:''};for(const l of L){if(!l||/^\[\w+\]$/.test(l))continue;if(!a.titulo)a.titulo=l;else if(l.startsWith('~'))a.sub=l.slice(1).trim();else if(/^pie:/i.test(l))a.pie=l.slice(4).trim();else if(/^img:/i.test(l)){const f=l.slice(4).trim();if(imagenOk(f))a.img=f}else if(!/^cmdrs?:/i.test(l))a.texto.push(l)}return a}).filter(a=>a.titulo)}
 function semanal(t,claves,fecha){const ini=(String(t).match(/^inicio:\s*(\d{4}-\d\d-\d\d)/m)||[])[1];if(!ini||fecha<ini)return null;
   const B=bloques(String(t).replace(/^inicio:.*$/m,'')).filter(L=>!apagado(L));if(!B.length)return null;const L=B[Math.floor(dias(ini,fecha)/7)%B.length].filter(Boolean);return{nombre:L[0],...campos(L.slice(1),claves)}}
@@ -119,7 +119,11 @@ async function main(){
     const ex=semanal(te,['orig','sis','cuerpo','pos','tipo','dibujo','foto','llevar','autor','url'],fecha),nv=semanal(tv,['url','historia','sirve'],fecha);
     let exc=null;if(ex){const[ff,aut,gec]=(ex.foto||'').split('|').map(x=>x.trim());exc={nombre:ex.nombre,sis:ex.sis||'',cuerpo:ex.cuerpo||'',llevar:ex.llevar||'',autor:ex.autor||'',url:ex.url||'',texto:ex.texto,foto:ff&&aut&&imagenOk(ff)?{img:await copiaImagen('excursiones/'+ff),autor:aut,gec:/^gec$/i.test(gec||'')}:null};if(exc.foto&&!exc.foto.img)exc.foto=null}
     const RX=on('parte_sonda')?((json(tr)||{}).partes||[]).filter(r=>!r.roto&&(r.t?madrid(r.t):r.fecha)<=fecha).sort((a,b)=>b.n-a.n)[0]:null;
-    for(const c of C)if(c.img)c.img=await copiaImagen(c.img);
+    // láminas: las demás imágenes de un comunicado reciente salen a página entera, una sola vez
+    const vistas=new Set(indice().flatMap(x=>(x.comunicados||[]).flatMap(c=>(c.laminas||[]).map(l=>l.img))));
+    let portada=null;for(const c of C){if(c.img)c.img=await copiaImagen(c.img);
+      if(!esp&&!sem&&c.mas&&c.fecha&&dias(c.fecha,fecha)<=7){const L=[];for(const m of c.mas.slice(0,4)){const img=await copiaImagen(m),t=(cfg.laminas||{})[path.basename(m)]||{};if(img&&!vistas.has(img))L.push({img,titulo:t.titulo||'',pie:t.pie||''})}if(L.length){c.laminas=L;const t=(cfg.laminas||{})[path.basename(c.img)];if(t&&!portada)portada={img:c.img,pie:t.pie||''}}}
+      delete c.mas}
     const conImg=AN.filter(a=>a.img),sel=[];for(let i=0;i<Math.min(4,conImg.length);i++)sel.push(conImg[(giro+i)%conImg.length]);
     for(const a of sel)a.img=await copiaImagen(a.img);
     const CG=!esp&&on('cargos')?cargos(tc):[];for(const c of CG)c.img=await copiaImagen(`miembros/${slug(c.nombre)}.jpg`);   // los mandos, y una persona por turno para «Conoce a tus mandos»
@@ -128,7 +132,7 @@ async function main(){
     const e={id,tipo,fecha,anio:anios(P.inicio,fecha),numero:cfg.diaria_hasta&&fecha>cfg.diaria_hasta?Math.max(0,...indice().map(x=>x.numero||0))+1:P.inicio?dias(P.inicio,fecha)+1:null,giro,
       parte:q(p,['titular','entradilla','puntos','hacer','oportunidad','riesgo','edicion','numero','ctrl','publicar_t']),hora:hora(p.publicar_t),cerrada:hora(AHORA),diaParte:madrid(p.publicar_t),dibujo:DIBUJOS[giro%DIBUJOS.length][0],pie:DIBUJOS[giro%DIBUJOS.length][1],
       cierre:esp?[]:cierre(F,p),influencia:R,conflictos:conflictos(A,R),resultados:resultados(F,AHORA),obras:obras(F),
-      comunicados:C,raxxla:RX?q(RX,['n','desde','hasta','senal','abiertas','cerradas','frase']):null,excursion:exc,
+      ...(portada?{portada}:{}),comunicados:C,raxxla:RX?q(RX,['n','desde','hasta','senal','abiertas','cerradas','frase']):null,excursion:exc,
       nave:nv?{nombre:nombreNave[nv.nombre]||nv.nombre[0].toUpperCase()+nv.nombre.slice(1),historia:nv.historia||'',sirve:nv.sirve||''}:null,
       bitacora:on('bitacora')?bitacora(tb).filter(b=>b.fecha<=fecha).sort((a,b)=>a.fecha<b.fecha?1:-1).slice(0,3).map(b=>q(b,['fecha','titulo','quien','texto'])):[],anuncios:sel,...(CG.length?{cargos:CG.map(c=>q(c,['nombre','cargo','grupo','img'])),conoce:con}:{})};
     const pb=cfg.prueba;if(pb?.texto&&!esp&&fecha>=pb.desde&&fecha<=pb.hasta)e.prueba=pb.texto;

@@ -236,5 +236,12 @@
   "fecha": "2026-12-31",
   "numero": 35,
   "titular": "Tres guerras empatadas en Tucanae Sector HR-W d1-68, HIP 37216 y Polecteri: sin combate no las ganamos"
+ },
+ {
+  "id": "2027-01-01",
+  "tipo": "A",
+  "fecha": "2027-01-01",
+  "numero": 36,
+  "titular": "Guerra en Tucanae Sector HR-W d1-68 empatada a 37,9 % y caída de 8,8 en Catun"
  }
 ]

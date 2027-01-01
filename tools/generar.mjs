@@ -134,7 +134,7 @@ async function main(){
       cierre:esp?[]:cierre(F,p),influencia:R,conflictos:conflictos(A,R),resultados:resultados(F,AHORA),obras:obras(F),
       ...(portada?{portada}:{}),comunicados:C,raxxla:RX?q(RX,['n','desde','hasta','senal','abiertas','cerradas','frase']):null,excursion:exc,
       nave:nv?{nombre:nombreNave[nv.nombre]||nv.nombre[0].toUpperCase()+nv.nombre.slice(1),historia:nv.historia||'',sirve:nv.sirve||''}:null,
-      bitacora:on('bitacora')?bitacora(tb).filter(b=>b.fecha<=fecha).sort((a,b)=>a.fecha<b.fecha?1:-1).slice(0,3).map(b=>q(b,['fecha','titulo','quien','texto'])):[],anuncios:sel,...(CG.length?{cargos:CG.map(c=>q(c,['nombre','cargo','grupo','img'])),conoce:con}:{})};
+      bitacora:on('bitacora')?bitacora(tb).filter(b=>b.fecha<=fecha).sort((a,b)=>a.fecha<b.fecha?1:-1).slice(0,3).map(b=>q(b,['fecha','titulo','quien','texto'])):[],anuncios:sel,...(CG.length?{cargos:CG.map(c=>q(c,['nombre','cargo','grupo','img',...(sem?['frase']:[])])),conoce:con}:{})};
     const pb=cfg.prueba;if(pb?.texto&&!esp&&fecha>=pb.desde&&fecha<=pb.hasta)e.prueba=pb.texto;
     const av=cfg.aviso;if(av?.titulo&&!esp&&fecha>=av.desde&&fecha<=av.hasta)e.aviso=q(av,['titulo','sub','texto']);
     try{if(!esp){const td=talDia(fecha,F);if(td)e.taldia=td;const bi=sem&&biografia(fecha);if(bi)e.biografia=bi}}catch(x){console.log('Sin las secciones del año:',x.message)}   // son un extra: nunca paran la edición

@@ -21,7 +21,7 @@ body{--tinta:#17140f;--acento:#173f73;--rojo:#b3121b;background:#d5d0c4;color:va
 #barra{position:sticky;top:0;z-index:5;background:#26231e;color:#f0ebde;font:400 14px/1.2 Frank,sans-serif;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;padding:7px 10px}
 #barra button,#barra a{font:inherit;color:inherit;background:none;border:1px solid #6d675b;border-radius:3px;padding:0 12px;min-height:40px;display:inline-flex;align-items:center;cursor:pointer;text-decoration:none;white-space:nowrap}
 #barra button:disabled{opacity:.35;cursor:default}#barra button:hover:not(:disabled){background:#3b372f}#barra .pral{background:#f0ebde;color:#26231e;border-color:#f0ebde;font-weight:700}#barra .pral:hover:not(:disabled){background:#fff}
-#barra :focus-visible,#hem :focus-visible{outline:2px solid #e9b949;outline-offset:2px}#barra b{padding:0 6px;font-weight:700}
+#barra :focus-visible,#hem :focus-visible{outline:2px solid #e9b949;outline-offset:2px}#barra b{padding:0 6px;font-weight:700}#ver{font-size:13px;color:#c9c2b1;padding:0 4px;white-space:nowrap}#ver:empty{display:none}
 #aviso{max-width:640px;margin:40px auto;padding:0 20px;font:400 17px/1.5 PTS,serif;text-align:center}
 /* ---- hemeroteca ---- */
 #hem{border:0;background:#efeadd;color:var(--tinta);width:min(640px,94vw);max-height:86vh;margin:auto;padding:20px;font:400 16px/1.4 PTS,serif}#hem::backdrop{background:#000a}

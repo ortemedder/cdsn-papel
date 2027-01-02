@@ -71,7 +71,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - run: mkdir _web && cp -r index.html creditos.html papel.css papel.js semanal.css semanal.js qr.js app.js config.json ediciones img fuentes _web/
+      - run: bash tools/version.sh _web/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _web

@@ -3488,7 +3488,7 @@
    "Día de más actividad, con 781 visitas; CDSN vuelve a ceder en [[Tucanae Sector HR-W d1-68]]",
    "Estalla la guerra en [[Tucanae Sector HR-W d1-68]] y las elecciones de [[Ngargambo]] acaban en empate 0-0",
    "Se anotan conflictos en [[Polecteri]], [[HIP 37216]] y [[Yin Sector WO-A b1]]",
-   "[[SPOCS 253]] entra en derrota con 0-1 y CDSN gana su primer día de guerra en [[HIP 37216]]",
+   "[[SPOCS 253]] empieza con un día perdido, 0-1 y CDSN gana su primer día de guerra en [[HIP 37216]]",
    "[[Catun]] pierde 8,8 puntos; CDSN se pone 2-0 en [[Tucanae Sector HR-W d1-68]]",
    "Victoria por 4-0 en [[Tucanae Sector HR-W d1-68]]; [[HIP 37216]] queda a un día de ganarse, con 3-0"
   ],
@@ -5337,11 +5337,6 @@
   ],
   "porv": [
    [
-    "Pirawoth",
-    "Heredado",
-    3
-   ],
-   [
     "Tucanae Sector WA-N b7-0",
     "Gaston-B",
     244
@@ -5385,6 +5380,11 @@
     "Col 285 Sector KE-E b13-0",
     "Tzanquol",
     42
+   ],
+   [
+    "Pirawoth",
+    "Heredado",
+    3
    ]
   ],
   "cod": {

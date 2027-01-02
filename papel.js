@@ -41,7 +41,10 @@ function piezas(e){
     :e.giro%2||!z.rx?{u:'img/color-arranque.jpg',t:'<b>Tierra firme.</b> Un piloto, al pie de su nave.',c:'Captura de Ortem Ed Der.'}:{u:'img/color-sonda.jpg',t:'<b>A la escucha de Raxxla.</b> La sala de control, el día del lanzamiento de la sonda.',c:'Dibujo de La Crónica.',s:'ocio'};
   return z}
 const hacerL=(z,n,mot)=>`<ol class="hacer">${z.hacer.slice(0,n).map(h=>`<li><b>${T(h.s,false)}.</b> ${h.q?T(punto(h.q)):''}${mot&&h.m?` <i>${T(punto(h.m))}</i>`:''}${h.ac?` <span class="ac"><b>Al cierre:</b> ${T(h.ac)}</span>`:''}</li>`).join('')}</ol>`;
-const cierreH=e=>(e.cierre||[]);
+const cierreH=e=>(e.cierre||[]).map(c=>{   // si «Al cierre» trae un marcador más nuevo del mismo sistema, manda ese
+  const s=(c.titulo.match(/^Nuevo marcador en (.+)$/)||[])[1];if(!s||!e.aldia)return c;
+  const k=`[[${s}]], `,t=[e.aldia.entradilla,...e.aldia.puntos,...e.aldia.hacer].filter(Boolean).find(x=>x.includes(k));if(!t)return c;
+  const x=t.slice(t.indexOf(k)+k.length).split(/(?<=\(\d\d:\d\d\))\./)[0];return/\d-\d/.test(x)?{...c,texto:x+'.'}:c});
 function bolsa(o,n){if(!o||!(o.suben.length+o.bajan.length))return'';const f=(t,L)=>L.length?`<tr><th colspan="2">${t}</th></tr>`+L.slice(0,n).map(([a,b])=>`<tr><td>${T(a,false)}</td><td>${esc(b)}</td></tr>`).join(''):'';return`<table class="bolsa">${f('Suben',o.suben)}${f('Bajan',o.bajan)}</table>`}
 const tabla=(cab,F)=>`<table class="tb">${cab.length?`<tr>${cab.map(c=>`<th>${c}</th>`).join('')}</tr>`:''}${F.map(f=>`<tr>${f.map(c=>`<td>${T(c,false)}</td>`).join('')}</tr>`).join('')}</table>`;
 const conflT=(e,n)=>e.conflictos&&e.conflictos.length?tabla(['Sistema','Estado'],e.conflictos.slice(0,n)):'';

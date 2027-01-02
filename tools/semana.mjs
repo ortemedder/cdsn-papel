@@ -84,7 +84,7 @@ export async function semana({dir,sabado,ahora,partes,lee,on}){
   S.ppf=gt&&gt[2]>0?{s:gt[0],pot:b[gt[0]].pp.pot,dias:gt[1]}:null;
   S.ppc=K.filter(k=>ctrl(b[k])&&a[k]?.pp?.est&&b[k].pp?.est&&a[k].pp.est!=b[k].pp.est).map(k=>[k,b[k].pp.pot,ES[a[k].pp.est]||a[k].pp.est,ES[b[k].pp.est]||b[k].pp.est]);
   S.exp=['pendientes','activos'].map(q=>K.filter(k=>(b[k][q]||[]).includes('Expansion')).length);
-  S.porv=(F.por_visitar||[]).slice(0,10).map(p=>[p[0],nomA(arq[p[0]]||p[3]),Math.floor(p[2]/24)]);
+  S.porv=(F.por_visitar||[]).slice(0,10).map(p=>[p[0],nomA(arq[p[0]]||p[3]),Math.floor(p[2]/24)]).sort((a,b)=>b[2]-a[2]);
   // códice y nombres de Raxxla (dato público del escucha; no es el archivo de la red)
   const C=(JSON.parse(await lee('codice.json')||'{}').hallazgos||[]).filter(x=>dia(x.t)>=D[0]&&dia(x.t)<=D[6]),cta=(f,n,L=C)=>Object.entries(L.reduce((o,x)=>{const k=f(x);if(k)o[k]=(o[k]||0)+1;return o},{})).sort((x,y)=>y[1]-x[1]).slice(0,n),GE={Bacterial:'Bacterium','Standard Giant With Ammonia Life':'Gigante con vida de amoniaco',Tussocks:'Tussock',Fungoids:'Fungoida',Cactoid:'Cactoida',Fonticulus:'Fonticulua'};
   S.cod={n:C.length,bio:C.filter(x=>x.cat=='Biology').length,cuerpos:C.filter(x=>x.cat=='StellarBodies').length,clases:cta(x=>{const k=x.n.replace(/ \d.*/,'');return GE[k]||k},7),sis:cta(x=>x.sys,4),casa:cta(x=>x.junto,4,C.filter(x=>x.ly===0))};

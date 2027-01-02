@@ -1,0 +1,7325 @@
+{
+ "id": "2027-01-02",
+ "tipo": "S",
+ "fecha": "2027-01-02",
+ "anio": 1,
+ "numero": 37,
+ "giro": 36,
+ "parte": {
+  "titular": "Ndabangluya y Catun bajo presión, y HIP 37216 a un día de ganar",
+  "entradilla": "Dos bastiones de nivel 1 piden atención: [[Ndabangluya]] pierde 1,5 puntos (50,0 %) con probable Powerplay de Aisling Duval y [[Catun]] cae 3,0 desde el parte anterior (56,4 %). En guerra, [[Lyncis Sector ZE-R b4-1]] empata 0-0 con Aristocrats of Lhou Wangs y [[HIP 37216]] va 3-0 contra CROSS Corp, a un día de la victoria.",
+  "puntos": [
+   {
+    "titulo": "Ndabangluya: Powerplay probable, no conflicto",
+    "texto": "Bastión de nivel 1 con 27 pilotos hoy (media 8,3) y la influencia baja 1,5 puntos hasta 50,0 %. Hay 10 portanaves y Powerplay de Aisling Duval (refuerzo 2972 / socavamiento 3057). Sirius Special Forces sube hasta 27,8 % (+6,6), pero seguimos 22,2 puntos por encima: no hay conflicto y no nos quita el sistema por sí solo. Es la prioridad por ser bastión, aunque todavía no es pérdida."
+   },
+   {
+    "titulo": "Catun: lo pedido en el parte anterior no ha servido",
+    "texto": "Bastión de nivel 1: pasó de 59,4 % a 56,4 % (-3,0) desde el parte y hubo 66 visitas. La actividad de misiones y comercio no ha frenado la caída. Suben Catun PLC (9,2 %), Catun Mafia (6,4 %) y Catun Resistance (5,9 %). Propongo comercio concreto: bauxita de Arai Extraction Prospect a Gardner Orbital, +13.515 cr/t, con precios de hace 12 días, así que confírmalos antes de cargar."
+   },
+   {
+    "titulo": "Contribuciones y cierre de [[Tucanae Sector HR-W d1-68]]",
+    "texto": "En 7 días, 5 pilotos que usan el plugin suman 3.156 acciones y +66 de influencia. CERO PATATERO lidera con 2.163 acciones (2.130 de combate, +52 de influencia). TRUENO_3400 aporta 483 combates y DARKLEIR 173 combates (+10 de influencia). Los 294 combates de KORZO1957 no han sumado influencia. Por otro lado, la guerra contra Natural Atese Front quedó ganada 4-0: conservamos Pippin Installation y ganamos Spartacus Prospect, así que no hace falta combate allí."
+   },
+   {
+    "titulo": "Guerras abiertas: Lyncis Sector ZE-R b4-1 y HIP 37216",
+    "texto": "[[Lyncis Sector ZE-R b4-1]]: guerra contra Aristocrats of Lhou Wangs, día 2 de 7 y 0-0; estamos empatados con 26,8 %, así que el combate decide. [[HIP 37216]]: 3-0 contra CROSS Corp y a un día de ganar. No hay acciones nuestras en HIP 37216 desde el 29/12, y una victoria más la cierra."
+   },
+   {
+    "titulo": "Elecciones en SPOCS 253: perdiendo 0-1",
+    "texto": "Elecciones contra SPOCS 253 Free en día 3 de 7, con 0-1. Estamos empatados en 14,5 % y el parte anterior no lo ha movido (14,5 → 14,5, con 4 visitas). Si el próximo tick sigue igual, cambiamos de método."
+   }
+  ],
+  "hacer": [
+   "[[Ndabangluya]] · misiones de CDSN, comercio con beneficio y datos de exploración en estaciones de CDSN · Powerplay probable y -1,5 puntos en un día; es bastión de nivel 1.",
+   "[[Catun]] · misiones de CDSN, comercio con beneficio y datos de exploración · comercio de bauxita de Arai Extraction Prospect a Gardner Orbital (+13.515 cr/t, precios de hace 12 días) · bastión de nivel 1 que baja 3,0 desde ayer.",
+   "[[Swoilz HE-D c1-13]], [[HIP 31451]], [[Hyades Sector SU-N b7-5]] y [[Hyades Sector DB-X d1-112]] · mantener la influencia de CDSN alta para que la facción que entre lo haga lo más baja posible (Storm Seekers, Blackstar, The Fatherhood y Anti Xeno Initiative) · avisar a TRUENO_3400 (Swoilz), KASH VEGA (HIP 31451) y ORTEM ED DER (Hyades Sector SU-N b7-5; dato de hace 2 días). En Hyades Sector DB-X d1-112 (16,1 %, 23 visitas sin movimiento), mejor minar painita en su anillo 2 A (doble solape) y vender en una estación de CDSN.",
+   "[[SPOCS 253]] · misiones de CDSN, comercio con beneficio y datos de exploración en estaciones de CDSN (sin violencia) · elecciones 0-1 en día 3 de 7, empate a 14,5 % con SPOCS 253 Free.",
+   "[[Hyades Sector QZ-N b7-3]] · misiones de CDSN, comercio con beneficio y datos de exploración · posible ataque: 42,8 % (-1,3 ayer) frente a Sirius Special Forces, que sube hasta 24,8 %."
+  ],
+  "oportunidad": "[[HIP 37216]] · una victoria más cierra la guerra contra CROSS Corp (3-0). Quedan unas 21 horas hasta el tick de 02/01 19:11, así que basta una jornada de combate allí.",
+  "riesgo": "medio",
+  "edicion": "PM",
+  "numero": 44,
+  "ctrl": 73,
+  "publicar_t": 1798835353
+ },
+ "hora": "21:29",
+ "cerrada": "07:15",
+ "diaParte": "2027-01-01",
+ "dibujo": "nave",
+ "pie": "Salida de una patrulla.",
+ "cierre": [
+  {
+   "hora": "03:07",
+   "titulo": "Termina el conflicto en Polecteri",
+   "texto": "Polecteri: terminó el conflicto contra Polecteri Fortune Company (último marcador visto 2-1, PERDIDO por el salto de influencia, -3,1)."
+  },
+  {
+   "hora": "01:00",
+   "titulo": "Nuevo marcador en SPOCS 253",
+   "texto": "SPOCS 253: Elecciones contra SPOCS 253 Free · día 2/7 ganado · van 1-1."
+  }
+ ],
+ "influencia": {
+  "hora": "21:00",
+  "dia": {
+   "suben": [
+    [
+     "Lyncis Sector ZE-R b4-1",
+     "+7,7"
+    ],
+    [
+     "Col 285 Sector NY-Q c5-8",
+     "+6,9"
+    ],
+    [
+     "Tucanae Sector HR-W d1-68",
+     "+4,0"
+    ]
+   ],
+   "bajan": [
+    [
+     "Catun",
+     "−3,0"
+    ],
+    [
+     "Menkalinan",
+     "−2,0"
+    ],
+    [
+     "Ndabangluya",
+     "−1,5"
+    ]
+   ]
+  },
+  "semana": {
+   "suben": [
+    [
+     "Tascheter Sector CG-X b1-2",
+     "+16,3"
+    ],
+    [
+     "Lyncis Sector ZE-R b4-1",
+     "+7,7"
+    ],
+    [
+     "Chan Mina",
+     "+7,5"
+    ],
+    [
+     "Col 285 Sector NY-Q c5-8",
+     "+6,9"
+    ],
+    [
+     "HIP 102444",
+     "+6,7"
+    ]
+   ],
+   "bajan": [
+    [
+     "Tucanae Sector HR-W d1-68",
+     "−10,3"
+    ],
+    [
+     "Catun",
+     "−8,7"
+    ],
+    [
+     "Ndabangluya",
+     "−4,2"
+    ],
+    [
+     "Wathiparian",
+     "−2,5"
+    ],
+    [
+     "Tascheter Sector YZ-Y b6",
+     "−2,4"
+    ]
+   ]
+  },
+  "conflictos": [
+   [
+    "SPOCS 253",
+    "Elecciones contra SPOCS 253 Free, día 2/7, 0-1"
+   ],
+   [
+    "Yin Sector WO-A b1",
+    "Elecciones contra LP 254-27 Free, día 2/7, 0-0"
+   ],
+   [
+    "Diaguthivar",
+    "Guerra contra Diaguthivar Industry, día 7/7, 0-0"
+   ],
+   [
+    "HIP 19292",
+    "Guerra contra Chapterhouse of Inquisition, día 1/7, 0-0"
+   ],
+   [
+    "Tascheter Sector YZ-Y b4",
+    "Guerra pendiente contra Diaguthivar Industry"
+   ],
+   [
+    "Tastis",
+    "Guerra pendiente contra Tastis Company"
+   ],
+   [
+    "HIP 37216",
+    "Guerra contra CROSS Corp, día 4/7, 3-0"
+   ],
+   [
+    "Lyncis Sector ZE-R b4-1",
+    "Guerra contra Aristocrats of Lhou Wangs, día 1/7, 0-0"
+   ],
+   [
+    "Swoilz BM-C d34",
+    "Guerra pendiente contra Atese Industries"
+   ],
+   [
+    "Polecteri",
+    "Guerra contra Polecteri Fortune Company, día 5/7, 2-1"
+   ]
+  ]
+ },
+ "conflictos": [
+  [
+   "Lyncis Sector ZE-R b4-1",
+   "Guerra contra Aristocrats of Lhou Wangs · día ≥2/7 · 0-0"
+  ],
+  [
+   "HIP 37216",
+   "Guerra contra CROSS Corp · día ≥5/7 · 3-0 · ganar = victoria · perder = sigue"
+  ],
+  [
+   "Yin Sector WO-A b1",
+   "Elecciones contra LP 254-27 Free · día 3/7 · 0-0"
+  ],
+  [
+   "SPOCS 253",
+   "Elecciones contra SPOCS 253 Free · día 3/7 · 1-1"
+  ],
+  [
+   "Tascheter Sector YZ-Y b4",
+   "Guerra contra Diaguthivar Industry · día 1/7 · 0-0"
+  ],
+  [
+   "HIP 19292",
+   "Guerra contra Chapterhouse of Inquisition · día ≥2/7 · 0-0"
+  ],
+  [
+   "Diaguthivar",
+   "Guerra contra Diaguthivar Industry · dato de hace 10 días: ya debió terminar, hay que visitarlo"
+  ],
+  [
+   "Tastis",
+   "Guerra contra Tastis Company · dato de hace 2 días: ya debió empezar, hay que visitarlo"
+  ],
+  [
+   "Swoilz BM-C d34",
+   "Guerra contra Atese Industries · dato de hace 10 días: ya debió terminar, hay que visitarlo"
+  ],
+  [
+   "Tucanae Sector HR-W d1-68",
+   "Guerra contra Natural Atese Front · terminada 4-0 · conservamos Pippin Installation · ganamos Spartacus Prospect"
+  ]
+ ],
+ "resultados": [
+  [
+   "2027-01-02",
+   "Polecteri",
+   "Polecteri Fortune Company",
+   "2-1",
+   "Perdido (deducido)"
+  ],
+  [
+   "2027-01-01",
+   "Tucanae Sector HR-W d1-68",
+   "Natural Atese Front",
+   "4-0",
+   "Ganado"
+  ],
+  [
+   "2026-12-28",
+   "Ngargambo",
+   "Co-op of Ngargambo",
+   "0-0",
+   "Empate"
+  ],
+  [
+   "2026-12-26",
+   "Trianguli Sector SU-O a6-1",
+   "Sirius Corporation",
+   "2-1",
+   "Ganado (sin confirmar)"
+  ],
+  [
+   "2026-12-21",
+   "Ngargambo",
+   "Ngargambo Pro-Independent League",
+   "1-0",
+   "Ganado (deducido)"
+  ],
+  [
+   "2026-12-21",
+   "Swoilz BM-C d34",
+   "Atese Industries",
+   "1-0",
+   "Ganado (deducido)"
+  ],
+  [
+   "2026-12-19",
+   "HIP 102444",
+   "Wolves of Jonai",
+   "4-0",
+   "Ganado"
+  ],
+  [
+   "2026-12-11",
+   "HIP 101655",
+   "Natural Atese Front",
+   "4-0",
+   "Ganado"
+  ],
+  [
+   "2026-12-11",
+   "LHS 5116",
+   "BD+34 1378 Universal & Co",
+   "0-0",
+   "Empate"
+  ]
+ ],
+ "obras": [
+  [
+   "Parrot's Head Sector DQ-Y c23",
+   [
+    "Bergmann Defence Facility",
+    "Fischer Mining Rigs",
+    "Stein Mining Territory"
+   ]
+  ]
+ ],
+ "comunicados": [
+  {
+   "titulo": "¡GLORIA EN EL VACÍO! REY RIVERS ALCANZA EL RANGO DE ÉLITE EN COMBATE",
+   "texto": [
+    "Tras meses de incansable adiestramiento y cruentas batallas junto al CMDT TRUENO_3400, el piloto de escolta completa su instrucción con honores y se consagra como un escudo infranqueable para nuestra facción.",
+    "SISTEMA DE SIÓN — Los hangares de nuestra flota vuelven a vestirse de gala para celebrar una gesta digna de los anales de los Caballeros de Sión. Según ha confirmado oficialmente el CMDT TRUENO_3400, su fiel piloto de caza y compañero de armas, Rey Rivers, ha superado con éxito las pruebas más exigentes de la Federación de Pilotos, alcanzando finalmente el codiciado y prestigioso rango de Élite en Combate.",
+    "El camino hacia la cumbre no ha estado exento de dificultades. Fuentes cercanas a la tripulación relatan que han sido largos meses de intenso trabajo, sacrificios, reparaciones de emergencia bajo fuego enemigo y penurias en los confines más hostiles del espacio. Cada escaramuza en zonas de conflicto y cada patrulla en anillos de extracción han forjado el temple de acero de Rivers, transformándolo de un prometedor recluta en una auténtica leyenda del combate espacial.",
+    "\"No ha sido fácil llegar hasta aquí. Han sido meses muy duros, pero hoy puedo decir con orgullo que cuento a mi lado con un guerrero de primer nivel. Saber que Rey Rivers cubre mis seis me da la tranquilidad absoluta para afrontar cualquier batalla que exija el deber\", declaró el CMDT TRUENO_3400 tras conocerse la noticia.",
+    "Con esta promoción, los Caballeros de Sión suman un activo táctico de valor incalculable. A partir de hoy, Rey Rivers estará plenamente operativo para acompañar al CMDT TRUENO_3400 en todas las operaciones militares que requiera la facción, garantizando una cobertura letal y una defensa férrea frente a cualquier amenaza que ose desafiar nuestra soberanía.",
+    "Desde la redacción de La Crónica de Sión y en nombre de todo el Alto Mando, extendemos nuestra más sincera enhorabuena al CMDT TRUENO_3400 y al recién nombrado piloto Élite, Rey Rivers.",
+    "¡Por la gloria de Sión! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "OPERACIÓN RELÁMPAGO CONCLUIDA CON ÉXITO: LOS CABALLEROS DE SION REFUERZAN A BEASTS OF BESTIA Y REPLIEGAN EFECTIVOS",
+   "texto": [
+    "Tras completar una intensa campaña logística y militar en apoyo a la facción aliada, nuestras flotas detienen las maniobras externas para centrarse en exclusiva en la defensa y estabilidad de nuestro espacio soberano.",
+    "CUARTEL GENERAL DE SION — El Alto Mando de los Caballeros de Sion ha dado por finalizada con éxito rotundo la operación fulgurante destinada a impulsar la influencia de la facción Beasts of Bestia. La intervención, coordinada y comunicada previamente a la cúpula de dicha organización, ha cumplido todos sus objetivos estratégicos en tiempo récord.",
+    "Durante la ofensiva, los comandantes de nuestra escuadrilla desplegaron toda su capacidad operativa en tres frentes simultáneos:",
+    "• Supremacía en combate: Limpieza de amenazas y aseguramiento del espacio aéreo mediante misiones tácticas de alta intensidad.",
+    "• Logística comercial: Abastecimiento continuo y transporte de mercancías críticas para fortalecer la economía local.",
+    "• Movilidad de personal: Traslado seguro de operativos y personal clave hacia puntos estratégicos del sector.",
+    "Con los objetivos cumplidos y la influencia de Beasts of Bestia consolidada, la flota de Sion ha ordenado el cese de operaciones en la zona a partir de hoy, redirigiendo el cien por cien de nuestros recursos y pilotos al servicio exclusivo de Caballeros de Sion.",
+    "Vigilancia activa ante las tensiones de Powerplay",
+    "El repliegue responde a la necesidad de mantener la máxima alerta en este sistema, el cual se encuentra actualmente en el punto de mira debido a una intensa disputa de Powerplay.",
+    "Desde la comandancia se reitera la postura oficial de la facción: los Caballeros de Sion mantienen una estricta neutralidad y permanecen completamente ajenos a los conflictos de las grandes potencias galácticas. No obstante, nuestras defensas permanecerán en estado de alerta máxima, listas para intervenir con contundencia si el fuego cruzado de estas disputas amenaza la seguridad o la integridad de nuestros territorios.",
+    "¡Por la soberanía y la gloria de Sion! Fly safe, Comandantes. o7"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "Regalos en la tienda Elite Dangerous",
+   "texto": [
+    "¡Felices fiestas, comandantes!",
+    "Ahora que se acercan las fiestas navideñas, queríamos celebrar esta época tan especial del año con todos vosotros.",
+    "Entre el 1 de diciembre y el 7 de enero podrás conseguir regalos gratis en nuestra tienda de juegos. ¡Visita nuestra página con frecuencia para no perdértelo!",
+    "https://www.elitedangerous.com/store/promo/festive-giveaway",
+    "07"
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "Mensaje del Cmdr Korzo1957",
+   "texto": [
+    "Ruta definitiva del Taller de Sandra (3312)",
+    "Compra 5 o 6 toneladas de Regalos festivos en Frost Dock (Njambalba) y vende 1 tonelada en el mercado de cada una de estas estaciones:",
+    "Entrega\tSistema\tEstación / Puerto\tEstado actual",
+    "1/6 (Opcional/Bugeada)\tDogoneja\tBaker Platform\tSin mercado (sáltala; el evento completa igual sin ella).",
+    "2/6\tNut\tBabcock Gateway\t100% Confirmado",
+    "3/6\tHIP 74290\tPratchett's Disc\t100% Confirmado",
+    "4/6\tWolf 25\tBonkers\t100% Confirmado",
+    "5/6\tAny Na\tLibby Orbital\t100% Confirmado (venta de café raro).",
+    "6/6\tStuemeae FG-Y d7561\tExplorer's Anchorage\t100% Confirmado (junto a Sagittarius A*)."
+   ],
+   "img": "",
+   "fijo": false
+  },
+  {
+   "titulo": "EL ALTO MANDO SE REÚNE EN BENAPUS PARA DECIDIR EL RUMBO DE CABALLEROS DE SION",
+   "texto": [
+    "Con motivo de las próximas fiestas navideñas, el almirante Ortem Ed Der reúne a sus mandos en Phillips Hub para analizar la situación de la facción, su presente y su futuro.",
+    "CUARTEL GENERAL, PHILLIPS HUB (BENAPUS). Con la Navidad a la vuelta de la esquina y parte de la flota de regreso a puerto, el Alto Mando aprovecha las fiestas para sentarse a la misma mesa. Con el mapa de la galaxia desplegado, ha empezado a revisar, sistema a sistema, el estado de la facción.",
+    "DE DÓNDE VENIMOS",
+    "El balance del último mes es bueno. Caballeros de Sion controla 72 sistemas, tres más que a finales de noviembre, y está presente en más de 200. De los trece conflictos cerrados en ese tiempo se han ganado nueve, con dos empates y dos derrotas. Las últimas victorias tienen nombre: HIP 102444, donde se tomó Meitner Enterprise, y Trianguli Sector SU-O a6-1, donde Sirius Corporation cayó por 2 a 1 y Person Sanctuary sigue siendo nuestra.",
+    "DÓNDE ESTAMOS",
+    "No todo son buenas noticias. Los bastiones de Catun y Mau pierden influencia, y en Catun ni las visitas de los últimos días han frenado la caída. Natural Atese Front presiona en Tucanae Sector HR-W d1-68, THE AZGHARIE sigue bajo vigilancia y en Diaguthivar hay una guerra empatada que pide pilotos de combate. En Ngargambo, la batalla se libra en las urnas.",
+    "CADA ACCIÓN CUENTA, SI SE VE",
+    "El nuevo sistema de contribuciones se está implantando poco a poco, y ya deja ver los primeros nombres de la semana: TRUENO_3400, con 267 acciones, CERO PATATERO, con 146, y DARKLEIR con sus misiones. Son solo los primeros: muchos comandantes trabajan por la facción sin aparecer todavía, porque aún no tienen instalado el complemento.",
+    "Por eso el Almirantazgo pide a todos que instalen el plugin de Caballeros de Sion para EDMC, ya disponible en la pestaña Descargas de nuestra web. Muestra la influencia, las alertas y la tarea del día según dónde estés, y se actualiza solo. Para que vuestras acciones cuenten hay que activar «Compartir», que viene apagado, y pedir la clave al almirante. Al compartir acciones solo se envía lo que hacéis a favor de CDSN: la acción, el sistema y el nombre del comandante. Compartir también la flota es opcional, y solo la ven el almirante y el estado mayor.",
+    "HACIA DÓNDE VAMOS",
+    "Tres preguntas presiden la reunión. ¿Seguimos creciendo o reforzamos lo que ya es nuestro? ¿Cómo frenamos la caída de los bastiones? ¿Y cómo debe organizarse la flota para afrontar el nuevo año?",
+    "Las puertas de la sala siguen cerradas. En los próximos días, el Almirantazgo comunicará las decisiones tomadas.",
+    "Hasta entonces, felices fiestas, motores calientes y ojos en el escáner.",
+    "Veritas est vita. Fly safe, comandantes. o7"
+   ],
+   "img": "img/web/comunicados/reunionbenapus1226-20261223-76947.jpg",
+   "fijo": false,
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "MENSAJE DE NAVIDAD DEL ALMIRANTE",
+   "texto": [
+    "Phillips Hub, Benapus. Nochebuena de 3312.",
+    "Comandantes, buenas noches.",
+    "Esta noche los motores suenan más bajo en Benapus. Hay naves en el hangar, luces en los muelles y alguna silla vacía que nos recuerda a quienes hoy vuelan lejos. A todos, estéis donde estéis, quiero daros las gracias.",
+    "Caballeros de Sion está hoy presente en más de 200 sistemas. Detrás de esa cifra hay noches de combate, bodegas cargadas a deshoras, misiones que nadie vio y sistemas levantados con paciencia, viaje a viaje. Nada de eso lo hace una bandera. Lo hacéis vosotros.",
+    "Gracias a quienes defienden nuestras fronteras y a quienes construyen. A quienes comercian, exploran y persiguen leyendas que otros dan por perdidas. A quienes animan el canal, enseñan al recién llegado y hacen que esto sea algo más que un juego.",
+    "Quiero acordarme también de quienes hace tiempo que no vuelan. La vida manda, y a veces lleva por otras rutas. Lo que hicisteis sigue aquí, en cada sistema que ayudasteis a levantar. Esta también es vuestra casa.",
+    "Estos dos últimos meses han sido de mucho trabajo en la sala de máquinas. Hemos creado La Crónica, un periódico que analiza cada día, con rigor, la situación de la facción. Hemos puesto en marcha un sistema propio de adquisición de datos. Y hemos lanzado una sonda que busca Raxxla, porque hay preguntas que un caballero no deja sin responder. Todo ello forma un entramado muy complejo, que os detallaremos próximamente.",
+    "Hemos crecido mucho, y una facción que crece tiene que saber organizarse. Por eso estamos en plena reestructuración. Habrá nuevos cargos y nuevas responsabilidades, y los iremos anunciando en las próximas semanas. Lo estamos haciendo con calma y con respeto hacia todos, porque cada comandante que ha servido bajo esta bandera forma parte de lo que somos.",
+    "El año que viene traerá retos. Habrá que defender lo ganado, repartir mejor el esfuerzo y seguir creciendo con cabeza. Lo haremos como siempre: juntos, sin prisa y con la palabra por delante.",
+    "Pero eso será mañana. Esta noche dejad la nave en el muelle, apagad las alarmas y brindad con los vuestros. La galaxia puede esperar unas horas.",
+    "En nombre del Almirantazgo y en el mío propio, feliz Navidad a todos, y a vuestras familias.",
+    "Nos vemos en el negro, comandantes. o7"
+   ],
+   "img": "img/web/comunicados/brindisnavidad1226-20261224.jpg",
+   "fijo": false,
+   "fecha": "2026-12-24"
+  },
+  {
+   "titulo": "NACE EL CONSEJO DE ESTADO DE SION",
+   "texto": [
+    "El almirante Ortem Ed Der reconoce a cinco comandantes de los primeros años.",
+    "CUARTEL GENERAL, PHILLIPS HUB (BENAPUS). 29 de diciembre de 3312.",
+    "Hubo un tiempo en que esta bandera apenas la conocía nadie. En aquellos primeros años, un puñado de comandantes decidió que merecía la pena defenderla.",
+    "Algunos siguen volando. A otros la vida los llevó por rutas que no salen en el mapa. Pero toda casa recuerda a quienes ayudaron a levantarla.",
+    "Por eso el almirante ha creado el Consejo de Estado de Sion, con un agradecimiento especial a cada uno de sus miembros:",
+    "ARIKM TAYLOR e IOGNAID TELLER, líderes, que marcaron el rumbo cuando había que decidirlo todo.",
+    "JAVIROM, embajador y gran explorador, que llevó nuestro nombre lejos y volvió para contarlo.",
+    "RIPADOR, maestro divulgador, que con sus contenidos enseñó el camino a muchos otros.",
+    "JMALONSO, maestro en los años de la minería de asteroides y pieza clave en la batalla por la conquista de Ndabangluya.",
+    "LAS TRES GUERRAS DE BURR",
+    "Los cinco compartieron trinchera en las tres guerras contra Quebecois Patriots, que contaba con el respaldo de los federales de Zachary Hudson. Tres veces vinieron a por Burr y tres veces la victoria fue para Caballeros de Sion.",
+    "Hoy Burr sigue siendo nuestro. No fue suerte: fue la perseverancia y la obstinación de nuestros pilotos.",
+    "UNA CASA PARA EL CONSEJO",
+    "A los cinco, gracias por su labor, por su dedicación y por tantas horas entregadas. Horas que no figuran en ningún registro, pero que sostienen cada estación donde hoy ondea nuestra bandera.",
+    "El Consejo tendrá función consultiva. No dará órdenes ni cargará con el día a día: aportará memoria, criterio y buen consejo cuando el Almirantazgo se lo pida.",
+    "Este Consejo no nace cerrado. Con el tiempo se irán sumando los comandantes que, después de años al timón, decidan entregar el mando y cambiar el puente por una buena butaca con vistas a las estrellas. Aquí nadie se retira: se asciende a la calma.",
+    "Y como la memoria es larga pero no perfecta, puede que nos hayamos dejado a algún comandante por el camino. Si es así, no es olvido: es un asiento que le está esperando. Quedan sillas libres alrededor de la mesa, y el propio Consejo podrá proponer la incorporación de nuevos miembros.",
+    "Su primera sede estará en BD+34 1378, nuestro sistema turístico, entre campos de cultivo y muelles tranquilos. En Scortia Port habrá un hangar reservado y una mesa puesta para quienes se han ganado el descanso.",
+    "Pero un consejo de pilotos no sabe estarse quieto. Su sede irá viajando por los sistemas y estaciones de nuestros dominios, para que cada puerto que ayudaron a levantar pueda recibirlos alguna vez como se merecen.",
+    "Y las puertas quedan abiertas. Si algún día deciden volver a volar, la baliza seguirá encendida y la radio, activada en nuestra frecuencia. Bastará una llamada para que alguien responda: «Adelante, comandante. Le estábamos esperando».",
+    "Consejeros: gracias. Esta casa es vuestra.",
+    "Veritas est vita. Fly safe. o7"
+   ],
+   "img": "img/web/comunicados/consejodeestado1226-20261229.jpg",
+   "fijo": false,
+   "fecha": "2026-12-29"
+  },
+  {
+   "titulo": "NUEVOS MANDOS PARA UNA FLOTA QUE CRECE",
+   "texto": [
+    "El almirante Ortem Ed Der anuncia los nombramientos de Caballeros de Sion.",
+    "CUARTEL GENERAL, PHILLIPS HUB (BENAPUS). 30 de diciembre de 3312.",
+    "Ayer dimos las gracias a quienes abrieron el camino. Hoy toca presentar a quienes llevan el timón.",
+    "SEGUNDOS COMANDANTES: KASH VEGA y KERWIN LEN-DAO",
+    "Años de dedicación constante, sin ruido y sin faltar. Estuvieron en las guerras de Burr y siguen estando hoy. Cuando el almirante no esté en el puente, la flota estará en buenas manos.",
+    "LUGARTENIENTE: KORZO1957",
+    "Sabiduría, paciencia y sensatez. Tres virtudes que nadie esperaría de quien se dedica a probar naves poniendo en riesgo su propia integridad. Si una nave vuelve entera de sus manos, es que está lista para la flota. Si no vuelve entera, también hemos aprendido algo.",
+    "JEFES DE OPERACIONES",
+    "Veteranos todos de las guerras de Burr.",
+    "BAYKKO, CERO PATATERO, PIRATEMOON y CANNAXPLORER son, además, expertos ingenieros de taller. Lo que sale de sus manos corre más, pega más fuerte y aguanta mejor.",
+    "CANNAXPLORER domina también el vuelo libre, sin asistencia. Donde otros ven un asteroide, CANNAXPLORER ve una curva.",
+    "PIRATEMOON es el alma de las veladas. Siempre con alegría y con un chiste a punto, incluso cuando los escudos dicen lo contrario.",
+    "PACO99 luchó en Burr como el que más, pero no nació para el estrés. Es nuestro piloto más pacífico, y toda flota necesita a alguien que recuerde que la galaxia también se puede disfrutar despacio.",
+    "JEFES DE ESCUADRA: GYPSY1968 y MK1 EL PADRINO",
+    "También ellos llevan Burr en la hoja de servicios.",
+    "GYPSY1968 vive en tierras muy lejanas, pero nunca está lejos cuando hace falta una mano. Pregunta sin reparo todo lo que no sabe, y esa es la forma más rápida de acabar sabiendo más que nadie.",
+    "MK1 EL PADRINO persigue Raxxla cuando otros ya la dan por perdida, y ha dado a esta escuadra historia, juego y sentido. Si algún día aparece, sabremos a quién preguntar.",
+    "CAPITANES DE SION: GASTON-B, TRUENO_3400 y TZANQUOL",
+    "Los constructores. Entre los tres han levantado 22 sistemas, viaje a viaje y carga a carga. Buena parte del mapa que hoy defendemos lleva su firma.",
+    "EL COMPROMISO DEL CARGO",
+    "Un galón no es un adorno: es un compromiso. La dedicación es fundamental para ocupar cualquiera de estos puestos de responsabilidad, porque detrás de cada uno hay pilotos que esperan una respuesta, una orden o una mano.",
+    "También sabemos que la vida manda y que nadie puede estar siempre de guardia. Por eso, como siempre se ha hecho en esta casa, la entrada y salida de cargos dependerá de la disponibilidad de cada comandante y de las necesidades de la flota.",
+    "Dejar un puesto a tiempo no es un paso atrás, sino una forma de cuidar a la escuadra. Quien necesite soltar el timón lo hará con la gratitud de todos, y quien pueda tomarlo encontrará su oportunidad.",
+    "A TODOS LOS DEMÁS",
+    "Un cargo no hace mejor a nadie: solo reparte el trabajo. Detrás de cada nombre de esta lista hay muchos otros que vuelan, combaten, comercian y exploran cada semana. Esta escala está viva, y siempre habrá sitio para quien quiera dar un paso al frente.",
+    "Enhorabuena, comandantes. Y ahora, a trabajar.",
+    "Veritas est vita. Fly safe. o7"
+   ],
+   "img": "img/web/comunicados/nombramientos1226-20261230.jpg",
+   "fijo": false,
+   "fecha": "2026-12-30"
+  },
+  {
+   "titulo": "CABALLEROS DE SION DESPIDE 3312 CON 73 SISTEMAS Y 36 VICTORIAS",
+   "texto": [
+    "El almirante Ortem Ed Der hace balance del año y anuncia que la Reserva de Honor está en preparación.",
+    "CUARTEL GENERAL, PHILLIPS HUB (BENAPUS). 31 de diciembre de 3312. Se apagan las luces de la sala de reuniones y se encienden las del hangar. Antes de brindar, toca mirar atrás.",
+    "EL AÑO EN CIFRAS",
+    "Caballeros de Sion cierra el año con 73 sistemas bajo su control y presencia en 210. En los que controlamos viven más de 21.000 millones de personas.",
+    "En estos doce meses hemos ganado el control de al menos nueve sistemas y perdido el de dos. Se nos vio en 157 guerras y elecciones. De las que se conoce el final, 36 fueron victorias, 33 empates y 23 derrotas.",
+    "Estas cifras salen de lo que nuestros pilotos y los de toda la galaxia comparten a través de EDDN, y del plugin propio para EDMC que tenemos en desarrollo. Lo que nadie vio no consta, así que seguro que la historia real es aún mejor.",
+    "A partir de ahora será distinto. Con los datos que incorporamos a diario, la información de cada día será cada vez más precisa: sabremos antes dónde hacemos falta y contaremos mejor lo que logramos. El balance de 3313 no tendrá tantos huecos.",
+    "Cada comandante que comparte sus datos enciende una luz más en el mapa. Quien quiera ayudar puede instalar el plugin desde la pestaña Descargas de nuestra web.",
+    "LAS CONQUISTAS DEL AÑO",
+    "El 5 de febrero, Parrot's Head Sector PS-T b3-3 cayó en las urnas por 4 a 0 frente a The Fatherhood. El 27 de abril llegó Hyades Sector ND-S c4-15, también por 4 a 0 y esta vez con las armas, contra Wathiparian Power Corp. En octubre ganamos HIP 105541 a Atese Camorra, y en noviembre, Parrot's Head Sector DQ-Y c9 en otras elecciones.",
+    "El 19 de diciembre, HIP 102444: once días después de llegar, 4 a 0 a Wolves of Jonai, y Meitner Enterprise y el sistema pasaron a ser nuestros.",
+    "LA REMONTADA DE SWOILZ HE-D C1-13",
+    "Si hay que quedarse con una sola batalla, es esta. El 15 de octubre teníamos allí un 13 % de influencia y Natural Atese Front, un 60 %. Diez días después les ganábamos la guerra. El 1 de noviembre rozábamos el 80 %. Hoy ese sistema, de 131 millones de habitantes, es nuestro.",
+    "UNA PROMESA CUMPLIDA",
+    "Ortem Ed Der llegó a Caballeros de Sion el 24 de octubre de 3303. El 18 de mayo de 3306, ARIKM TAYLOR le confió el mando y lo hizo almirante. Así fue en la práctica, aunque no en los registros: las normas de Frontier no permitían entonces cambiar de líder.",
+    "Cuando esas normas cambiaron, el azar puso el mando en manos de KERWIN LEN-DAO. Pudo quedárselo. En noviembre se lo entregó a Ortem, cumpliendo el deseo de Taylor, más de seis años después. Hay gestos que explican una escuadra mejor que cualquier victoria.",
+    "UN AÑO TAMBIÉN DE PUERTAS ADENTRO",
+    "En noviembre nacieron nuestra web y La Crónica de Sion, y Rey Rivers, piloto de escolta de TRUENO_3400, alcanzó el rango de Élite en Combate. En diciembre llegó el plugin propio de la flota y lanzamos la sonda que busca Raxxla.",
+    "LA RESERVA DE HONOR",
+    "Esta semana hemos presentado el Consejo de Estado y los nuevos mandos de la flota, y seguimos pendientes de nuevas incorporaciones.",
+    "También está en preparación la Reserva de Honor, para los comandantes que sirvieron bajo esta bandera y ahora siguen otras rutas. La presentaremos más adelante, con la calma que merece. No será una despedida: siguen siendo Caballeros de Sion, y para ellos también habrá siempre luz en el muelle.",
+    "LO QUE VIENE",
+    "El año no termina en calma: quedan frentes abiertos y hacen falta pilotos de combate. El reto de 3313 es defender lo ganado y repartir mejor el esfuerzo. Lo haremos como siempre: juntos.",
+    "Gracias a todos, a los que están y a los que estuvieron. Feliz año nuevo, comandantes.",
+    "Veritas est vita. Fly safe. o7"
+   ],
+   "img": "img/web/comunicados/explanada1226-20261231.jpg",
+   "fijo": true,
+   "fecha": "2026-12-31"
+  }
+ ],
+ "raxxla": {
+  "n": 3,
+  "desde": "2026-12-25",
+  "hasta": "2027-01-02",
+  "senal": "Frecuencias casi mudas esta semana. En el hilo del foro solo se oye el eco de una rareza estadística: seis sistemas de los Old Worlds con planetas de idéntica masa y radio. Los propios pilotos la atribuyen, con buenos argumentos, a un copia y pega de los desarrolladores. Persiste la petición de que Polaris explique en el juego por qué sigue sellado. No se ha detectado nada nuevo en los supuestos radios de la Rueda Oscura ni declaración alguna de Frontier.",
+  "abiertas": [
+   "Los seis sistemas con planetas gemelos en los Old Worlds: coincidencia de diseño o pista que aún nadie sabe leer.",
+   "Petición de que Polaris muestre un texto en el juego sobre su bloqueo de permiso, como ya ocurre con LFT 509."
+  ],
+  "cerradas": [
+   "Que los seis sistemas compartan casilla (boxel) queda descartado por geometría: están separados más de 10 años luz en dos ejes."
+  ],
+  "frase": "Si la Rueda no gira, la engrasamos nosotros. Y mientras tanto, se sigue buscando."
+ },
+ "excursion": {
+  "nombre": "La luna con anillos de Fuca Point",
+  "sis": "LHS 200",
+  "cuerpo": "1 a",
+  "llevar": "Un traje con buen propulsor y ganas de trepar.",
+  "autor": "CMDR Marx, en nombre de la Federación de Pilotos",
+  "url": "https://edastro.com/gec/view/251",
+  "texto": [
+   "Una luna habitada **con anillos propios** y una atmósfera fina de oxígeno, algo raro dentro de la burbuja. Encima asoma un gigante gaseoso que también lleva anillos. En Fuca Point hay cúpulas de cristal con cultivos y una torre de más de 500 metros. Se puede trepar por ella, aunque la gravedad de 0,34 g no lo pone fácil y a la punta no se llega. A las autoridades parece darles igual."
+  ],
+  "foto": {
+   "img": "img/web/excursiones/fuca-point.jpg",
+   "autor": "CMDR Marx",
+   "gec": true
+  }
+ },
+ "nave": {
+  "nombre": "Cobra Mk III",
+  "historia": "En el primer Elite, el de 1984, era tu nave: salías al espacio con una Cobra Mk III, cien créditos y mucha inocencia. Más de cuarenta años después sigue en el catálogo.",
+  "sirve": "Para casi todo cuando se empieza: comercio, misiones y, sobre todo, salir corriendo."
+ },
+ "bitacora": [
+  {
+   "fecha": "2026-12-11",
+   "titulo": "Victoria en HIP 101655",
+   "texto": [
+    "CDSN ganó el conflicto contra Natural Atese Front (4-0 días)."
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Récord de tráfico · 33 pilotos",
+   "texto": [
+    "33 pilotos pasaron por Benapus en un solo día: el récord de tráfico del sistema."
+   ]
+  },
+  {
+   "fecha": "2026-11-29",
+   "titulo": "¿QUE HA VENDIDO?",
+   "quien": "CERO PATATERO",
+   "texto": [
+    "Se rumorea que vendió su ANACONDA MKII totalmente ingenierizada, las prisas no son buenas"
+   ]
+  }
+ ],
+ "anuncios": [
+  {
+   "titulo": "TALLER DE INGENIERÍA BAYKKO",
+   "sub": "Si tu nave puede rendir un 1 % más, él ya lo sabe",
+   "texto": [
+    "Ha visitado cientos de veces a todos los ingenieros de la galaxia. Más de una vez tuvo que volver a por su perro; otras, lo dejaba allí a propósito para que le copiara los planos al ingeniero. **Baykko**, comandante veterano y maestro de la combinación de módulos y armas, no acepta un G4 si existe un G5, ni un G5 si la tirada pudo salir mejor.",
+    "¿Que falla? Lo vuelve a intentar. ¿Que se acaban los materiales? Sale a recoger más. ¿Que el bebé se despierta? Lo duerme con el zumbido del distribuidor de energía y sigue calculando.",
+    "**Servicios:** configuraciones de combate, minería y exploración; diagnóstico de naves «de serie»; consultas de madrugada sin cita previa.",
+    "**Primera revisión gratis** para Caballeros de Sion. Las cajas de azulejos no se tocan: llevan ahí desde la última reforma."
+   ],
+   "pie": "Incansable · Lo sabe todo · Si no está al máximo, no está terminado",
+   "img": "img/web/anuncio-baykko.jpg"
+  },
+  {
+   "titulo": "LABORATORIO DE CÓDIGO KASH VEGA",
+   "sub": "Cada fotograma cuenta",
+   "texto": [
+    "Habla COBOL con los mainframes, discute en Pascal, piensa en C, calcula en Fortran y sueña en Python. Le saca los datos a SQL sin preguntar y a Java sin quejarse. Linux, AmigaOS, Windows 95 o Apple: **Kash Vega** conoce todos los sistemas, incluidos los que ya nadie recuerda.",
+    "Su taller es un mar de papel continuo e impresoras que no paran, todo en busca del código perfecto: **ese fotograma por segundo de más** y esa iluminación tan nítida que no sabrás si estás en la cabina o en el salón.",
+    "**Servicios:** optimización de equipos, gráficos al límite y rescate de ordenadores que «ya no daban más». Mientras tanto, su copiloto de prácticas ya pilota mejor que muchos veteranos.",
+    "**Diagnóstico gratis** para Caballeros de Sion. Si tu ordenador hace ruido de reactor, tráelo."
+   ],
+   "pie": "Ningún lenguaje se le resiste · Ningún sistema le es ajeno · Más FPS, menos excusas",
+   "img": "img/web/anuncio-kash.jpg"
+  },
+  {
+   "titulo": "SE BUSCA: RAXXLA. NADA MÁS.",
+   "sub": "No quiere créditos ni fama: solo su sitio en el universo",
+   "texto": [
+    "Dicen en el hangar que **MK1 El Padrino** cobró una vez una recompensa de cien millones de créditos y la usó de posavasos. No quiere dinero ni fama: vuela por una sola pregunta, **¿dónde está RAXXLA?**",
+    "No duerme: cuenta que dormir es perder ocho horas de escaneos. No come: se le enfría la sopa sobre el mapa estelar y acaba siendo una nebulosa más. Se ha leído The Dark Wheel tantas veces que se sabe de memoria hasta las erratas, y ha apuntado en su cuaderno cada señal rara, cada espectrograma y cada sistema que «huele raro».",
+    "Los niños del escuadrón se cuelan en su taller a jugar con los cohetes, y él los deja: dice que ven estrellas que los mayores ya no miramos. El pequeño ya le ha señalado tres «Raxxlas» en el mapa; el Padrino las apuntó todas, por si acaso.",
+    "Cuando la cabeza le echa humo no pide permiso de tierra: **arranca su vieja moto** y da vueltas por la pista hasta que el siguiente cabo suelto encaja. Luego vuelve a la mesa, con La Crónica bajo el codo y una nota nueva: «¿RAXXLA?». Siempre con interrogación. Todavía.",
+    "**Servicios:** escucha de pistas a cualquier hora, contraste de rumores del foro con datos de verdad y consejos para no volverte loco buscando… aunque él ya no tiene remedio.",
+    "**Su bitácora está abierta** en la sección [🌀 ¿Dónde está RAXXLA?](#padrino) de La Crónica. Si tienes una pista, una coordenada o una corazonada, llévasela: no te la cobrará, solo te la agradecerá."
+   ],
+   "pie": "Sin créditos · Sin fama · Solo la verdad del juego",
+   "img": "img/web/anuncio-padrino.jpg"
+  },
+  {
+   "titulo": "¡LANZADA LA SONDA! RUMBO: RAXXLA",
+   "sub": "El Padrino señala, la sala aplaude y uno se lo pierde en el baño",
+   "texto": [
+    "Sala de control del escuadrón, hora de despegue. **MK1 El Padrino**, director del Proyecto RAXXLA, levantó el brazo, apuntó a la galaxia y dijo solo una palabra: «Suéltenla». Y la sonda salió disparada hacia lo desconocido con más ilusión que combustible.",
+    "Lleva a bordo un escáner de última generación, una fotocopia del cuaderno del Padrino (el original no lo suelta ni para ducharse) y un termo de café por si se encuentra a alguien al llegar.",
+    "En la sala, todo el mundo señalaba la ventana: unos a la sonda, otros a la galaxia y uno, por pura costumbre, a la cafetera. Los técnicos juran que la consola marcó «SEÑAL: QUIZÁ», que en el idioma del Padrino es casi un sí.",
+    "El único que se perdió el despegue fue el compañero del rincón, sentado en el último modelo de **Kerwin Len Dao Co.**, instalado dentro de la sala de control «por si la misión se alargaba». Asegura que lo siguió en directo por la tableta y con mejor imagen que nadie. Nadie le ha pedido más detalles.",
+    "**Misión:** recorrer la galaxia escuchando cada señal rara, cada transmisión cortada y cada rumor de taberna, y volver con lo que encuentre. Si vuelve con las manos vacías, el Padrino ya tiene la respuesta preparada: «Otro sitio descartado. Ya queda menos».",
+    "Sigue la misión en [🌀 ¿Dónde está RAXXLA?](#padrino)."
+   ],
+   "pie": "Rumbo: desconocido · Combustible: optimismo · Retorno: cuando haya noticias",
+   "img": "img/web/anuncio-sonda.jpg"
+  }
+ ],
+ "cargos": [
+  {
+   "nombre": "Ortem Ed Der",
+   "cargo": "Almirante",
+   "grupo": "Almirante",
+   "img": "img/web/miembros/ortem-ed-der.jpg",
+   "frase": ""
+  },
+  {
+   "nombre": "Kash Vega",
+   "cargo": "Segundo comandante",
+   "grupo": "Segundos comandantes",
+   "img": "img/web/miembros/kash-vega.jpg",
+   "frase": "Años de dedicación constante, sin ruido y sin faltar. Estuvo en las guerras de Burr y sigue estando hoy."
+  },
+  {
+   "nombre": "Kerwin Len-Dao",
+   "cargo": "Segundo comandante",
+   "grupo": "Segundos comandantes",
+   "img": "img/web/miembros/kerwin-len-dao.jpg",
+   "frase": "Veterano de las guerras de Burr, con años de dedicación constante. Cuando el almirante no esté en el puente, la flota estará en buenas manos."
+  },
+  {
+   "nombre": "Korzo1957",
+   "cargo": "Lugarteniente",
+   "grupo": "Lugarteniente",
+   "img": "img/web/miembros/korzo1957.jpg",
+   "frase": "Sabiduría, paciencia y sensatez en quien se dedica a probar naves poniendo en riesgo su propia integridad. Si una nave vuelve entera de sus manos, es que está lista para la flota."
+  },
+  {
+   "nombre": "Baykko",
+   "cargo": "Jefe de Operaciones",
+   "grupo": "Jefes de Operaciones",
+   "img": "img/web/miembros/baykko.jpg",
+   "frase": "Veterano de las guerras de Burr y experto ingeniero de taller. Lo que sale de sus manos corre más, pega más fuerte y aguanta mejor."
+  },
+  {
+   "nombre": "CannaXplorer",
+   "cargo": "Jefe de Operaciones",
+   "grupo": "Jefes de Operaciones",
+   "img": "img/web/miembros/cannaxplorer.jpg",
+   "frase": "Ingeniero de taller y maestro del vuelo libre, sin asistencia. Donde otros ven un asteroide, CannaXplorer ve una curva."
+  },
+  {
+   "nombre": "Cero Patatero",
+   "cargo": "Jefe de Operaciones",
+   "grupo": "Jefes de Operaciones",
+   "img": "img/web/miembros/cero-patatero.jpg",
+   "frase": "Veterano de las guerras de Burr y experto ingeniero de taller. De sus manos salen naves que corren más, pegan más fuerte y aguantan mejor."
+  },
+  {
+   "nombre": "Paco99",
+   "cargo": "Jefe de Operaciones",
+   "grupo": "Jefes de Operaciones",
+   "img": "img/web/miembros/paco99.jpg",
+   "frase": "Luchó en Burr como el que más, pero no nació para el estrés. Es nuestro piloto más pacífico, y recuerda a la flota que la galaxia también se puede disfrutar despacio."
+  },
+  {
+   "nombre": "Piratemoon",
+   "cargo": "Jefe de Operaciones",
+   "grupo": "Jefes de Operaciones",
+   "img": "img/web/miembros/piratemoon.jpg",
+   "frase": "Experto ingeniero de taller y alma de las veladas. Siempre con alegría y con un chiste a punto, incluso cuando los escudos dicen lo contrario."
+  },
+  {
+   "nombre": "Arikm Taylor",
+   "cargo": "Consejero de Estado",
+   "grupo": "Consejo de Estado",
+   "img": "img/web/miembros/arikm-taylor.jpg",
+   "frase": "Líder de los primeros años, que marcó el rumbo cuando había que decidirlo todo. Compartió trinchera en las tres guerras de Burr."
+  },
+  {
+   "nombre": "Iognaid Teller",
+   "cargo": "Consejero de Estado",
+   "grupo": "Consejo de Estado",
+   "img": "img/web/miembros/iognaid-teller.jpg",
+   "frase": "Líder de los primeros años, de los que marcaron el rumbo cuando estaba todo por decidir. Defendió Burr en sus tres guerras."
+  },
+  {
+   "nombre": "JaviRom",
+   "cargo": "Consejero de Estado",
+   "grupo": "Consejo de Estado",
+   "img": "img/web/miembros/javirom.jpg",
+   "frase": "Embajador y gran explorador, que llevó nuestro nombre lejos y volvió para contarlo. También estuvo en las tres guerras de Burr."
+  },
+  {
+   "nombre": "Jmalonso",
+   "cargo": "Consejero de Estado",
+   "grupo": "Consejo de Estado",
+   "img": "img/web/miembros/jmalonso.jpg",
+   "frase": "Maestro en los años de la minería de asteroides. Fue pieza clave en la batalla por la conquista de Ndabangluya."
+  },
+  {
+   "nombre": "Ripador",
+   "cargo": "Consejero de Estado",
+   "grupo": "Consejo de Estado",
+   "img": "img/web/miembros/ripador.jpg",
+   "frase": "Maestro divulgador, que con sus contenidos enseñó el camino a muchos otros. También defendió Burr en sus tres guerras."
+  },
+  {
+   "nombre": "Gypsy1968",
+   "cargo": "Jefe de Escuadra",
+   "grupo": "Jefes de Escuadra",
+   "img": "img/web/miembros/gypsy1968.jpg",
+   "frase": "Vive en tierras muy lejanas, pero nunca está lejos cuando hace falta una mano. Pregunta sin reparo todo lo que no sabe, y esa es la forma más rápida de acabar sabiendo más que nadie."
+  },
+  {
+   "nombre": "MK1 El Padrino",
+   "cargo": "Jefe de Escuadra",
+   "grupo": "Jefes de Escuadra",
+   "img": "img/web/miembros/mk1-el-padrino.jpg",
+   "frase": "Persigue Raxxla cuando otros ya la dan por perdida, y ha dado a esta escuadra historia, juego y sentido. Si algún día aparece, sabremos a quién preguntar."
+  },
+  {
+   "nombre": "Gaston-B",
+   "cargo": "Capitán de Sion",
+   "grupo": "Capitanes de Sion",
+   "img": "img/web/miembros/gaston-b.jpg",
+   "frase": "Constructor de ocho de nuestros sistemas, viaje a viaje y carga a carga. Buena parte del mapa que hoy defendemos lleva su firma."
+  },
+  {
+   "nombre": "Trueno_3400",
+   "cargo": "Capitán de Sion",
+   "grupo": "Capitanes de Sion",
+   "img": "img/web/miembros/trueno-3400.jpg",
+   "frase": "Constructor de siete de nuestros sistemas, viaje a viaje y carga a carga. Buena parte del mapa que hoy defendemos lleva su firma."
+  },
+  {
+   "nombre": "Tzanquol",
+   "cargo": "Capitán de Sion",
+   "grupo": "Capitanes de Sion",
+   "img": "img/web/miembros/tzanquol.jpg",
+   "frase": "Constructor de siete de nuestros sistemas, viaje a viaje y carga a carga. Buena parte del mapa que hoy defendemos lleva su firma."
+  }
+ ],
+ "conoce": {
+  "nombre": "Cero Patatero",
+  "cargo": "Jefe de Operaciones",
+  "grupo": "Jefes de Operaciones",
+  "frase": "Veterano de las guerras de Burr y experto ingeniero de taller. De sus manos salen naves que corren más, pegan más fuerte y aguantan mejor.",
+  "img": "img/web/miembros/cero-patatero.jpg"
+ },
+ "aviso": {
+  "titulo": "HEMEROTECA EN PDF",
+  "sub": "Todos nuestros números, desde el 28 de noviembre",
+  "texto": [
+   "Ya se pueden descargar, por año y mes, para leerlos con calma o imprimirlos. Cada edición llega a la carpeta el día que sale."
+  ]
+ },
+ "taldia": {
+  "fecha": "2026-01-02",
+  "n": 48,
+  "control": [],
+  "conflictos": [
+   [
+    "Skang",
+    "elecciones",
+    "Revolutionary Furuhjelm II-432 Alliance"
+   ]
+  ],
+  "lista": [
+   [
+    "Pirawoth",
+    53.4,
+    76
+   ],
+   [
+    "Tascheter Sector CG-X b1-2",
+    45.9,
+    66.3
+   ],
+   [
+    "NN 3365",
+    66.9,
+    49.9
+   ],
+   [
+    "Lyncis Sector YJ-R b4-2",
+    76,
+    61.1
+   ],
+   [
+    "Hyades Sector UF-M b8-3",
+    66.8,
+    54.7
+   ]
+  ]
+ },
+ "biografia": {
+  "s": "Ndabangluya",
+  "anio": 2026,
+  "serie": [
+   [
+    "01-01",
+    76.78,
+    1
+   ],
+   [
+    "01-02",
+    78.96,
+    1
+   ],
+   [
+    "01-03",
+    78.96,
+    1
+   ],
+   [
+    "01-05",
+    79.16,
+    1
+   ],
+   [
+    "01-06",
+    80.48,
+    1
+   ],
+   [
+    "01-07",
+    71.9,
+    1
+   ],
+   [
+    "01-08",
+    64.9,
+    1
+   ],
+   [
+    "01-09",
+    64.9,
+    1
+   ],
+   [
+    "01-10",
+    64.9,
+    1
+   ],
+   [
+    "01-11",
+    64.9,
+    1
+   ],
+   [
+    "01-12",
+    64.5,
+    1
+   ],
+   [
+    "01-13",
+    63.96,
+    1
+   ],
+   [
+    "01-14",
+    63.86,
+    1
+   ],
+   [
+    "01-15",
+    48.65,
+    1
+   ],
+   [
+    "01-16",
+    48.65,
+    1
+   ],
+   [
+    "01-17",
+    54.11,
+    1
+   ],
+   [
+    "01-18",
+    54.21,
+    1
+   ],
+   [
+    "01-19",
+    55.51,
+    1
+   ],
+   [
+    "01-20",
+    55.51,
+    1
+   ],
+   [
+    "01-21",
+    56.06,
+    1
+   ],
+   [
+    "01-22",
+    57.76,
+    1
+   ],
+   [
+    "01-23",
+    59.16,
+    1
+   ],
+   [
+    "01-24",
+    61.2,
+    1
+   ],
+   [
+    "01-25",
+    61.86,
+    1
+   ],
+   [
+    "01-27",
+    61.34,
+    1
+   ],
+   [
+    "01-28",
+    61.38,
+    1
+   ],
+   [
+    "01-30",
+    57.23,
+    1
+   ],
+   [
+    "01-31",
+    57.43,
+    1
+   ],
+   [
+    "02-01",
+    57.43,
+    1
+   ],
+   [
+    "02-03",
+    58.68,
+    1
+   ],
+   [
+    "02-06",
+    55.78,
+    1
+   ],
+   [
+    "02-07",
+    57.31,
+    1
+   ],
+   [
+    "02-08",
+    56.36,
+    1
+   ],
+   [
+    "02-09",
+    57.06,
+    1
+   ],
+   [
+    "02-10",
+    58.25,
+    1
+   ],
+   [
+    "02-11",
+    58.25,
+    1
+   ],
+   [
+    "02-12",
+    58.25,
+    1
+   ],
+   [
+    "02-13",
+    60.5,
+    1
+   ],
+   [
+    "02-15",
+    59.64,
+    1
+   ],
+   [
+    "02-16",
+    55.27,
+    1
+   ],
+   [
+    "02-17",
+    57.95,
+    1
+   ],
+   [
+    "02-18",
+    59.28,
+    1
+   ],
+   [
+    "02-19",
+    56.66,
+    1
+   ],
+   [
+    "02-20",
+    58.05,
+    1
+   ],
+   [
+    "02-21",
+    57.26,
+    1
+   ],
+   [
+    "02-22",
+    62.43,
+    1
+   ],
+   [
+    "02-23",
+    62.33,
+    1
+   ],
+   [
+    "02-24",
+    65.04,
+    1
+   ],
+   [
+    "02-26",
+    67.03,
+    1
+   ],
+   [
+    "02-27",
+    68.52,
+    1
+   ],
+   [
+    "03-02",
+    69.74,
+    1
+   ],
+   [
+    "03-06",
+    72.49,
+    1
+   ],
+   [
+    "03-07",
+    69.81,
+    1
+   ],
+   [
+    "03-10",
+    75.2,
+    1
+   ],
+   [
+    "03-12",
+    74.68,
+    1
+   ],
+   [
+    "03-13",
+    75.35,
+    1
+   ],
+   [
+    "03-14",
+    75.35,
+    1
+   ],
+   [
+    "03-15",
+    78.69,
+    1
+   ],
+   [
+    "03-16",
+    78.69,
+    1
+   ],
+   [
+    "03-19",
+    77.48,
+    1
+   ],
+   [
+    "03-22",
+    77.68,
+    1
+   ],
+   [
+    "03-25",
+    63,
+    1
+   ],
+   [
+    "03-27",
+    63,
+    1
+   ],
+   [
+    "03-28",
+    63,
+    1
+   ],
+   [
+    "03-29",
+    63.72,
+    1
+   ],
+   [
+    "03-30",
+    63.72,
+    1
+   ],
+   [
+    "04-02",
+    64.38,
+    1
+   ],
+   [
+    "04-03",
+    64.38,
+    1
+   ],
+   [
+    "04-04",
+    64.02,
+    1
+   ],
+   [
+    "04-05",
+    64.02,
+    1
+   ],
+   [
+    "04-06",
+    64.02,
+    1
+   ],
+   [
+    "04-08",
+    63.72,
+    1
+   ],
+   [
+    "04-09",
+    63.95,
+    1
+   ],
+   [
+    "04-10",
+    63.16,
+    1
+   ],
+   [
+    "04-11",
+    65.08,
+    1
+   ],
+   [
+    "04-12",
+    65.31,
+    1
+   ],
+   [
+    "04-13",
+    65.01,
+    1
+   ],
+   [
+    "04-14",
+    65.87,
+    1
+   ],
+   [
+    "04-19",
+    66.3,
+    1
+   ],
+   [
+    "04-21",
+    66.7,
+    1
+   ],
+   [
+    "04-22",
+    66.7,
+    1
+   ],
+   [
+    "04-23",
+    66.7,
+    1
+   ],
+   [
+    "04-24",
+    66.93,
+    1
+   ],
+   [
+    "04-25",
+    71.95,
+    1
+   ],
+   [
+    "04-26",
+    74.31,
+    1
+   ],
+   [
+    "04-27",
+    74.5,
+    1
+   ],
+   [
+    "04-29",
+    72.19,
+    1
+   ],
+   [
+    "04-30",
+    71.6,
+    1
+   ],
+   [
+    "05-01",
+    71.6,
+    1
+   ],
+   [
+    "05-02",
+    74.7,
+    1
+   ],
+   [
+    "05-03",
+    74.48,
+    1
+   ],
+   [
+    "05-04",
+    74.08,
+    1
+   ],
+   [
+    "05-05",
+    72.1,
+    1
+   ],
+   [
+    "05-06",
+    66.04,
+    1
+   ],
+   [
+    "05-07",
+    70.58,
+    1
+   ],
+   [
+    "05-08",
+    73.23,
+    1
+   ],
+   [
+    "05-09",
+    69.42,
+    1
+   ],
+   [
+    "05-10",
+    71.24,
+    1
+   ],
+   [
+    "05-11",
+    76.22,
+    1
+   ],
+   [
+    "05-12",
+    79.18,
+    1
+   ],
+   [
+    "05-13",
+    78.43,
+    1
+   ],
+   [
+    "05-14",
+    81.43,
+    1
+   ],
+   [
+    "05-15",
+    75.57,
+    1
+   ],
+   [
+    "05-16",
+    66.57,
+    1
+   ],
+   [
+    "05-17",
+    60.12,
+    1
+   ],
+   [
+    "05-18",
+    54.22,
+    1
+   ],
+   [
+    "05-19",
+    54.92,
+    1
+   ],
+   [
+    "05-20",
+    57,
+    1
+   ],
+   [
+    "05-21",
+    57.7,
+    1
+   ],
+   [
+    "05-22",
+    55.81,
+    1
+   ],
+   [
+    "05-23",
+    49.35,
+    1
+   ],
+   [
+    "05-24",
+    32.34,
+    1
+   ],
+   [
+    "05-25",
+    33.13,
+    1
+   ],
+   [
+    "05-27",
+    34.99,
+    1
+   ],
+   [
+    "05-28",
+    39.35,
+    1
+   ],
+   [
+    "05-30",
+    41.17,
+    1
+   ],
+   [
+    "05-31",
+    42.3,
+    1
+   ],
+   [
+    "06-03",
+    42.7,
+    1
+   ],
+   [
+    "06-04",
+    41.96,
+    1
+   ],
+   [
+    "06-05",
+    42.46,
+    1
+   ],
+   [
+    "06-06",
+    42.52,
+    1
+   ],
+   [
+    "06-07",
+    42.52,
+    1
+   ],
+   [
+    "06-08",
+    44.16,
+    1
+   ],
+   [
+    "06-09",
+    45.45,
+    1
+   ],
+   [
+    "06-10",
+    44.75,
+    1
+   ],
+   [
+    "06-11",
+    44.81,
+    1
+   ],
+   [
+    "06-12",
+    46.59,
+    1
+   ],
+   [
+    "06-14",
+    45.41,
+    1
+   ],
+   [
+    "06-15",
+    45.8,
+    1
+   ],
+   [
+    "06-16",
+    47.58,
+    1
+   ],
+   [
+    "06-18",
+    45.94,
+    1
+   ],
+   [
+    "06-19",
+    41.74,
+    1
+   ],
+   [
+    "06-20",
+    46.74,
+    1
+   ],
+   [
+    "06-21",
+    52.77,
+    1
+   ],
+   [
+    "06-22",
+    52.82,
+    1
+   ],
+   [
+    "06-23",
+    52.82,
+    1
+   ],
+   [
+    "06-24",
+    52.77,
+    1
+   ],
+   [
+    "06-25",
+    53.32,
+    1
+   ],
+   [
+    "06-26",
+    54.65,
+    1
+   ],
+   [
+    "06-27",
+    50.2,
+    1
+   ],
+   [
+    "06-29",
+    44.2,
+    1
+   ],
+   [
+    "07-01",
+    35.88,
+    1
+   ],
+   [
+    "07-02",
+    32.31,
+    1
+   ],
+   [
+    "07-03",
+    32.31,
+    1
+   ],
+   [
+    "07-04",
+    34.16,
+    1
+   ],
+   [
+    "07-05",
+    40.4,
+    1
+   ],
+   [
+    "07-07",
+    47.18,
+    1
+   ],
+   [
+    "07-09",
+    54.37,
+    1
+   ],
+   [
+    "07-10",
+    57.2,
+    1
+   ],
+   [
+    "07-11",
+    58.44,
+    1
+   ],
+   [
+    "07-12",
+    58.16,
+    1
+   ],
+   [
+    "07-13",
+    62.46,
+    1
+   ],
+   [
+    "07-15",
+    66.53,
+    1
+   ],
+   [
+    "07-16",
+    57.01,
+    1
+   ],
+   [
+    "07-17",
+    57.31,
+    1
+   ],
+   [
+    "07-18",
+    57.36,
+    1
+   ],
+   [
+    "07-19",
+    57.36,
+    1
+   ],
+   [
+    "07-20",
+    51.25,
+    1
+   ],
+   [
+    "07-21",
+    50.1,
+    1
+   ],
+   [
+    "07-22",
+    50.1,
+    1
+   ],
+   [
+    "07-23",
+    54.21,
+    1
+   ],
+   [
+    "07-26",
+    58.92,
+    1
+   ],
+   [
+    "07-27",
+    58.06,
+    1
+   ],
+   [
+    "07-28",
+    58.2,
+    1
+   ],
+   [
+    "07-29",
+    58.2,
+    1
+   ],
+   [
+    "07-30",
+    57.94,
+    1
+   ],
+   [
+    "07-31",
+    56.79,
+    1
+   ],
+   [
+    "08-03",
+    59.46,
+    1
+   ],
+   [
+    "08-10",
+    61.9,
+    1
+   ],
+   [
+    "08-11",
+    61.9,
+    1
+   ],
+   [
+    "08-12",
+    62.08,
+    1
+   ],
+   [
+    "08-14",
+    62.08,
+    1
+   ],
+   [
+    "08-15",
+    63.56,
+    1
+   ],
+   [
+    "08-18",
+    59.66,
+    1
+   ],
+   [
+    "08-19",
+    59.66,
+    1
+   ],
+   [
+    "08-20",
+    60.46,
+    1
+   ],
+   [
+    "08-21",
+    58.43,
+    1
+   ],
+   [
+    "08-22",
+    58.43,
+    1
+   ],
+   [
+    "08-24",
+    52.53,
+    1
+   ],
+   [
+    "08-25",
+    55.64,
+    1
+   ],
+   [
+    "08-27",
+    55.15,
+    1
+   ],
+   [
+    "08-28",
+    58.06,
+    1
+   ],
+   [
+    "08-29",
+    63.8,
+    1
+   ],
+   [
+    "08-30",
+    62.45,
+    1
+   ],
+   [
+    "08-31",
+    62.45,
+    1
+   ],
+   [
+    "09-01",
+    62.45,
+    1
+   ],
+   [
+    "09-02",
+    61.66,
+    1
+   ],
+   [
+    "09-03",
+    61.5,
+    1
+   ],
+   [
+    "09-05",
+    61.5,
+    1
+   ],
+   [
+    "09-06",
+    61.5,
+    1
+   ],
+   [
+    "09-07",
+    61.5,
+    1
+   ],
+   [
+    "09-11",
+    61.36,
+    1
+   ],
+   [
+    "09-13",
+    61.36,
+    1
+   ],
+   [
+    "09-15",
+    61.5,
+    1
+   ],
+   [
+    "09-16",
+    61.5,
+    1
+   ],
+   [
+    "09-18",
+    61.5,
+    1
+   ],
+   [
+    "09-19",
+    61.54,
+    1
+   ],
+   [
+    "09-20",
+    61.71,
+    1
+   ],
+   [
+    "09-24",
+    61.26,
+    1
+   ],
+   [
+    "09-26",
+    61.26,
+    1
+   ],
+   [
+    "09-27",
+    61.26,
+    1
+   ],
+   [
+    "09-28",
+    61.39,
+    1
+   ],
+   [
+    "10-01",
+    61.26,
+    1
+   ],
+   [
+    "10-02",
+    61.39,
+    1
+   ],
+   [
+    "10-04",
+    61.39,
+    1
+   ],
+   [
+    "10-06",
+    61.39,
+    1
+   ],
+   [
+    "10-07",
+    61.39,
+    1
+   ],
+   [
+    "10-08",
+    66.01,
+    1
+   ],
+   [
+    "10-09",
+    65.06,
+    1
+   ],
+   [
+    "10-10",
+    65.36,
+    1
+   ],
+   [
+    "10-11",
+    65.36,
+    1
+   ],
+   [
+    "10-12",
+    65.36,
+    1
+   ],
+   [
+    "10-14",
+    65.39,
+    1
+   ],
+   [
+    "10-17",
+    65.43,
+    1
+   ],
+   [
+    "10-18",
+    67.93,
+    1
+   ],
+   [
+    "10-19",
+    68.1,
+    1
+   ],
+   [
+    "10-20",
+    70.2,
+    1
+   ],
+   [
+    "10-21",
+    70.23,
+    1
+   ],
+   [
+    "10-22",
+    69.83,
+    1
+   ],
+   [
+    "10-23",
+    69.83,
+    1
+   ],
+   [
+    "10-24",
+    61.38,
+    1
+   ],
+   [
+    "10-25",
+    61.38,
+    1
+   ],
+   [
+    "10-26",
+    55.63,
+    1
+   ],
+   [
+    "10-27",
+    56.33,
+    1
+   ],
+   [
+    "10-28",
+    56.99,
+    1
+   ],
+   [
+    "10-29",
+    57.17,
+    1
+   ],
+   [
+    "10-30",
+    57.87,
+    1
+   ],
+   [
+    "10-31",
+    57.87,
+    1
+   ],
+   [
+    "11-01",
+    58.37,
+    1
+   ],
+   [
+    "11-06",
+    63.06,
+    1
+   ],
+   [
+    "11-07",
+    63.1,
+    1
+   ],
+   [
+    "11-08",
+    63.13,
+    1
+   ],
+   [
+    "11-11",
+    63.13,
+    1
+   ],
+   [
+    "11-14",
+    64.82,
+    1
+   ],
+   [
+    "11-15",
+    64.82,
+    1
+   ],
+   [
+    "11-18",
+    64.95,
+    1
+   ],
+   [
+    "11-19",
+    64.95,
+    1
+   ],
+   [
+    "11-20",
+    64.95,
+    1
+   ],
+   [
+    "11-21",
+    62.08,
+    1
+   ],
+   [
+    "11-22",
+    57.52,
+    1
+   ],
+   [
+    "11-24",
+    56.08,
+    1
+   ],
+   [
+    "11-25",
+    58.36,
+    1
+   ],
+   [
+    "11-26",
+    55.49,
+    1
+   ],
+   [
+    "11-27",
+    56.78,
+    1
+   ],
+   [
+    "11-28",
+    56.68,
+    1
+   ],
+   [
+    "11-29",
+    50.45,
+    1
+   ],
+   [
+    "11-30",
+    47.5,
+    1
+   ],
+   [
+    "12-01",
+    48.8,
+    1
+   ],
+   [
+    "12-02",
+    49.75,
+    1
+   ],
+   [
+    "12-03",
+    47.55,
+    1
+   ],
+   [
+    "12-04",
+    53.39,
+    1
+   ],
+   [
+    "12-05",
+    60.68,
+    1
+   ],
+   [
+    "12-06",
+    61.88,
+    1
+   ],
+   [
+    "12-07",
+    59.88,
+    1
+   ],
+   [
+    "12-08",
+    60.02,
+    1
+   ],
+   [
+    "12-09",
+    62.28,
+    1
+   ],
+   [
+    "12-10",
+    57.13,
+    1
+   ],
+   [
+    "12-11",
+    57.23,
+    1
+   ],
+   [
+    "12-12",
+    58.03,
+    1
+   ],
+   [
+    "12-13",
+    57.53,
+    1
+   ],
+   [
+    "12-14",
+    59.96,
+    1
+   ],
+   [
+    "12-16",
+    60.76,
+    1
+   ],
+   [
+    "12-17",
+    60.76,
+    1
+   ],
+   [
+    "12-18",
+    61.06,
+    1
+   ],
+   [
+    "12-19",
+    60.7,
+    1
+   ],
+   [
+    "12-21",
+    60.83,
+    1
+   ],
+   [
+    "12-22",
+    59.54,
+    1
+   ],
+   [
+    "12-23",
+    53.53,
+    1
+   ],
+   [
+    "12-25",
+    54.13,
+    1
+   ],
+   [
+    "12-26",
+    53.83,
+    1
+   ],
+   [
+    "12-27",
+    53.53,
+    1
+   ],
+   [
+    "12-28",
+    53.53,
+    1
+   ],
+   [
+    "12-29",
+    52.18,
+    1
+   ],
+   [
+    "12-30",
+    52.58,
+    1
+   ]
+  ],
+  "rival": "Sirius Special Forces",
+  "riv": [
+   [
+    "01-01",
+    9.81
+   ],
+   [
+    "01-02",
+    8.92
+   ],
+   [
+    "01-03",
+    8.92
+   ],
+   [
+    "01-05",
+    8.12
+   ],
+   [
+    "01-06",
+    7.61
+   ],
+   [
+    "01-07",
+    6.6
+   ],
+   [
+    "01-08",
+    5.6
+   ],
+   [
+    "01-09",
+    5.4
+   ],
+   [
+    "01-10",
+    5.4
+   ],
+   [
+    "01-11",
+    5.4
+   ],
+   [
+    "01-12",
+    5.2
+   ],
+   [
+    "01-13",
+    5.11
+   ],
+   [
+    "01-14",
+    5
+   ],
+   [
+    "01-15",
+    7.41
+   ],
+   [
+    "01-16",
+    7.41
+   ],
+   [
+    "01-17",
+    6.11
+   ],
+   [
+    "01-18",
+    6.21
+   ],
+   [
+    "01-19",
+    5.91
+   ],
+   [
+    "01-20",
+    5.91
+   ],
+   [
+    "01-21",
+    5.21
+   ],
+   [
+    "01-22",
+    4.9
+   ],
+   [
+    "01-23",
+    4.7
+   ],
+   [
+    "01-24",
+    5.5
+   ],
+   [
+    "01-25",
+    5.41
+   ],
+   [
+    "01-27",
+    5.39
+   ],
+   [
+    "01-28",
+    5.39
+   ],
+   [
+    "01-30",
+    10.57
+   ],
+   [
+    "01-31",
+    10.57
+   ],
+   [
+    "02-01",
+    10.57
+   ],
+   [
+    "02-03",
+    14.57
+   ],
+   [
+    "02-06",
+    14.74
+   ],
+   [
+    "02-07",
+    14.23
+   ],
+   [
+    "02-08",
+    17.79
+   ],
+   [
+    "02-09",
+    17.5
+   ],
+   [
+    "02-10",
+    17
+   ],
+   [
+    "02-11",
+    17
+   ],
+   [
+    "02-12",
+    17
+   ],
+   [
+    "02-13",
+    14.93
+   ],
+   [
+    "02-15",
+    15.61
+   ],
+   [
+    "02-16",
+    22.66
+   ],
+   [
+    "02-17",
+    19.68
+   ],
+   [
+    "02-18",
+    16.78
+   ],
+   [
+    "02-19",
+    18.39
+   ],
+   [
+    "02-20",
+    17.99
+   ],
+   [
+    "02-21",
+    19.28
+   ],
+   [
+    "02-22",
+    16.2
+   ],
+   [
+    "02-23",
+    17.59
+   ],
+   [
+    "02-24",
+    15.99
+   ],
+   [
+    "02-26",
+    14.6
+   ],
+   [
+    "02-27",
+    13.51
+   ],
+   [
+    "03-02",
+    12.5
+   ],
+   [
+    "03-06",
+    10.63
+   ],
+   [
+    "03-07",
+    14.5
+   ],
+   [
+    "03-10",
+    11.81
+   ],
+   [
+    "03-12",
+    11.42
+   ],
+   [
+    "03-13",
+    11.13
+   ],
+   [
+    "03-14",
+    11.13
+   ],
+   [
+    "03-15",
+    9.51
+   ],
+   [
+    "03-16",
+    9.51
+   ],
+   [
+    "03-19",
+    8.93
+   ],
+   [
+    "03-22",
+    8.83
+   ],
+   [
+    "03-25",
+    11.21
+   ],
+   [
+    "03-27",
+    11.21
+   ],
+   [
+    "03-28",
+    11.21
+   ],
+   [
+    "03-29",
+    11.03
+   ],
+   [
+    "03-30",
+    11.03
+   ],
+   [
+    "04-02",
+    10.85
+   ],
+   [
+    "04-03",
+    10.85
+   ],
+   [
+    "04-04",
+    11.23
+   ],
+   [
+    "04-05",
+    11.23
+   ],
+   [
+    "04-06",
+    11.23
+   ],
+   [
+    "04-08",
+    12.03
+   ],
+   [
+    "04-09",
+    11.92
+   ],
+   [
+    "04-10",
+    14.8
+   ],
+   [
+    "04-11",
+    13.49
+   ],
+   [
+    "04-12",
+    13.38
+   ],
+   [
+    "04-13",
+    13.28
+   ],
+   [
+    "04-14",
+    13
+   ],
+   [
+    "04-19",
+    12.78
+   ],
+   [
+    "04-21",
+    12.59
+   ],
+   [
+    "04-22",
+    12.59
+   ],
+   [
+    "04-23",
+    12.59
+   ],
+   [
+    "04-24",
+    12.48
+   ],
+   [
+    "04-25",
+    10.6
+   ],
+   [
+    "04-26",
+    9.62
+   ],
+   [
+    "04-27",
+    9.62
+   ],
+   [
+    "04-29",
+    10.63
+   ],
+   [
+    "04-30",
+    10.92
+   ],
+   [
+    "05-01",
+    10.92
+   ],
+   [
+    "05-02",
+    9.23
+   ],
+   [
+    "05-03",
+    8.54
+   ],
+   [
+    "05-04",
+    8.14
+   ],
+   [
+    "05-05",
+    8.14
+   ],
+   [
+    "05-06",
+    9.83
+   ],
+   [
+    "05-07",
+    8.55
+   ],
+   [
+    "05-08",
+    7.76
+   ],
+   [
+    "05-09",
+    6.18
+   ],
+   [
+    "05-10",
+    6.57
+   ],
+   [
+    "05-11",
+    5.47
+   ],
+   [
+    "05-12",
+    4.58
+   ],
+   [
+    "05-13",
+    4.17
+   ],
+   [
+    "05-14",
+    3.87
+   ],
+   [
+    "05-15",
+    6.36
+   ],
+   [
+    "05-16",
+    8.04
+   ],
+   [
+    "05-17",
+    10.02
+   ],
+   [
+    "05-18",
+    10.03
+   ],
+   [
+    "05-19",
+    10.03
+   ],
+   [
+    "05-20",
+    10.03
+   ],
+   [
+    "05-21",
+    14
+   ],
+   [
+    "05-22",
+    13.41
+   ],
+   [
+    "05-23",
+    15.99
+   ],
+   [
+    "05-24",
+    19.94
+   ],
+   [
+    "05-25",
+    17.56
+   ],
+   [
+    "05-27",
+    16.06
+   ],
+   [
+    "05-28",
+    14.07
+   ],
+   [
+    "05-30",
+    13.59
+   ],
+   [
+    "05-31",
+    13.6
+   ],
+   [
+    "06-03",
+    13.6
+   ],
+   [
+    "06-04",
+    17.06
+   ],
+   [
+    "06-05",
+    16.17
+   ],
+   [
+    "06-06",
+    16.15
+   ],
+   [
+    "06-07",
+    16.15
+   ],
+   [
+    "06-08",
+    16.14
+   ],
+   [
+    "06-09",
+    16.14
+   ],
+   [
+    "06-10",
+    20.1
+   ],
+   [
+    "06-11",
+    20.08
+   ],
+   [
+    "06-12",
+    17.61
+   ],
+   [
+    "06-14",
+    16.29
+   ],
+   [
+    "06-15",
+    15.92
+   ],
+   [
+    "06-16",
+    15.43
+   ],
+   [
+    "06-18",
+    14.95
+   ],
+   [
+    "06-19",
+    20.18
+   ],
+   [
+    "06-20",
+    18.58
+   ],
+   [
+    "06-21",
+    15.81
+   ],
+   [
+    "06-22",
+    15.03
+   ],
+   [
+    "06-23",
+    15.03
+   ],
+   [
+    "06-24",
+    15.05
+   ],
+   [
+    "06-25",
+    14.87
+   ],
+   [
+    "06-26",
+    14.46
+   ],
+   [
+    "06-27",
+    13.86
+   ],
+   [
+    "06-29",
+    12.09
+   ],
+   [
+    "07-01",
+    12.09
+   ],
+   [
+    "07-02",
+    12.09
+   ],
+   [
+    "07-03",
+    16.06
+   ],
+   [
+    "07-04",
+    19.21
+   ],
+   [
+    "07-05",
+    17.43
+   ],
+   [
+    "07-07",
+    15.66
+   ],
+   [
+    "07-09",
+    13.49
+   ],
+   [
+    "07-10",
+    11.82
+   ],
+   [
+    "07-11",
+    11.48
+   ],
+   [
+    "07-12",
+    10.51
+   ],
+   [
+    "07-13",
+    10.51
+   ],
+   [
+    "07-15",
+    10.52
+   ],
+   [
+    "07-16",
+    10.52
+   ],
+   [
+    "07-17",
+    10.52
+   ],
+   [
+    "07-18",
+    14.51
+   ],
+   [
+    "07-19",
+    14.51
+   ],
+   [
+    "07-20",
+    18.62
+   ],
+   [
+    "07-21",
+    18.44
+   ],
+   [
+    "07-22",
+    18.44
+   ],
+   [
+    "07-23",
+    16.43
+   ],
+   [
+    "07-26",
+    15.43
+   ],
+   [
+    "07-27",
+    16.02
+   ],
+   [
+    "07-28",
+    15.9
+   ],
+   [
+    "07-29",
+    15.9
+   ],
+   [
+    "07-30",
+    15.78
+   ],
+   [
+    "07-31",
+    16.67
+   ],
+   [
+    "08-03",
+    17.43
+   ],
+   [
+    "08-10",
+    17.66
+   ],
+   [
+    "08-11",
+    17.66
+   ],
+   [
+    "08-12",
+    17.52
+   ],
+   [
+    "08-14",
+    17.52
+   ],
+   [
+    "08-15",
+    15.54
+   ],
+   [
+    "08-18",
+    14.07
+   ],
+   [
+    "08-19",
+    14.07
+   ],
+   [
+    "08-20",
+    13.88
+   ],
+   [
+    "08-21",
+    15.38
+   ],
+   [
+    "08-22",
+    15.38
+   ],
+   [
+    "08-24",
+    14.67
+   ],
+   [
+    "08-25",
+    13.37
+   ],
+   [
+    "08-27",
+    13.96
+   ],
+   [
+    "08-28",
+    12.66
+   ],
+   [
+    "08-29",
+    11.77
+   ],
+   [
+    "08-30",
+    14.13
+   ],
+   [
+    "08-31",
+    14.13
+   ],
+   [
+    "09-01",
+    14.13
+   ],
+   [
+    "09-02",
+    13.04
+   ],
+   [
+    "09-03",
+    12.93
+   ],
+   [
+    "09-05",
+    12.73
+   ],
+   [
+    "09-06",
+    12.73
+   ],
+   [
+    "09-07",
+    12.73
+   ],
+   [
+    "09-11",
+    12.85
+   ],
+   [
+    "09-13",
+    12.85
+   ],
+   [
+    "09-15",
+    12.73
+   ],
+   [
+    "09-16",
+    12.73
+   ],
+   [
+    "09-18",
+    12.73
+   ],
+   [
+    "09-19",
+    12.72
+   ],
+   [
+    "09-20",
+    12.6
+   ],
+   [
+    "09-24",
+    12.49
+   ],
+   [
+    "09-26",
+    12.49
+   ],
+   [
+    "09-27",
+    12.49
+   ],
+   [
+    "09-28",
+    12.38
+   ],
+   [
+    "10-01",
+    14.75
+   ],
+   [
+    "10-02",
+    14.64
+   ],
+   [
+    "10-04",
+    14.64
+   ],
+   [
+    "10-06",
+    14.64
+   ],
+   [
+    "10-07",
+    14.64
+   ],
+   [
+    "10-08",
+    12.87
+   ],
+   [
+    "10-09",
+    10.7
+   ],
+   [
+    "10-10",
+    10.6
+   ],
+   [
+    "10-11",
+    10.6
+   ],
+   [
+    "10-12",
+    10.6
+   ],
+   [
+    "10-14",
+    10.59
+   ],
+   [
+    "10-17",
+    10.59
+   ],
+   [
+    "10-18",
+    9.79
+   ],
+   [
+    "10-19",
+    9.1
+   ],
+   [
+    "10-20",
+    9.1
+   ],
+   [
+    "10-21",
+    9.09
+   ],
+   [
+    "10-22",
+    9.09
+   ],
+   [
+    "10-23",
+    9.09
+   ],
+   [
+    "10-24",
+    9.08
+   ],
+   [
+    "10-25",
+    13.07
+   ],
+   [
+    "10-26",
+    21.44
+   ],
+   [
+    "10-27",
+    21.14
+   ],
+   [
+    "10-28",
+    20.86
+   ],
+   [
+    "10-29",
+    20.72
+   ],
+   [
+    "10-30",
+    20.42
+   ],
+   [
+    "10-31",
+    20.42
+   ],
+   [
+    "11-01",
+    20.22
+   ],
+   [
+    "11-06",
+    17.68
+   ],
+   [
+    "11-07",
+    17.66
+   ],
+   [
+    "11-08",
+    17.64
+   ],
+   [
+    "11-12",
+    17.64
+   ],
+   [
+    "11-14",
+    16.85
+   ],
+   [
+    "11-15",
+    16.85
+   ],
+   [
+    "11-18",
+    16.73
+   ],
+   [
+    "11-19",
+    16.73
+   ],
+   [
+    "11-20",
+    16.73
+   ],
+   [
+    "11-21",
+    13.56
+   ],
+   [
+    "11-22",
+    15.84
+   ],
+   [
+    "11-24",
+    16.62
+   ],
+   [
+    "11-25",
+    15.73
+   ],
+   [
+    "11-26",
+    16.81
+   ],
+   [
+    "11-27",
+    14.64
+   ],
+   [
+    "11-28",
+    14.64
+   ],
+   [
+    "11-29",
+    19.68
+   ],
+   [
+    "11-30",
+    23.4
+   ],
+   [
+    "12-01",
+    22.8
+   ],
+   [
+    "12-02",
+    21.18
+   ],
+   [
+    "12-03",
+    20.48
+   ],
+   [
+    "12-04",
+    17.76
+   ],
+   [
+    "12-05",
+    14.97
+   ],
+   [
+    "12-06",
+    14.47
+   ],
+   [
+    "12-07",
+    13.87
+   ],
+   [
+    "12-08",
+    13.76
+   ],
+   [
+    "12-09",
+    12.97
+   ],
+   [
+    "12-10",
+    21.93
+   ],
+   [
+    "12-11",
+    21.64
+   ],
+   [
+    "12-12",
+    21.24
+   ],
+   [
+    "12-13",
+    19.74
+   ],
+   [
+    "12-14",
+    19.02
+   ],
+   [
+    "12-16",
+    18.63
+   ],
+   [
+    "12-17",
+    18.63
+   ],
+   [
+    "12-18",
+    18.43
+   ],
+   [
+    "12-19",
+    18.91
+   ],
+   [
+    "12-21",
+    18.79
+   ],
+   [
+    "12-22",
+    18.99
+   ],
+   [
+    "12-23",
+    26.17
+   ],
+   [
+    "12-25",
+    22.69
+   ],
+   [
+    "12-26",
+    18.21
+   ],
+   [
+    "12-27",
+    22.19
+   ],
+   [
+    "12-28",
+    22.19
+   ],
+   [
+    "12-29",
+    20.14
+   ],
+   [
+    "12-30",
+    19.94
+   ]
+  ],
+  "max": [
+   "05-14",
+   81.43,
+   1
+  ],
+  "min": [
+   "07-02",
+   32.31,
+   1
+  ],
+  "ctrl": [],
+  "mes": [
+   [
+    1,
+    28,
+    48.7,
+    80.5,
+    57.4
+   ],
+   [
+    2,
+    22,
+    55.3,
+    68.5,
+    68.5
+   ],
+   [
+    3,
+    16,
+    63,
+    78.7,
+    63.7
+   ],
+   [
+    4,
+    22,
+    63.2,
+    74.5,
+    71.6
+   ],
+   [
+    5,
+    29,
+    32.3,
+    81.4,
+    42.3
+   ],
+   [
+    6,
+    24,
+    41.7,
+    54.7,
+    44.2
+   ],
+   [
+    7,
+    26,
+    32.3,
+    66.5,
+    56.8
+   ],
+   [
+    8,
+    18,
+    52.5,
+    63.8,
+    62.5
+   ],
+   [
+    9,
+    17,
+    61.3,
+    62.5,
+    61.4
+   ],
+   [
+    10,
+    26,
+    55.6,
+    70.2,
+    57.9
+   ],
+   [
+    11,
+    19,
+    47.5,
+    65,
+    47.5
+   ],
+   [
+    12,
+    27,
+    47.6,
+    62.3,
+    52.6
+   ]
+  ],
+  "conf": []
+ },
+ "pilotos": "Cero patatero aportó 76 acciones (65 misiones) y +130 de influencia en 7 días, la mayor parte del total de +145. DarkLeir hizo 23 acciones de combate y TRUENO_3400 se ha repartido entre comercio, minería y exploración. Gracias a los tres.",
+ "textos": {
+  "portada": {
+   "titular": "CDSN gana en [[Tucanae Sector HR-W d1-68]] y cede en [[Catun]]",
+   "entradilla": "La victoria por 4-0 sobre Natural Atese Front cierra una semana en la que los sistemas controlados siguen siendo 73",
+   "parrafos": [
+    "CDSN gana el viernes 1 la guerra de [[Tucanae Sector HR-W d1-68]] contra Natural Atese Front por 4-0 y se queda con Spartacus Prospect. La victoria no borra el desgaste previo: la influencia del escuadrón en el sistema pasa en la semana del 52,2 al 41,9 %.",
+    "La peor noticia llega de [[Catun]], donde la influencia de CDSN baja 9,8 puntos, del 66,2 al 56,4 %. El sistema es bastión de nivel 1 y suma 164 visitas en la semana. En Powerplay, donde pertenece a Li Yong-Rui, pasa además de Bastión a Fortificado.",
+    "La mayor subida es la de [[Tascheter Sector CG-X b1-2]], con 16,3 puntos, hasta el 66,3 %. El mapa no cambia de tamaño: CDSN empieza y termina con 73 sistemas bajo control, tiene presencia en 210 y llega a [[Polecteri]] como sistema nuevo, con el 9,2 %.",
+    "Quedan frentes abiertos. En [[HIP 37216]], CDSN va 3-0 contra CROSS Corp. En [[SPOCS 253]], las elecciones están 1-1. En [[Lyncis Sector ZE-R b4-1]], [[HIP 19292]] y [[Tascheter Sector YZ-Y b4]] hay guerras con el marcador 0-0. La guerra de [[Polecteri]] consta como perdida, un dato deducido."
+   ]
+  },
+  "cifras": {
+   "titular": "Las visitas bajan a 3.414 en la última semana",
+   "entradilla": "Son un 19 % menos que las 4.205 de la semana anterior, según los datos compartidos en EDDN",
+   "visitas": [
+    "El domingo 27 es el día con más movimiento, con 781 visitas, y el jueves 31 el de menos, con 328. Los registros recogen solo a los pilotos que comparten datos con EDDN, de modo que la actividad real es mayor que la que reflejan estas cifras.",
+    "[[HIP 102444]] encabeza la lista con 508 visitas, seguido de [[Parrot's Head Sector DQ-Y c23]] con 487, [[Tucanae Sector HR-W d1-68]] con 383 y [[Swoilz HE-D c1-13]] con 371. Hay visitas registradas en 133 sistemas. Otros 77 no tienen ninguna, así que su información puede ser antigua."
+   ],
+   "visitas_titulo": "El domingo concentra la mayor actividad"
+  },
+  "horas": {
+   "titular": "La franja de 19 a 24 horas reúne el 32 % de las visitas",
+   "entradilla": "",
+   "visitas": [
+    "La tarde noche es el tramo preferido, con el 32 % de las visitas entre las 19 y las 24 horas. De 8 a 14 horas se registra el 25 %, de 14 a 19 horas el 24 % y de 0 a 8 horas el 18 %.",
+    "La mejor hora cambia cada día. El domingo 27 llega a las 22:00, con 76 visitas, la cifra más alta de la semana en una hora punta. El martes 29 y el miércoles 30 alcanzan 58, a las 20:00 y a las 12:00. El jueves 31 la punta cae a las 3:00, con 30."
+   ],
+   "lectura": [
+    "[[Catun]] resiste al principio y sube hasta el martes 29, cuando gana 4,0 puntos. Después encadena tres descensos: 4,6 el miércoles, 8,8 el jueves y 3,0 el viernes. [[Tucanae Sector HR-W d1-68]] cede sobre todo el sábado, 6,2 puntos, y el domingo, 5,3, y recupera 4,0 el viernes.",
+    "Algunas subidas llegan casi de una vez. [[Lyncis Sector ZE-R b4-1]] gana 7,7 puntos el viernes y [[Col 285 Sector NY-Q c5-8]] suma 6,9 el jueves, sin otros cambios en la semana. En [[HIP 102444]], el salto principal es el del martes, con 5,4 puntos.",
+    "[[Tascheter Sector CG-X b1-2]] avanza por etapas desde el domingo hasta el viernes y acumula 16,3 puntos. [[Chan Mina]] y [[Swoilz HE-D c1-13]] también crecen en varios días. En sentido contrario, [[Ndabangluya]] se desgasta poco a poco y cierra la semana con 4,1 puntos menos."
+   ],
+   "lectura_titulo": "Golpes secos y avances lentos"
+  },
+  "bastiones": {
+   "titular": "[[Catun]] y [[Ndabangluya]] son los bastiones que más ceden",
+   "entradilla": "[[Swoilz HE-D c1-13]] y [[HIP 31451]] ofrecen la otra cara, con subidas de influencia en la semana",
+   "a": [
+    "[[Catun]] baja del 66,2 al 56,4 % y [[Ndabangluya]] del 54,1 al 50,0 %, con Sirius Special Forces como segunda facción en este último, con el 27,8 %. [[Lu Pardan]] pasa del 35,4 al 33,8 %, y [[Wathiparian]] del 38,1 al 35,7 %. Los cuatro son bastiones de nivel 1.",
+    "Entre los bastiones de nivel 2, [[Swoilz HE-D c1-13]] sube 4,3 puntos, hasta el 82,2 %, y registra 371 visitas. [[HIP 31451]] gana 3,6 y llega al 70,6 %, con 162 visitas. [[Pirawoth]], de nivel 1, se mantiene alto, con el 76,0 % según el dato del martes 29."
+   ],
+   "b": [
+    "Varios bastiones reciben poca atención registrada: [[Adjukru]] tiene 2 visitas, y [[Chuntal]] y [[Jitabed]], 3 cada uno. El último dato de [[Pirawoth]] es del martes 29, y los de [[Wathiparian]] y [[Hyades Sector SU-N b7-5]], del miércoles 30, por lo que su situación puede haber cambiado.",
+    "[[Hyades Sector DB-X d1-112]], de nivel 2, no está bajo control de CDSN. El escuadrón pasa del 16,6 al 16,1 %, mientras Sirius Special Forces manda con el 71,5 %. El sistema suma 174 visitas en la semana y su último dato es del viernes 1."
+   ],
+   "a_titulo": "Los mayores movimientos",
+   "b_titulo": "Datos por revisar y un bastión ajeno"
+  },
+  "frente": {
+   "titular": "La guerra de [[Tucanae Sector HR-W d1-68]] termina en victoria",
+   "entradilla": "CDSN vence por 4-0 a Natural Atese Front tras una semana en la que llega a estar igualado en influencia",
+   "parrafos": [
+    "El sistema del arquitecto Gaston-B empieza a complicarse antes de la guerra. CDSN tiene el 55,6 % el miércoles 23, el 52,2 % el viernes 25 y el 46,0 % el sábado 26. En paralelo, Natural Atese Front sube del 30,9 % del viernes al 34,3 % del sábado.",
+    "El lunes 28 las dos facciones quedan igualadas en el 37,9 % y estalla la guerra. El marcador avanza del 0-0 inicial al 2-0 del jueves 31 y al 3-0 del viernes 1. Ese mismo día el conflicto termina con 4-0 y Spartacus Prospect pasa a manos de CDSN.",
+    "El viernes 1, la influencia de CDSN es del 41,9 % y la de Natural Atese Front, del 33,9 %. La ventaja es de 8,0 puntos. Atese Industries también pesa en el sistema, ya que pasa en la semana del 16,9 al 24,3 %.",
+    "Las visitas registradas son 72 el sábado 26 y 75 el domingo 27. El martes 29 se quedan en 8, y después suben a 66 el miércoles 30, bajan a 37 el jueves 31 y llegan a 73 el viernes 1.",
+    "El sistema registra además 19 obras nuevas y 1 acabada en la semana. La terminada, Matsuda Enterprise, queda en manos de Natural Atese Front. La seguridad pasa de media a alta y la población crece de 157 millones a 160 millones de habitantes."
+   ]
+  },
+  "rivales": {
+   "titular": "Tastis Shared y Atese Industries firman las mayores subidas",
+   "entradilla": "En [[Trianguli Sector SU-O a6-1]], la ventaja de CDSN sobre Sirius Corporation se reduce a 2,4 puntos"
+  },
+  "poblacion": {
+   "titular": "Los sistemas de CDSN alcanzan 21.101 millones de habitantes",
+   "entradilla": "La semana deja 80,6 millones de habitantes más, con crecimientos destacados como el de [[HIP 102444]]",
+   "obras": [
+    "Hay 53 obras nuevas y 6 acabadas. [[Tucanae Sector HR-W d1-68]] reúne 19 nuevas, y [[Parrot's Head Sector DQ-Y c23]], del arquitecto Maveric112, 18 nuevas y 4 acabadas. [[HIP 102444]], de Heredado, suma 10, y [[HIP 37216]], de Oculto, otras 4.",
+    "En [[Parrot's Head Sector DQ-Y c23]] terminan Eastwood Hub, Wilton Prospecting Exchange, Parra Drilling Enterprise y Aubert Cultivation Complex, todas ahora de The Fatherhood. La misma facción recibe Barcelo Landing en [[Parrot's Head Sector DQ-Y c9]], del arquitecto Korzo1957. La seguridad sube de baja a media en [[Burr]] y [[HIP 102444]]."
+   ],
+   "obras_titulo": "La semana suma 53 obras nuevas"
+  },
+  "powerplay": {
+   "titular": "El socavamiento supera al refuerzo en el último ciclo cerrado",
+   "entradilla": "[[Catun]], de Li Yong-Rui, concentra buena parte del movimiento y baja de Bastión a Fortificado",
+   "parrafos": [
+    "Entre el jueves 24 y el jueves 31, los sistemas de CDSN suman 72.829 puntos de refuerzo y 153.448 de socavamiento. Los datos cubren 53 de 73 sistemas, los visitados por algún piloto. [[Catun]] es el de mayor movimiento, con 51.107 de refuerzo y 147.258 de socavamiento.",
+    "El ciclo anterior, del 17 al 24, es mucho más intenso: 1.112.982 de refuerzo y 422.234 de socavamiento, con 51 de 72 sistemas vistos. Del 10 al 17 las cifras son de 73.413 y 11.054. En ambos casos el refuerzo queda por encima, al contrario que en el último ciclo cerrado.",
+    "El ciclo que empieza el jueves 31 sigue en curso. El viernes 1, [[Catun]] recibe 359.658 puntos de refuerzo y ninguno de socavamiento. Por número de sistemas, 46 no tienen potencia, 14 son de Li Yong-Rui y 8 de Jerome Archer. CDSN se mantiene neutral entre potencias."
+   ]
+  },
+  "galnet": {
+   "titular": "Kali pone fin a la fiesta de protesta por MaxiThrillSeeker55",
+   "entradilla": "Las autoridades intervienen tras varias horas de disturbios, con miles de detenidos y mercancías incautadas",
+   "parrafos": [
+    "El gobierno de Kali disuelve la concentración convocada en apoyo de MaxiThrillSeeker55, un especialista en acrobacias de riesgo cuyo nombre real es Bobby Tuck. Las autoridades lo tenían bajo arresto domiciliario por una alteración del orden durante un espectáculo en directo, de la que no trascienden detalles.",
+    "Según Vox Galactica, la respuesta supera con creces lo esperado. Casi 100 000 personas, en su mayoría turistas, ocupan varias cubiertas de Kolmogorov City. Al frente está Vinny Walla, socio de Tuck, que anima las consignas y reparte bebida procedente de los envíos recibidos.",
+    "La campaña para introducir armas personales, licores y tabaco en la ciudad logra su objetivo técnico: grandes cargamentos de estos productos restringidos llegan al sistema. Las leyes teocráticas de la facción que gobierna los consideran ilegales, lo que convierte las entregas en un desafío directo.",
+    "Tras varias horas, con los ánimos cada vez más encendidos y disparos aislados, las autoridades actúan. Miles de asistentes acaban en celdas y se requisan grandes cantidades de bienes prohibidos. Walla, mientras es conducido por los agentes, celebra la convocatoria como «¡La mejor fiesta que he organizado!».",
+    "El episodio salpica también a Faulcon DeLacy. Hay informes que apuntan al uso de su nueva nave, la Copperhead, para meter contrabando en Kolmogorov City. Un portavoz de la compañía rechaza esas insinuaciones y las califica de «disparatadas»."
+   ]
+  },
+  "pilotos": {
+   "titulo": "Cero patatero, DarkLeir y Trueno_3400",
+   "parrafos": [
+    "Cero patatero destaca en los últimos 7 días con 76 acciones, de las que 65 son misiones. Su trabajo aporta +130 de influencia, la mayor parte del total de +145 que recogen los registros de pilotos en ese periodo. El escuadrón le da las gracias por el esfuerzo.",
+    "DarkLeir firma 23 acciones de combate. Trueno_3400, por su parte, reparte su actividad entre el comercio, la minería y la exploración. Son tres formas distintas de sostener al escuadrón, y La Crónica de Sion agradece a los tres su aportación de estos días."
+   ]
+  },
+  "codice": {
+   "titulo": "El códice suma 59 hallazgos",
+   "parrafos": [
+    "De los 59 hallazgos en sistemas de CDSN y sus cercanías, 42 son biológicos y 17 corresponden a cuerpos estelares. Entre las clases, Bacterium aparece 12 veces, Tussock 7 y Stratum 5. Les siguen Shrubs y Standard Sudarsky Class II, con 3 cada una.",
+    "[[HIP 25166]] es el sistema con más registros, 6, por delante de [[Kamilagro]], con 5, y de [[StKM 1-626]] y [[Labe]], con 4. Dentro de los sistemas de CDSN figuran además [[Lyncis Sector SI-T b3-0]], con 3, y [[Catun]] y [[Kunuvii]], con 2."
+   ]
+  },
+  "raxxla": "Frecuencias casi mudas y seis sistemas gemelos",
+  "cronica": [
+   "[[Tucanae Sector HR-W d1-68]] cae 6,2 puntos y Natural Atese Front sigue subiendo",
+   "Día de más actividad, con 781 visitas; CDSN vuelve a ceder en [[Tucanae Sector HR-W d1-68]]",
+   "Estalla la guerra en [[Tucanae Sector HR-W d1-68]] y las elecciones de [[Ngargambo]] acaban en empate 0-0",
+   "Se anotan conflictos en [[Polecteri]], [[HIP 37216]] y [[Yin Sector WO-A b1]]",
+   "[[SPOCS 253]] entra en derrota con 0-1 y CDSN gana su primer día de guerra en [[HIP 37216]]",
+   "[[Catun]] pierde 8,8 puntos; CDSN se pone 2-0 en [[Tucanae Sector HR-W d1-68]]",
+   "Victoria por 4-0 en [[Tucanae Sector HR-W d1-68]]; [[HIP 37216]] queda a un día de ganarse, con 3-0"
+  ],
+  "galnet_mes": [
+   "Kali disuelve la protesta en apoyo de MaxiThrillSeeker55",
+   "Un especialista de riesgo arrestado inspira una fiesta de protesta en Kali",
+   "La Federación de Pilotos borra los antecedentes de todos los comandantes",
+   "Faulcon DeLacy presenta la nave de carga Copperhead",
+   "El Taller de Sandra vuelve a pedir ayuda para repartir regalos"
+  ],
+  "novedades": [
+   {
+    "titulo": "El diario de desarrollo de diciembre repasa el año",
+    "texto": "El último Dev Log de 3312 hace balance de un año con nuevas naves, nuevos sistemas y formas de juego, además de una reforma del sistema legal. El equipo repasa algunos de los momentos destacados, desea felices fiestas a los comandantes y se despide hasta 3313."
+   },
+   {
+    "titulo": "La Copperhead llega en acceso anticipado con ARX",
+    "texto": "La Copperhead de Faulcon DeLacy ya está disponible en Elite Dangerous mediante acceso anticipado con ARX. Está pensada para quienes operan en los límites de la legalidad y cuenta con codificador del escáner, neutralizador de escaneo del manifiesto y estabilizador del disipador de emisiones. El anuncio la orienta a contrabandistas, piratas y forajidos."
+   },
+   {
+    "titulo": "Primer vistazo a la Copperhead de Faulcon DeLacy",
+    "texto": "El anuncio adelanta la primera imagen dentro del juego de la Copperhead, una nave diseñada pensando en la discreción, coincidiendo con la llegada de la actualización Law & Disorder el 9 de diciembre. Curtis Griffiths, Senior Game Designer, explica cómo ayuda esta nave a quienes se mueven al filo de la ley."
+   }
+  ]
+ },
+ "ia": {},
+ "sem": {
+  "desde": "2026-12-26",
+  "hasta": "2027-01-01",
+  "noches": [
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27",
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-30",
+   "2026-12-31",
+   "2027-01-01"
+  ],
+  "dias": [
+   "2026-12-26",
+   "2026-12-27",
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-30",
+   "2026-12-31",
+   "2027-01-01"
+  ],
+  "ctrl": [
+   73,
+   73,
+   73,
+   73,
+   73,
+   73,
+   73,
+   73
+  ],
+  "nsis": [
+   209,
+   209,
+   210,
+   210,
+   210,
+   210,
+   210,
+   210
+  ],
+  "pob": [
+   21020751599,
+   21027082531,
+   21039286794,
+   21046018679,
+   21056621905,
+   21065051589,
+   21071328207,
+   21101355140
+  ],
+  "ganados": [],
+  "perdidos": [],
+  "llegadas": [
+   [
+    "Polecteri",
+    9.2
+   ]
+  ],
+  "salidas": [],
+  "dia": [
+   [
+    "2026-12-12",
+    401
+   ],
+   [
+    "2026-12-13",
+    474
+   ],
+   [
+    "2026-12-14",
+    234
+   ],
+   [
+    "2026-12-15",
+    187
+   ],
+   [
+    "2026-12-16",
+    376
+   ],
+   [
+    "2026-12-17",
+    373
+   ],
+   [
+    "2026-12-18",
+    424
+   ],
+   [
+    "2026-12-19",
+    618
+   ],
+   [
+    "2026-12-20",
+    996
+   ],
+   [
+    "2026-12-21",
+    742
+   ],
+   [
+    "2026-12-22",
+    540
+   ],
+   [
+    "2026-12-23",
+    627
+   ],
+   [
+    "2026-12-24",
+    323
+   ],
+   [
+    "2026-12-25",
+    359
+   ],
+   [
+    "2026-12-26",
+    400
+   ],
+   [
+    "2026-12-27",
+    781
+   ],
+   [
+    "2026-12-28",
+    499
+   ],
+   [
+    "2026-12-29",
+    505
+   ],
+   [
+    "2026-12-30",
+    429
+   ],
+   [
+    "2026-12-31",
+    328
+   ],
+   [
+    "2027-01-01",
+    472
+   ]
+  ],
+  "vis": 3414,
+  "visprev": 4205,
+  "topvis": [
+   [
+    "HIP 102444",
+    508
+   ],
+   [
+    "Parrot's Head Sector DQ-Y c23",
+    487
+   ],
+   [
+    "Tucanae Sector HR-W d1-68",
+    383
+   ],
+   [
+    "Swoilz HE-D c1-13",
+    371
+   ],
+   [
+    "Hyades Sector DB-X d1-112",
+    174
+   ],
+   [
+    "Catun",
+    164
+   ],
+   [
+    "HIP 31451",
+    162
+   ],
+   [
+    "Tascheter Sector CG-X b1-2",
+    130
+   ],
+   [
+    "HIP 37216",
+    125
+   ],
+   [
+    "Wolf 258",
+    121
+   ]
+  ],
+  "conv": 133,
+  "sinv": 77,
+  "calor": [
+   [
+    "2026-12-26",
+    [
+     24,
+     21,
+     12,
+     0,
+     3,
+     0,
+     12,
+     8,
+     27,
+     47,
+     25,
+     11,
+     24,
+     17,
+     4,
+     5,
+     8,
+     10,
+     15,
+     40,
+     32,
+     4,
+     9,
+     38
+    ]
+   ],
+   [
+    "2026-12-27",
+    [
+     28,
+     23,
+     4,
+     14,
+     10,
+     13,
+     15,
+     19,
+     25,
+     18,
+     37,
+     28,
+     9,
+     20,
+     32,
+     36,
+     48,
+     45,
+     32,
+     48,
+     75,
+     52,
+     76,
+     52
+    ]
+   ],
+   [
+    "2026-12-28",
+    [
+     46,
+     18,
+     12,
+     15,
+     14,
+     21,
+     12,
+     12,
+     32,
+     29,
+     31,
+     29,
+     34,
+     18,
+     18,
+     5,
+     47,
+     28,
+     13,
+     19,
+     31,
+     17,
+     28,
+     11
+    ]
+   ],
+   [
+    "2026-12-29",
+    [
+     8,
+     8,
+     4,
+     11,
+     3,
+     3,
+     0,
+     8,
+     7,
+     6,
+     34,
+     16,
+     24,
+     34,
+     19,
+     21,
+     53,
+     40,
+     29,
+     39,
+     58,
+     30,
+     43,
+     9
+    ]
+   ],
+   [
+    "2026-12-30",
+    [
+     6,
+     5,
+     2,
+     3,
+     2,
+     0,
+     4,
+     2,
+     3,
+     17,
+     26,
+     37,
+     58,
+     29,
+     16,
+     22,
+     18,
+     43,
+     29,
+     41,
+     34,
+     8,
+     13,
+     12
+    ]
+   ],
+   [
+    "2026-12-31",
+    [
+     7,
+     12,
+     9,
+     30,
+     10,
+     11,
+     3,
+     15,
+     0,
+     1,
+     6,
+     9,
+     10,
+     19,
+     27,
+     16,
+     14,
+     22,
+     18,
+     19,
+     20,
+     22,
+     14,
+     7
+    ]
+   ],
+   [
+    "2027-01-01",
+    [
+     15,
+     22,
+     24,
+     19,
+     10,
+     8,
+     3,
+     3,
+     2,
+     4,
+     11,
+     14,
+     14,
+     25,
+     11,
+     23,
+     19,
+     26,
+     29,
+     32,
+     49,
+     48,
+     45,
+     36
+    ]
+   ]
+  ],
+  "franjas": {
+   "0-8": 18,
+   "8-14": 25,
+   "14-19": 24,
+   "19-24": 32
+  },
+  "updia": [
+   47,
+   54,
+   52,
+   53,
+   46,
+   52,
+   56
+  ],
+  "baja": [
+   [
+    "Tucanae Sector HR-W d1-68",
+    -10.3,
+    52.2,
+    41.9,
+    true
+   ],
+   [
+    "Catun",
+    -9.8,
+    66.2,
+    56.4,
+    true
+   ],
+   [
+    "Ndabangluya",
+    -4.2,
+    54.1,
+    50,
+    true
+   ],
+   [
+    "Wathiparian",
+    -2.5,
+    38.1,
+    35.7,
+    true
+   ],
+   [
+    "Tascheter Sector YZ-Y b6",
+    -2.4,
+    22.2,
+    19.8,
+    false
+   ],
+   [
+    "Trianguli Sector SU-O a6-1",
+    -2.2,
+    44.8,
+    42.6,
+    true
+   ],
+   [
+    "Heili",
+    -2.1,
+    9.9,
+    7.8,
+    false
+   ],
+   [
+    "Ngargambo",
+    -2,
+    11.9,
+    9.9,
+    false
+   ]
+  ],
+  "sube": [
+   [
+    "Tascheter Sector CG-X b1-2",
+    16.3,
+    50,
+    66.3,
+    true
+   ],
+   [
+    "Lyncis Sector ZE-R b4-1",
+    7.7,
+    19.1,
+    26.8,
+    false
+   ],
+   [
+    "Chan Mina",
+    7.5,
+    60.8,
+    68.3,
+    true
+   ],
+   [
+    "Col 285 Sector NY-Q c5-8",
+    6.9,
+    50.7,
+    57.6,
+    true
+   ],
+   [
+    "HIP 102444",
+    6.7,
+    51.3,
+    57.9,
+    true
+   ],
+   [
+    "Hyades Sector UF-M b8-3",
+    4.9,
+    49.8,
+    54.7,
+    true
+   ],
+   [
+    "Swoilz HE-D c1-13",
+    4.3,
+    77.9,
+    82.2,
+    true
+   ],
+   [
+    "HIP 31451",
+    3.6,
+    67,
+    70.6,
+    true
+   ]
+  ],
+  "mov": 30,
+  "cambios": [
+   [
+    "Catun",
+    [
+     1.2,
+     0.7,
+     0.8,
+     4,
+     -4.6,
+     -8.8,
+     -3
+    ],
+    66.2,
+    56.4
+   ],
+   [
+    "Tucanae Sector HR-W d1-68",
+    [
+     -6.2,
+     -5.3,
+     -2.8,
+     0,
+     0,
+     0,
+     4
+    ],
+    52.2,
+    41.9
+   ],
+   [
+    "Tascheter Sector CG-X b1-2",
+    [
+     0,
+     1.6,
+     4.8,
+     4.7,
+     1.2,
+     3.6,
+     0.4
+    ],
+    50,
+    66.3
+   ],
+   [
+    "HIP 101655",
+    [
+     -2.7,
+     4.1,
+     0,
+     0.2,
+     0,
+     0,
+     1.4
+    ],
+    47.5,
+    50.5
+   ],
+   [
+    "Tastis",
+    [
+     0,
+     0,
+     0,
+     0,
+     -4,
+     4.2,
+     0
+    ],
+    9.6,
+    9.8
+   ],
+   [
+    "Lyncis Sector ZE-R b4-1",
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7.7
+    ],
+    19.1,
+    26.8
+   ],
+   [
+    "Chan Mina",
+    [
+     2,
+     0,
+     1.1,
+     0,
+     2,
+     2.4,
+     0
+    ],
+    60.8,
+    68.3
+   ],
+   [
+    "Col 285 Sector NY-Q c5-8",
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     6.9,
+     0
+    ],
+    50.7,
+    57.6
+   ],
+   [
+    "HIP 102444",
+    [
+     0.3,
+     0,
+     0,
+     5.4,
+     0,
+     0,
+     1
+    ],
+    51.3,
+    57.9
+   ],
+   [
+    "Swoilz HE-D c1-13",
+    [
+     0,
+     1.1,
+     2,
+     1.3,
+     0.9,
+     -0.5,
+     -0.5
+    ],
+    77.9,
+    82.2
+   ],
+   [
+    "Ndabangluya",
+    [
+     -0.3,
+     -0.3,
+     0,
+     -1.4,
+     0.4,
+     -1.1,
+     -1.5
+    ],
+    54.1,
+    50
+   ],
+   [
+    "Hyades Sector UF-M b8-3",
+    [
+     2.2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2.7
+    ],
+    49.8,
+    54.7
+   ],
+   [
+    "HIP 31451",
+    [
+     1,
+     0.3,
+     0,
+     2.2,
+     0,
+     0,
+     0
+    ],
+    67,
+    70.6
+   ],
+   [
+    "BD+34 1378",
+    [
+     0,
+     0,
+     0,
+     2.1,
+     0,
+     0,
+     1
+    ],
+    52.8,
+    55.8
+   ],
+   [
+    "NN 3365",
+    [
+     0,
+     0,
+     0.8,
+     0,
+     -1.5,
+     0.6,
+     0
+    ],
+    51.8,
+    51.7
+   ],
+   [
+    "Menkalinan",
+    [
+     0,
+     0,
+     0.5,
+     0,
+     0,
+     -2.2,
+     0
+    ],
+    24.4,
+    22.7
+   ]
+  ],
+  "bas": [
+   {
+    "s": "Adjukru",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     64,
+     64,
+     64,
+     64,
+     64,
+     64,
+     64,
+     64
+    ],
+    "seg": "160 S.O.A.R.",
+    "segi": 14.3,
+    "vis": 2,
+    "t": 1798748626
+   },
+   {
+    "s": "Benapus",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     63.6,
+     63.6,
+     63.6,
+     63.7,
+     63.7,
+     63.7,
+     63.7,
+     63.7
+    ],
+    "seg": "CHIMERA",
+    "segi": 12.2,
+    "vis": 11,
+    "t": 1798683719
+   },
+   {
+    "s": "Burr",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     62.2,
+     62.2,
+     62.2,
+     62.2,
+     62.2,
+     62.7,
+     62.7,
+     62.7
+    ],
+    "seg": "United Burr Partnership",
+    "segi": 11.3,
+    "vis": 16,
+    "t": 1798811985
+   },
+   {
+    "s": "Catun",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     66.2,
+     67.4,
+     68,
+     68.8,
+     72.8,
+     68.2,
+     59.4,
+     56.4
+    ],
+    "seg": "Sirius Special Forces",
+    "segi": 11,
+    "vis": 164,
+    "t": 1798843039
+   },
+   {
+    "s": "Chuntal",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     42.5,
+     42.5,
+     42.5,
+     42.5,
+     42.5,
+     42.5,
+     42.5,
+     42.5
+    ],
+    "seg": "Sirius Special Forces",
+    "segi": 19.3,
+    "vis": 3,
+    "t": 1798822636
+   },
+   {
+    "s": "Elivagar",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     39.5,
+     39.5,
+     39.5,
+     39.5,
+     39.5,
+     39.5,
+     39.5,
+     39.5
+    ],
+    "seg": "Elivagar for Equality",
+    "segi": 18.8,
+    "vis": 8,
+    "t": 1798743894
+   },
+   {
+    "s": "Kunuvii",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     66.8,
+     66.8,
+     66.8,
+     66.8,
+     66.8,
+     67,
+     67.4,
+     67.4
+    ],
+    "seg": "Sirius Special Forces",
+    "segi": 17,
+    "vis": 27,
+    "t": 1798841732
+   },
+   {
+    "s": "Lu Pardan",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     35.4,
+     35.4,
+     34.1,
+     34.1,
+     34.1,
+     33.8,
+     33.8,
+     33.8
+    ],
+    "seg": "CHIMERA",
+    "segi": 22.4,
+    "vis": 8,
+    "t": 1798827208
+   },
+   {
+    "s": "Mau",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     55.5,
+     55.5,
+     55.5,
+     55.5,
+     55.5,
+     55.7,
+     55.7,
+     55.7
+    ],
+    "seg": "CHIMERA",
+    "segi": 14.7,
+    "vis": 6,
+    "t": 1798836499
+   },
+   {
+    "s": "Ndabangluya",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     54.1,
+     53.8,
+     53.5,
+     53.5,
+     52.2,
+     52.6,
+     51.5,
+     50
+    ],
+    "seg": "Sirius Special Forces",
+    "segi": 27.8,
+    "vis": 76,
+    "t": 1798833483
+   },
+   {
+    "s": "Pirawoth",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     76.1,
+     76.1,
+     76.1,
+     76.4,
+     76,
+     76,
+     76,
+     76
+    ],
+    "seg": "THE AZGHARIE",
+    "segi": 10.9,
+    "vis": 14,
+    "t": 1798561825
+   },
+   {
+    "s": "Prajau",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     50.3,
+     50.3,
+     50.3,
+     50.3,
+     50.3,
+     50.3,
+     50.6,
+     50.6
+    ],
+    "seg": "Sirius Special Forces",
+    "segi": 21.7,
+    "vis": 9,
+    "t": 1798833350
+   },
+   {
+    "s": "Wathiparian",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     38.1,
+     38.1,
+     36.3,
+     36.3,
+     36.3,
+     35.7,
+     35.7,
+     35.7
+    ],
+    "seg": "Wathiparian Crimson Major Group",
+    "segi": 16.4,
+    "vis": 7,
+    "t": 1798655108
+   },
+   {
+    "s": "Jitabed",
+    "n": 1,
+    "ctrl": true,
+    "inf": [
+     46.8,
+     46.8,
+     46.8,
+     46.8,
+     46.8,
+     46.8,
+     46.8,
+     46.9
+    ],
+    "seg": "Sirius Special Forces",
+    "segi": 18.4,
+    "vis": 3,
+    "t": 1798833409
+   },
+   {
+    "s": "Hyades Sector DB-X d1-112",
+    "n": 2,
+    "ctrl": false,
+    "inf": [
+     16.6,
+     16.1,
+     16,
+     15.9,
+     15.8,
+     15.6,
+     16.1,
+     16.1
+    ],
+    "seg": "Sirius Special Forces",
+    "segi": 71.5,
+    "vis": 174,
+    "t": 1798833753
+   },
+   {
+    "s": "Hyades Sector SU-N b7-5",
+    "n": 2,
+    "ctrl": true,
+    "inf": [
+     49.2,
+     48.9,
+     48.9,
+     48.9,
+     48.9,
+     48.5,
+     48.5,
+     48.5
+    ],
+    "seg": "Sirius Special Forces",
+    "segi": 27,
+    "vis": 7,
+    "t": 1798643260
+   },
+   {
+    "s": "HIP 31451",
+    "n": 2,
+    "ctrl": true,
+    "inf": [
+     67,
+     68,
+     68.3,
+     68.3,
+     70.5,
+     70.5,
+     70.5,
+     70.6
+    ],
+    "seg": "Nagii Union",
+    "segi": 18.4,
+    "vis": 162,
+    "t": 1798816904
+   },
+   {
+    "s": "Swoilz HE-D c1-13",
+    "n": 2,
+    "ctrl": true,
+    "inf": [
+     77.9,
+     77.9,
+     79,
+     81,
+     82.3,
+     83.2,
+     82.7,
+     82.2
+    ],
+    "seg": "Natural Atese Front",
+    "segi": 12.5,
+    "vis": 371,
+    "t": 1798836279
+   }
+  ],
+  "foco": {
+   "s": "Tucanae Sector HR-W d1-68",
+   "rival": "Natural Atese Front",
+   "arq": "Gaston-B",
+   "cdsn": [
+    [
+     1798052791,
+     55.6
+    ],
+    [
+     1798164730,
+     52.2
+    ],
+    [
+     1798261768,
+     46
+    ],
+    [
+     1798402581,
+     40.7
+    ],
+    [
+     1798439186,
+     37.86
+    ],
+    [
+     1798832863,
+     41.86
+    ]
+   ],
+   "riv": [
+    [
+     1797931772,
+     28.6
+    ],
+    [
+     1798164730,
+     30.9
+    ],
+    [
+     1798261768,
+     34.3
+    ],
+    [
+     1798402581,
+     36.4
+    ],
+    [
+     1798439186,
+     37.86
+    ],
+    [
+     1798832863,
+     33.87
+    ]
+   ],
+   "vis": [
+    [
+     "2026-12-25",
+     67
+    ],
+    [
+     "2026-12-26",
+     72
+    ],
+    [
+     "2026-12-27",
+     75
+    ],
+    [
+     "2026-12-28",
+     52
+    ],
+    [
+     "2026-12-29",
+     8
+    ],
+    [
+     "2026-12-30",
+     66
+    ],
+    [
+     "2026-12-31",
+     37
+    ],
+    [
+     "2027-01-01",
+     73
+    ]
+   ],
+   "todas": [
+    [
+     "Caballeros de Sion",
+     52.2,
+     41.9
+    ],
+    [
+     "Natural Atese Front",
+     30.9,
+     33.9
+    ],
+    [
+     "Atese Industries",
+     16.9,
+     24.3
+    ]
+   ],
+   "obras": 19
+  },
+  "conflictos": [
+   [
+    "Lyncis Sector ZE-R b4-1",
+    "Aristocrats of Lhou Wangs",
+    "Guerra",
+    "0-0",
+    "Día 2, aproximado"
+   ],
+   [
+    "HIP 37216",
+    "CROSS Corp",
+    "Guerra",
+    "3-0",
+    "Día 5, aproximado"
+   ],
+   [
+    "Yin Sector WO-A b1",
+    "LP 254-27 Free",
+    "Elecciones",
+    "0-0",
+    "Día 3"
+   ],
+   [
+    "SPOCS 253",
+    "SPOCS 253 Free",
+    "Elecciones",
+    "1-1",
+    "Día 3"
+   ],
+   [
+    "Tascheter Sector YZ-Y b4",
+    "Diaguthivar Industry",
+    "Guerra",
+    "0-0",
+    "Día 1"
+   ],
+   [
+    "HIP 19292",
+    "Chapterhouse of Inquisition",
+    "Guerra",
+    "0-0",
+    "Día 2, aproximado"
+   ],
+   [
+    "Diaguthivar",
+    "Diaguthivar Industry",
+    "Guerra",
+    "0-0",
+    "Día 7, aproximado, dato de hace 10 días"
+   ],
+   [
+    "Tastis",
+    "Tastis Company",
+    "Guerra",
+    "",
+    "Pendiente"
+   ],
+   [
+    "Swoilz BM-C d34",
+    "Atese Industries",
+    "Guerra",
+    "",
+    "Pendiente, dato de hace 10 días"
+   ]
+  ],
+  "terminados": [
+   [
+    "Polecteri",
+    "Polecteri Fortune Company",
+    "Guerra",
+    "2-1",
+    "Perdido, deducido, 2/1"
+   ],
+   [
+    "Tucanae Sector HR-W d1-68",
+    "Natural Atese Front",
+    "Guerra",
+    "4-0",
+    "Ganado, 1/1"
+   ],
+   [
+    "Ngargambo",
+    "Co-op of Ngargambo",
+    "Elecciones",
+    "0-0",
+    "Empate, 28/12"
+   ],
+   [
+    "Trianguli Sector SU-O a6-1",
+    "Sirius Corporation",
+    "Guerra",
+    "2-1",
+    "Ganado, sin confirmar, 26/12"
+   ]
+  ],
+  "rivales": [
+   [
+    "Tastis Shared",
+    "Tastis",
+    7.7,
+    17.4,
+    false
+   ],
+   [
+    "Atese Industries",
+    "Tucanae Sector HR-W d1-68",
+    7.4,
+    24.3,
+    false
+   ],
+   [
+    "Beasts of Bestia",
+    "Heili",
+    7.1,
+    20.2,
+    true
+   ],
+   [
+    "Beasts of Bestia",
+    "Tascheter Sector YZ-Y b6",
+    6.2,
+    26.8,
+    true
+   ],
+   [
+    "Sirius Special Forces",
+    "Tascheter Sector YZ-Y b4",
+    5.5,
+    49.6,
+    false
+   ],
+   [
+    "Sirius Special Forces",
+    "Ndabangluya",
+    5.1,
+    27.8,
+    false
+   ],
+   [
+    "Tastis Company",
+    "Tastis",
+    5,
+    9.8,
+    false
+   ],
+   [
+    "Sirius Special Forces",
+    "Hima",
+    4.9,
+    11.8,
+    false
+   ],
+   [
+    "Catun PLC",
+    "Catun",
+    4.9,
+    9.3,
+    false
+   ],
+   [
+    "Revolutionary Furuhjelm II-432 Alliance",
+    "Skang",
+    4.1,
+    12.9,
+    false
+   ]
+  ],
+  "justos": [
+   [
+    "Trianguli Sector SU-O a6-1",
+    2.4,
+    "Sirius Corporation"
+   ],
+   [
+    "Wolf 280",
+    5.1,
+    "Nagii Union"
+   ],
+   [
+    "Condharwal",
+    5.6,
+    "Condharwal Council"
+   ],
+   [
+    "HIP 33282",
+    6.8,
+    "HIP 33282 Commodities"
+   ],
+   [
+    "Tucanae Sector HR-W d1-68",
+    8,
+    "Natural Atese Front"
+   ],
+   [
+    "Lu Pardan",
+    11.4,
+    "CHIMERA"
+   ],
+   [
+    "Hyades Sector DW-V c2-14",
+    11.6,
+    "Agwa Nationalists"
+   ]
+  ],
+  "cerca": [
+   [
+    "Hyades Sector UF-M b8-2",
+    3.8,
+    "Nanamatha Progressive Party"
+   ],
+   [
+    "Tascheter Sector YZ-Y b6",
+    7.1,
+    "THE AZGHARIE"
+   ],
+   [
+    "Lyncis Sector ZE-R b4-1",
+    12.1,
+    "Federal Republican Guard"
+   ],
+   [
+    "Hyades Sector SU-N b7-4",
+    15.3,
+    "Sirius Special Forces"
+   ]
+  ],
+  "pobsube": [
+   [
+    "HIP 102444",
+    5853389,
+    30371722,
+    true,
+    "Heredado"
+   ],
+   [
+    "Lyncis Sector KM-W c1-10",
+    77270842,
+    96931327,
+    false,
+    "Kayahr"
+   ],
+   [
+    "Parrot's Head Sector DQ-Y c9",
+    4538234,
+    23027777,
+    true,
+    "Korzo1957"
+   ],
+   [
+    "Swoilz HE-D c1-13",
+    118318712,
+    136588745,
+    true,
+    "Trueno_3400"
+   ],
+   [
+    "Parrot's Head Sector DQ-Y c23",
+    61604883,
+    71923392,
+    false,
+    "Maveric112"
+   ],
+   [
+    "HIP 41850",
+    384789213,
+    391793023,
+    false,
+    "Busel23"
+   ],
+   [
+    "Parrot's Head Sector PS-T b3-3",
+    358208944,
+    362654753,
+    true,
+    "Tzanquol"
+   ],
+   [
+    "Tucanae Sector HR-W d1-68",
+    156553839,
+    159861241,
+    true,
+    "Gaston-B"
+   ]
+  ],
+  "pobtop": [
+   [
+    "Elivagar",
+    6839405007
+   ],
+   [
+    "Tucanae Sector DL-Y d58",
+    5159067938
+   ],
+   [
+    "Wathiparian",
+    3223935864
+   ],
+   [
+    "Benapus",
+    2172994096
+   ],
+   [
+    "BD+34 1378",
+    625487972
+   ]
+  ],
+  "crece": {
+   "s": "HIP 102444",
+   "v": [
+    5853389,
+    8710097,
+    12124932,
+    15542784,
+    18959697,
+    22375828,
+    22375828,
+    30371722
+   ]
+  },
+  "obras": [
+   [
+    "Tucanae Sector HR-W d1-68",
+    "Gaston-B",
+    19,
+    1
+   ],
+   [
+    "Parrot's Head Sector DQ-Y c23",
+    "Maveric112",
+    18,
+    4
+   ],
+   [
+    "HIP 102444",
+    "Heredado",
+    10,
+    0
+   ],
+   [
+    "HIP 37216",
+    "Oculto",
+    4,
+    0
+   ],
+   [
+    "Parrot's Head Sector DQ-Y c9",
+    "Korzo1957",
+    1,
+    1
+   ],
+   [
+    "Swoilz HE-D c1-13",
+    "Trueno_3400",
+    1,
+    0
+   ]
+  ],
+  "acabadas": [
+   "Tucanae Sector HR-W d1-68: terminada la obra Matsuda Enterprise · ahora es de Natural Atese Front",
+   "Parrot's Head Sector DQ-Y c23: terminada la obra Eastwood Hub · ahora es de The Fatherhood",
+   "Parrot's Head Sector DQ-Y c23: terminada la obra Wilton Prospecting Exchange · ahora es de The Fatherhood",
+   "Parrot's Head Sector DQ-Y c23: terminada la obra Parra Drilling Enterprise · ahora es de The Fatherhood",
+   "Parrot's Head Sector DQ-Y c23: terminada la obra Aubert Cultivation Complex · ahora es de The Fatherhood",
+   "Parrot's Head Sector DQ-Y c9: terminada la obra Barcelo Landing · ahora es de The Fatherhood"
+  ],
+  "seguridad": [
+   "Tucanae Sector HR-W d1-68: la seguridad pasa de media a alta",
+   "Burr: la seguridad pasa de baja a media",
+   "HIP 102444: la seguridad pasa de baja a media"
+  ],
+  "arq": [
+   [
+    "Gaston-B",
+    8
+   ],
+   [
+    "Trueno_3400",
+    7
+   ],
+   [
+    "Tzanquol",
+    7
+   ],
+   [
+    "Korzo1957",
+    6
+   ],
+   [
+    "Ortem Ed Der",
+    6
+   ],
+   [
+    "Kerwin Len-Dao",
+    4
+   ],
+   [
+    "SpaceSamuraiQc",
+    4
+   ]
+  ],
+  "arqn": {
+   "h": 67,
+   "o": 62,
+   "c": 82
+  },
+  "pp": [
+   [
+    "Sin potencia",
+    46
+   ],
+   [
+    "Li Yong-Rui",
+    14
+   ],
+   [
+    "Jerome Archer",
+    8
+   ],
+   [
+    "Aisling Duval",
+    2
+   ],
+   [
+    "Edmund Mahon",
+    2
+   ],
+   [
+    "Denton Patreus",
+    1
+   ]
+  ],
+  "ppd": [
+   "2026-12-24",
+   "2026-12-31"
+  ],
+  "pps": [
+   [
+    "Catun",
+    "Li Yong-Rui",
+    "Bastión",
+    51107,
+    147258
+   ],
+   [
+    "Tascheter Sector CG-X b1-2",
+    "Jerome Archer",
+    "Explotado",
+    10180,
+    191
+   ],
+   [
+    "Ndabangluya",
+    "Aisling Duval",
+    "Fortificado",
+    4362,
+    4313
+   ],
+   [
+    "Wathiparian",
+    "Jerome Archer",
+    "Fortificado",
+    6794,
+    0
+   ],
+   [
+    "Chan Mina",
+    "Aisling Duval",
+    "Explotado",
+    0,
+    758
+   ]
+  ],
+  "ppci": [
+   {
+    "desde": "2026-11-26",
+    "hasta": "2026-12-03",
+    "curso": false,
+    "ref": 144095,
+    "soc": 85583,
+    "vistos": 43,
+    "total": 70,
+    "primero": [
+     "Burr",
+     136032,
+     77020
+    ]
+   },
+   {
+    "desde": "2026-12-03",
+    "hasta": "2026-12-10",
+    "curso": false,
+    "ref": 225043,
+    "soc": 89448,
+    "vistos": 49,
+    "total": 71,
+    "primero": [
+     "Burr",
+     219699,
+     82974
+    ]
+   },
+   {
+    "desde": "2026-12-10",
+    "hasta": "2026-12-17",
+    "curso": false,
+    "ref": 73413,
+    "soc": 11054,
+    "vistos": 48,
+    "total": 71,
+    "primero": [
+     "Burr",
+     67242,
+     0
+    ]
+   },
+   {
+    "desde": "2026-12-17",
+    "hasta": "2026-12-24",
+    "curso": false,
+    "ref": 1112982,
+    "soc": 422234,
+    "vistos": 51,
+    "total": 72,
+    "primero": [
+     "Catun",
+     1073484,
+     416984
+    ]
+   },
+   {
+    "desde": "2026-12-24",
+    "hasta": "2026-12-31",
+    "curso": false,
+    "ref": 72829,
+    "soc": 153448,
+    "vistos": 53,
+    "total": 73,
+    "primero": [
+     "Catun",
+     51107,
+     147258
+    ]
+   },
+   {
+    "desde": "2026-12-31",
+    "hasta": "2027-01-07",
+    "curso": true,
+    "ref": 363311,
+    "soc": 88019,
+    "vistos": 38,
+    "total": 73,
+    "primero": [
+     "Catun",
+     359694,
+     82597
+    ]
+   }
+  ],
+  "ppf": {
+   "s": "Catun",
+   "pot": "Li Yong-Rui",
+   "dias": [
+    [
+     "2026-12-26",
+     102,
+     171
+    ],
+    [
+     "2026-12-27",
+     55,
+     26434
+    ],
+    [
+     "2026-12-28",
+     37434,
+     22826
+    ],
+    [
+     "2026-12-29",
+     7,
+     0
+    ],
+    [
+     "2026-12-30",
+     2892,
+     45005
+    ],
+    [
+     "2026-12-31",
+     10207,
+     130585
+    ],
+    [
+     "2027-01-01",
+     359658,
+     0
+    ]
+   ]
+  },
+  "ppc": [
+   [
+    "Catun",
+    "Li Yong-Rui",
+    "Bastión",
+    "Fortificado"
+   ]
+  ],
+  "exp": [
+   48,
+   128
+  ],
+  "porv": [
+   [
+    "Pirawoth",
+    "Heredado",
+    3
+   ],
+   [
+    "Tucanae Sector WA-N b7-0",
+    "Gaston-B",
+    244
+   ],
+   [
+    "Tucanae Sector SU-O b6-1",
+    "Gaston-B",
+    189
+   ],
+   [
+    "Synuefe UL-C c29-17",
+    "Trueno_3400",
+    146
+   ],
+   [
+    "Col 285 Sector FT-F b12-4",
+    "Tzanquol",
+    100
+   ],
+   [
+    "HIP 105541",
+    "Trueno_3400",
+    74
+   ],
+   [
+    "Tucanae Sector RU-O b6-3",
+    "Trueno_3400",
+    72
+   ],
+   [
+    "Tucanae Sector WA-N b7-3",
+    "Gaston-B",
+    70
+   ],
+   [
+    "Col 285 Sector FT-F b12-6",
+    "Tzanquol",
+    50
+   ],
+   [
+    "Col 285 Sector KE-E b13-0",
+    "Tzanquol",
+    42
+   ]
+  ],
+  "cod": {
+   "n": 59,
+   "bio": 42,
+   "cuerpos": 17,
+   "clases": [
+    [
+     "Bacterium",
+     12
+    ],
+    [
+     "Tussock",
+     7
+    ],
+    [
+     "Stratum",
+     5
+    ],
+    [
+     "Shrubs",
+     3
+    ],
+    [
+     "Standard Sudarsky Class II",
+     3
+    ],
+    [
+     "Conchas",
+     2
+    ],
+    [
+     "Fungoida",
+     2
+    ]
+   ],
+   "sis": [
+    [
+     "HIP 25166",
+     6
+    ],
+    [
+     "Kamilagro",
+     5
+    ],
+    [
+     "StKM 1-626",
+     4
+    ],
+    [
+     "Labe",
+     4
+    ]
+   ],
+   "casa": [
+    [
+     "Kamilagro",
+     5
+    ],
+    [
+     "Lyncis Sector SI-T b3-0",
+     3
+    ],
+    [
+     "Catun",
+     2
+    ],
+    [
+     "Kunuvii",
+     2
+    ]
+   ]
+  },
+  "rx": [
+   [
+    "2026-12-26",
+    42
+   ],
+   [
+    "2026-12-27",
+    43
+   ],
+   [
+    "2026-12-28",
+    39
+   ],
+   [
+    "2026-12-29",
+    44
+   ],
+   [
+    "2026-12-30",
+    37
+   ],
+   [
+    "2026-12-31",
+    38
+   ],
+   [
+    "2027-01-01",
+    39
+   ]
+  ],
+  "rxl": [
+   [
+    "Raxxla Raiders ",
+    "portanaves",
+    "Bentin"
+   ],
+   [
+    "RAXXLA ",
+    "portanaves",
+    "ICZ JH-V b2-1"
+   ],
+   [
+    "RAXXLA                ",
+    "portanaves",
+    "LHS 332"
+   ],
+   [
+    "Raxxla's Rental",
+    "portanaves",
+    "Maikoro"
+   ],
+   [
+    "RAXXLA",
+    "portanaves",
+    "Lembava"
+   ],
+   [
+    "RAXXLA ENTERPRISE",
+    "portanaves",
+    "LTT 4428"
+   ],
+   [
+    "THE DARK WHEEL ",
+    "portanaves",
+    "Napia"
+   ],
+   [
+    "THE RAXXLA NEBULA",
+    "portanaves",
+    "Beta Trianguli Australis"
+   ],
+   [
+    "++ [RAXXLA] ++",
+    "portanaves",
+    "HR 4979"
+   ],
+   [
+    "RAXXLA EXPRESS",
+    "portanaves",
+    "Saktsak"
+   ],
+   [
+    "RENDEZVOUS W/ RAXXLA",
+    "portanaves",
+    "63 chi Leonis"
+   ],
+   [
+    "RAXXLA'S WHISPERS",
+    "portanaves",
+    "LTT 5212"
+   ]
+  ],
+  "mapa": [
+   [
+    "Ndabangluya",
+    3,
+    -103,
+    1,
+    -4.2
+   ],
+   [
+    "Hyades Sector QZ-N b7-3",
+    -17,
+    -117,
+    1,
+    -1.2
+   ],
+   [
+    "Swoilz AM-C d64",
+    11,
+    217,
+    0,
+    0
+   ],
+   [
+    "Lyncis Sector ZE-R b4-1",
+    -34,
+    -116,
+    0,
+    7.7
+   ],
+   [
+    "HIP 37216",
+    -41,
+    -139,
+    0,
+    0.2
+   ],
+   [
+    "Yin Sector WO-A b1",
+    0,
+    -89,
+    0,
+    0.5
+   ],
+   [
+    "SPOCS 253",
+    -15,
+    -84,
+    0,
+    0.9
+   ],
+   [
+    "Tascheter Sector YZ-Y b4",
+    -12,
+    -101,
+    0,
+    -0.7
+   ],
+   [
+    "HIP 19292",
+    118,
+    -14,
+    0,
+    0
+   ],
+   [
+    "Diaguthivar",
+    -9,
+    -108,
+    0,
+    0
+   ],
+   [
+    "Tastis",
+    -5,
+    -96,
+    0,
+    0.2
+   ],
+   [
+    "Polecteri",
+    -21,
+    -143,
+    0,
+    null
+   ],
+   [
+    "Swoilz BM-C d34",
+    48,
+    268,
+    0,
+    0
+   ],
+   [
+    "Skang",
+    -4,
+    -89,
+    0,
+    0.3
+   ],
+   [
+    "Kher",
+    -11,
+    -104,
+    0,
+    -0.3
+   ],
+   [
+    "Makum",
+    18,
+    -122,
+    0,
+    0.2
+   ],
+   [
+    "Hyades Sector AC-K b9-6",
+    -48,
+    -81,
+    0,
+    0
+   ],
+   [
+    "Windumu",
+    -13,
+    -117,
+    0,
+    0
+   ],
+   [
+    "Arietis Sector CQ-Y d60",
+    -42,
+    -113,
+    0,
+    0
+   ],
+   [
+    "Celticassag",
+    -20,
+    -124,
+    0,
+    0
+   ],
+   [
+    "Swoilz HE-D c1-13",
+    63,
+    281,
+    1,
+    4.3
+   ],
+   [
+    "Pirawoth",
+    -19,
+    -95,
+    1,
+    -0.2
+   ],
+   [
+    "Hima",
+    -15,
+    -114,
+    1,
+    -0.6
+   ],
+   [
+    "HIP 31451",
+    -23,
+    -145,
+    1,
+    3.6
+   ],
+   [
+    "Chan Mina",
+    -4,
+    -101,
+    1,
+    7.5
+   ],
+   [
+    "Kunuvii",
+    -11,
+    -107,
+    1,
+    0.6
+   ],
+   [
+    "Tucanae Sector DL-Y d58",
+    55,
+    197,
+    1,
+    0
+   ],
+   [
+    "Tascheter Sector CG-X b1-2",
+    -22,
+    -84,
+    1,
+    16.3
+   ],
+   [
+    "Col 285 Sector FT-F b12-0",
+    -231,
+    -93,
+    1,
+    0.7
+   ],
+   [
+    "Swoilz OY-E b3-0",
+    59,
+    279,
+    1,
+    0
+   ],
+   [
+    "Adjukru",
+    -20,
+    -96,
+    1,
+    0
+   ],
+   [
+    "Hyades Sector JX-T c3-13",
+    -24,
+    -114,
+    1,
+    0
+   ],
+   [
+    "Benapus",
+    -23,
+    -121,
+    1,
+    0.2
+   ],
+   [
+    "Hyades Sector SU-N b7-0",
+    -20,
+    -120,
+    1,
+    0
+   ],
+   [
+    "Burr",
+    -28,
+    -90,
+    1,
+    0.5
+   ],
+   [
+    "Lyncis Sector YJ-R b4-2",
+    -22,
+    -121,
+    1,
+    0
+   ],
+   [
+    "Swoilz PY-E b3-1",
+    76,
+    280,
+    1,
+    0
+   ],
+   [
+    "Tucanae Sector SU-O b6-3",
+    39,
+    201,
+    1,
+    0
+   ],
+   [
+    "Tucanae Sector WA-N b7-2",
+    44,
+    220,
+    1,
+    0
+   ],
+   [
+    "Tucanae Sector SU-O b6-4",
+    35,
+    198,
+    1,
+    0
+   ],
+   [
+    "Swoilz BM-C d52",
+    65,
+    276,
+    1,
+    0
+   ],
+   [
+    "Tucanae Sector WA-N b7-3",
+    46,
+    223,
+    1,
+    0
+   ],
+   [
+    "BD+44 1353",
+    -21,
+    -104,
+    1,
+    0
+   ],
+   [
+    "Col 285 Sector FT-F b12-4",
+    -237,
+    -93,
+    1,
+    0
+   ],
+   [
+    "Tucanae Sector WA-N b7-0",
+    37,
+    216,
+    1,
+    0
+   ],
+   [
+    "HIP 102444",
+    63,
+    292,
+    1,
+    6.7
+   ],
+   [
+    "Col 285 Sector NY-Q c5-8",
+    -167,
+    -137,
+    1,
+    6.9
+   ],
+   [
+    "Tascheter Sector CG-X b1-3",
+    -24,
+    -80,
+    1,
+    0
+   ],
+   [
+    "Tascheter Sector UT-A b1",
+    -8,
+    -105,
+    1,
+    0
+   ],
+   [
+    "Hyades Sector ND-S c4-15",
+    -25,
+    -97,
+    1,
+    0
+   ],
+   [
+    "Tucanae Sector SU-O b6-1",
+    39,
+    208,
+    1,
+    0
+   ],
+   [
+    "Catun",
+    -5,
+    -105,
+    1,
+    -9.8
+   ],
+   [
+    "Tucanae Sector HH-V c2-12",
+    35,
+    207,
+    1,
+    0
+   ],
+   [
+    "BD+34 1378",
+    0,
+    -94,
+    1,
+    3
+   ],
+   [
+    "Mau",
+    -20,
+    -120,
+    1,
+    0.2
+   ],
+   [
+    "Swoilz AD-F c7",
+    19,
+    229,
+    1,
+    0
+   ],
+   [
+    "Hyades Sector UF-M b8-3",
+    -15,
+    -100,
+    1,
+    4.9
+   ],
+   [
+    "Koamul",
+    -26,
+    -120,
+    1,
+    0
+   ],
+   [
+    "Hyades Sector UF-M b8-0",
+    -24,
+    -103,
+    1,
+    -0.3
+   ],
+   [
+    "Kamilagro",
+    -25,
+    -129,
+    1,
+    0
+   ],
+   [
+    "Col 285 Sector PL-I b11-5",
+    -267,
+    -121,
+    1,
+    0
+   ],
+   [
+    "Parrot's Head Sector DQ-Y c9",
+    49,
+    961,
+    1,
+    0.4
+   ],
+   [
+    "Tascheter Sector BQ-Y c18",
+    -18,
+    -95,
+    1,
+    -0.2
+   ],
+   [
+    "NN 3365",
+    -18,
+    -80,
+    1,
+    -0.1
+   ],
+   [
+    "Synuefe UL-C c29-17",
+    24,
+    215,
+    1,
+    0
+   ],
+   [
+    "Hyades Sector UP-N b7-6",
+    -15,
+    -111,
+    1,
+    0
+   ],
+   [
+    "Synuefe PI-D b59-5",
+    13,
+    207,
+    1,
+    0
+   ],
+   [
+    "Prajau",
+    -20,
+    -121,
+    1,
+    0.3
+   ],
+   [
+    "HIP 101655",
+    70,
+    291,
+    1,
+    3
+   ],
+   [
+    "Hyades Sector TK-M b8-4",
+    -4,
+    -96,
+    1,
+    0.4
+   ],
+   [
+    "Parrot's Head Sector PS-T b3-3",
+    61,
+    975,
+    1,
+    -0.1
+   ],
+   [
+    "Hyades Sector SU-N b7-5",
+    -18,
+    -108,
+    1,
+    -0.7
+   ],
+   [
+    "Lyncis Sector FG-Y d93",
+    -33,
+    -114,
+    1,
+    0.2
+   ],
+   [
+    "Ibishia",
+    -7,
+    -116,
+    1,
+    -0.1
+   ],
+   [
+    "Jitabed",
+    -20,
+    -116,
+    1,
+    0.1
+   ],
+   [
+    "Eurus",
+    26,
+    -46,
+    1,
+    1
+   ],
+   [
+    "Tucanae Sector UP-O b6-0",
+    51,
+    215,
+    1,
+    0
+   ],
+   [
+    "Hyades Sector DW-V c2-14",
+    6,
+    -158,
+    1,
+    0
+   ],
+   [
+    "Hyades Sector HC-U c3-21",
+    -14,
+    -117,
+    1,
+    0
+   ],
+   [
+    "Trianguli Sector SU-O a6-1",
+    33,
+    -57,
+    1,
+    -2.2
+   ],
+   [
+    "Chuntal",
+    -22,
+    -113,
+    1,
+    0
+   ],
+   [
+    "Tucanae Sector HR-W d1-68",
+    39,
+    215,
+    1,
+    -10.3
+   ],
+   [
+    "Lyncis Sector FG-Y d73",
+    -34,
+    -132,
+    1,
+    0
+   ],
+   [
+    "HIP 105541",
+    12,
+    204,
+    1,
+    0
+   ],
+   [
+    "Elivagar",
+    -34,
+    -93,
+    1,
+    0
+   ],
+   [
+    "Wathiparian",
+    -22,
+    -93,
+    1,
+    -2.5
+   ],
+   [
+    "Lu Pardan",
+    -28,
+    -116,
+    1,
+    -1.6
+   ],
+   [
+    "Wolf 280",
+    -25,
+    -131,
+    1,
+    0.4
+   ],
+   [
+    "Tucanae Sector VP-O b6-0",
+    58,
+    203,
+    1,
+    0
+   ],
+   [
+    "HIP 33282",
+    -17,
+    -124,
+    1,
+    0
+   ],
+   [
+    "Condharwal",
+    -15,
+    -81,
+    1,
+    0.2
+   ],
+   [
+    "HIP 112876",
+    -237,
+    -87,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector OQ-I b11-1",
+    -262,
+    -109,
+    0,
+    0
+   ],
+   [
+    "Lyncis Sector SI-T b3-0",
+    -21,
+    -144,
+    0,
+    0.1
+   ],
+   [
+    "Col 285 Sector NQ-I b11-1",
+    -270,
+    -109,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector PL-I b11-1",
+    -271,
+    -111,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector SU-N b7-4",
+    -19,
+    -122,
+    0,
+    0.6
+   ],
+   [
+    "Tucanae Sector TU-O b6-0",
+    57,
+    196,
+    0,
+    0
+   ],
+   [
+    "Lyncis Sector KM-W c1-10",
+    -33,
+    -116,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector UF-M b8-2",
+    -12,
+    -104,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector MZ-D b13-0",
+    -182,
+    -76,
+    0,
+    0
+   ],
+   [
+    "HIP 107328",
+    -263,
+    -113,
+    0,
+    -1.2
+   ],
+   [
+    "Pegasi Sector YZ-Y c0",
+    -191,
+    -70,
+    0,
+    0
+   ],
+   [
+    "HIP 99107",
+    -263,
+    -122,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector DR-V d2-28",
+    -266,
+    -108,
+    0,
+    0
+   ],
+   [
+    "Tascheter Sector ZZ-Y b1",
+    2,
+    -100,
+    0,
+    1.1
+   ],
+   [
+    "HIP 31143",
+    -11,
+    -117,
+    0,
+    0
+   ],
+   [
+    "Menkalinan",
+    -17,
+    -78,
+    0,
+    -1.7
+   ],
+   [
+    "Tucanae Sector RU-O b6-3",
+    25,
+    211,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector RU-N b7-3",
+    -29,
+    -120,
+    0,
+    0
+   ],
+   [
+    "Chothe",
+    -16,
+    -88,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector JZ-D b13-1",
+    -233,
+    -76,
+    0,
+    0.1
+   ],
+   [
+    "Col 285 Sector DR-V d2-22",
+    -269,
+    -119,
+    0,
+    0
+   ],
+   [
+    "Lyncis Sector FG-Y d56",
+    -27,
+    -138,
+    0,
+    0.3
+   ],
+   [
+    "Col 285 Sector DY-F b12-0",
+    -241,
+    -95,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector TK-M b8-3",
+    0,
+    -96,
+    0,
+    0
+   ],
+   [
+    "Parrot's Head Sector PS-T b3-5",
+    60,
+    979,
+    0,
+    -0.1
+   ],
+   [
+    "Ariminimi",
+    -23,
+    -116,
+    0,
+    -0.2
+   ],
+   [
+    "Synuefe RD-D b59-3",
+    -2,
+    198,
+    0,
+    0
+   ],
+   [
+    "Tascheter Sector YZ-Y b6",
+    -19,
+    -93,
+    0,
+    -2.4
+   ],
+   [
+    "Hyades Sector VA-M b8-2",
+    -27,
+    -96,
+    0,
+    0
+   ],
+   [
+    "Synuefe TL-C c29-9",
+    -17,
+    211,
+    0,
+    0
+   ],
+   [
+    "Tucanae Sector DL-Y d59",
+    64,
+    189,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector HC-U c3-18",
+    -10,
+    -137,
+    0,
+    0
+   ],
+   [
+    "Swoilz ZC-F c19",
+    12,
+    227,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector FT-F b12-6",
+    -243,
+    -88,
+    0,
+    0
+   ],
+   [
+    "Lyncis Sector FQ-Y b2",
+    -34,
+    -194,
+    0,
+    0
+   ],
+   [
+    "HIP 101673",
+    64,
+    292,
+    0,
+    0
+   ],
+   [
+    "Tascheter Sector CG-X b1-1",
+    -24,
+    -79,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector CY-E b13-0",
+    -180,
+    -83,
+    0,
+    0
+   ],
+   [
+    "Lan Caihe",
+    -7,
+    -119,
+    0,
+    0
+   ],
+   [
+    "Synuefe VG-C c29-7",
+    -9,
+    204,
+    0,
+    0
+   ],
+   [
+    "Haraka",
+    6,
+    -90,
+    0,
+    0.1
+   ],
+   [
+    "Col 285 Sector JK-K b10-0",
+    -270,
+    -131,
+    0,
+    0
+   ],
+   [
+    "Windizetet",
+    -45,
+    -131,
+    0,
+    0.9
+   ],
+   [
+    "Ceti Sector CL-X b1-1",
+    8,
+    -54,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector GE-E b13-5",
+    -248,
+    -83,
+    0,
+    0.5
+   ],
+   [
+    "Tascheter Sector AA-Z b5",
+    24,
+    -87,
+    0,
+    0
+   ],
+   [
+    "Yin Sector XJ-A c20",
+    -7,
+    -91,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector DY-F b12-5",
+    -233,
+    -86,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector RZ-O c6-25",
+    -263,
+    -79,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector DB-X d1-112",
+    9,
+    -115,
+    0,
+    -0.5
+   ],
+   [
+    "Col 285 Sector PL-I b11-2",
+    -267,
+    -124,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector HE-E b13-4",
+    -242,
+    -81,
+    0,
+    0
+   ],
+   [
+    "BD+47 1285",
+    -23,
+    -99,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector NO-P c6-5",
+    -179,
+    -88,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector VA-M b8-3",
+    -29,
+    -93,
+    0,
+    0
+   ],
+   [
+    "1 Kappa Cephei",
+    -272,
+    -102,
+    0,
+    0
+   ],
+   [
+    "Ceti Sector DV-Y b0",
+    20,
+    -81,
+    0,
+    0
+   ],
+   [
+    "Yin Sector XJ-A c21",
+    -11,
+    -93,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector VD-R c5-10",
+    225,
+    -125,
+    0,
+    -0.1
+   ],
+   [
+    "Kalenile",
+    4,
+    -116,
+    0,
+    -0.3
+   ],
+   [
+    "Col 285 Sector UX-H b11-2",
+    223,
+    -120,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector GE-E b13-3",
+    -252,
+    -81,
+    0,
+    0
+   ],
+   [
+    "Epsilon Sculptoris",
+    9,
+    -18,
+    0,
+    0
+   ],
+   [
+    "LHS 5116",
+    11,
+    -95,
+    0,
+    -0.1
+   ],
+   [
+    "Col 285 Sector DY-F b12-3",
+    -237,
+    -95,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector DR-V d2-45",
+    -278,
+    -150,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector ET-F b12-1",
+    -251,
+    -90,
+    0,
+    0
+   ],
+   [
+    "Tucanae Sector SU-O b6-0",
+    37,
+    213,
+    0,
+    0
+   ],
+   [
+    "Swoilz HX-G b2-2",
+    39,
+    262,
+    0,
+    -0.1
+   ],
+   [
+    "Hyades Sector CB-W c2-3",
+    54,
+    -174,
+    0,
+    0
+   ],
+   [
+    "Pegasi Sector YZ-Y c1",
+    -186,
+    -76,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector YZ-U b17-3",
+    136,
+    17,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector DY-F b12-2",
+    -243,
+    -100,
+    0,
+    0
+   ],
+   [
+    "Wolf 258",
+    15,
+    -98,
+    0,
+    0.6
+   ],
+   [
+    "HIP 41850",
+    220,
+    -118,
+    0,
+    -1
+   ],
+   [
+    "Hyades Sector RZ-N b7-3",
+    4,
+    -119,
+    0,
+    2.1
+   ],
+   [
+    "Col 285 Sector JS-T d3-45",
+    -255,
+    -77,
+    0,
+    1
+   ],
+   [
+    "Ac Yanyamam",
+    -21,
+    -128,
+    0,
+    0
+   ],
+   [
+    "BD+47 1236",
+    -23,
+    -88,
+    0,
+    0.4
+   ],
+   [
+    "LP 254-40",
+    2,
+    -87,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector TK-J b24-1",
+    158,
+    165,
+    0,
+    0
+   ],
+   [
+    "Bundhar",
+    9,
+    -115,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector GI-R c5-1",
+    -275,
+    -140,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector ER-T b4-0",
+    73,
+    -168,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector KE-E b13-0",
+    -183,
+    -81,
+    0,
+    0
+   ],
+   [
+    "Pegasi Sector YU-X b1-2",
+    -196,
+    -71,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector JX-T c3-19",
+    -3,
+    -114,
+    0,
+    -0.2
+   ],
+   [
+    "Lyncis Sector JR-W c1-15",
+    -17,
+    -135,
+    0,
+    0
+   ],
+   [
+    "LP 158-2",
+    -39,
+    -101,
+    0,
+    -0.3
+   ],
+   [
+    "Ngargambo",
+    15,
+    -120,
+    0,
+    -2
+   ],
+   [
+    "Col 285 Sector PJ-M b22-7",
+    126,
+    121,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector LI-S c4-15",
+    12,
+    -101,
+    0,
+    0.2
+   ],
+   [
+    "Tascheter Sector AQ-Y c25",
+    -31,
+    -86,
+    0,
+    0
+   ],
+   [
+    "Tascheter Sector BQ-Y c27",
+    13,
+    -99,
+    0,
+    -0.2
+   ],
+   [
+    "Swoilz SE-D b4-3",
+    63,
+    298,
+    0,
+    0
+   ],
+   [
+    "Jangore",
+    -39,
+    -86,
+    0,
+    0.9
+   ],
+   [
+    "Col 285 Sector PL-I b11-4",
+    -266,
+    -122,
+    0,
+    0
+   ],
+   [
+    "Lyncis Sector WO-R b4-3",
+    -16,
+    -115,
+    0,
+    0
+   ],
+   [
+    "Lyncis Sector XJ-R b4-0",
+    -27,
+    -117,
+    0,
+    0
+   ],
+   [
+    "Col 285 Sector RZ-O c6-12",
+    -245,
+    -79,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector JX-T c3-11",
+    -11,
+    -129,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector XV-L b8-3",
+    -31,
+    -99,
+    0,
+    -0.4
+   ],
+   [
+    "Ryujingit",
+    19,
+    -87,
+    0,
+    0
+   ],
+   [
+    "Parrot's Head Sector DQ-Y c23",
+    44,
+    961,
+    0,
+    -1.1
+   ],
+   [
+    "BD+40 1697",
+    -7,
+    -80,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector RZ-N b7-5",
+    -1,
+    -118,
+    0,
+    -0.2
+   ],
+   [
+    "Heili",
+    -33,
+    -93,
+    0,
+    -2.1
+   ],
+   [
+    "Lyncis Sector XJ-R b4-3",
+    -36,
+    -119,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector VF-M b8-4",
+    0,
+    -95,
+    0,
+    0.5
+   ],
+   [
+    "Lati",
+    16,
+    -92,
+    0,
+    0
+   ],
+   [
+    "Satvaneka",
+    8,
+    -115,
+    0,
+    0
+   ],
+   [
+    "Hidatsa",
+    -6,
+    -111,
+    0,
+    0.2
+   ],
+   [
+    "Runab",
+    -19,
+    -115,
+    0,
+    0.1
+   ],
+   [
+    "Torenai",
+    -18,
+    -136,
+    0,
+    1.7
+   ],
+   [
+    "Yin Sector ZU-Y b3",
+    -5,
+    -82,
+    0,
+    0
+   ],
+   [
+    "Hyades Sector SZ-N b7-0",
+    16,
+    -109,
+    0,
+    1.2
+   ],
+   [
+    "BD+27 881",
+    5,
+    -118,
+    0,
+    0
+   ],
+   [
+    "Eluskapu",
+    -23,
+    -101,
+    0,
+    0
+   ]
+  ],
+  "sitrep": [
+   [
+    "2026-12-26",
+    38,
+    "Ataque en [[Tucanae Sector HR-W d1-68]]: cae 6,2 puntos y Natural Atese Front sigue subiendo",
+    "PM"
+   ],
+   [
+    "2026-12-27",
+    39,
+    "Posible ataque en [[Tucanae Sector HR-W d1-68]] y conflictos pendientes en bastiones históricos",
+    "PM"
+   ],
+   [
+    "2026-12-28",
+    40,
+    "Guerra igualada en [[Tucanae Sector HR-W d1-68]] y [[Polecteri]]; día decisivo en [[Ngargambo]]",
+    "PM"
+   ],
+   [
+    "2026-12-29",
+    41,
+    "Dos guerras empatadas a 0-0 piden combate: [[Tucanae Sector HR-W d1-68]] y [[HIP 37216]]",
+    "PM"
+   ],
+   [
+    "2026-12-30",
+    42,
+    "Tres guerras empatadas en [[Tucanae Sector HR-W d1-68]], [[HIP 37216]] y [[Polecteri]]: sin combate no las ganamos",
+    "PM"
+   ],
+   [
+    "2026-12-31",
+    43,
+    "Guerra en [[Tucanae Sector HR-W d1-68]] empatada a 37,9 % y caída de 8,8 en [[Catun]]",
+    "PM"
+   ],
+   [
+    "2027-01-01",
+    44,
+    "Ndabangluya y Catun bajo presión, y HIP 37216 a un día de ganar",
+    "PM"
+   ]
+  ],
+  "sucesos": [
+   [
+    "2026-12-26",
+    "Fin del posible ataque en Col 285 Sector PL-I b11-5: influencia 55,6 → 53,2 % (-2,4), no se ha recuperado"
+   ],
+   [
+    "2026-12-26",
+    "Tucanae Sector HR-W d1-68: Natural Atese Front lleva 3 ticks seguidos subiendo (34,3 %, -11,7 sobre nosotros)"
+   ],
+   [
+    "2026-12-26",
+    "Trianguli Sector SU-O a6-1: ventaja de solo 6,6 puntos sobre Sirius Corporation"
+   ],
+   [
+    "2026-12-26",
+    "Trianguli Sector SU-O a6-1: terminó el conflicto contra Sirius Corporation (último marcador visto 2-1, GANADO)"
+   ],
+   [
+    "2026-12-27",
+    "Wolf 258: Sirius Special Forces lleva 3 ticks seguidos subiendo (72,3 %, +60,9 sobre nosotros)"
+   ],
+   [
+    "2026-12-27",
+    "Hyades Sector DB-X d1-112: Sirius Special Forces lleva 3 ticks seguidos subiendo (71,1 %, +55,1 sobre nosotros)"
+   ],
+   [
+    "2026-12-27",
+    "SPOCS 253: Elecciones contra SPOCS 253 Free"
+   ],
+   [
+    "2026-12-27",
+    "Tucanae Sector HR-W d1-68: ventaja de solo 4,3 puntos sobre Natural Atese Front"
+   ],
+   [
+    "2026-12-27",
+    "Ngargambo: Elecciones contra Co-op of Ngargambo · día 6/7 sin resultado · van 0-0"
+   ],
+   [
+    "2026-12-27",
+    "Ngargambo: DÍA DECISIVO contra Co-op of Ngargambo · día 7/7 (aprox.) · 0-0 · GANAR = victoria · PERDER = derrota · SIN RESULTADO = empate · en juego: Koontz Installation"
+   ],
+   [
+    "2026-12-28",
+    "Wathiparian Power Corp, (vigilada: sube cuando bajamos en Wathiparian) sube +4,0 en Tascheter Sector CG-X b1-2 (11,7 %, nosotros 51,6 %)"
+   ],
+   [
+    "2026-12-28",
+    "Fin del posible ataque en Tucanae Sector HR-W d1-68: influencia 55,6 → 40,7 % (-14,9), no se ha recuperado"
+   ],
+   [
+    "2026-12-28",
+    "Tucanae Sector HR-W d1-68: Guerra contra Natural Atese Front"
+   ],
+   [
+    "2026-12-28",
+    "Hyades Sector RZ-N b7-5: Sirius Special Forces lleva 3 ticks seguidos subiendo (62,6 %, +54,6 sobre nosotros)"
+   ],
+   [
+    "2026-12-28",
+    "The Fatherhood (vigilada: sube cuando bajamos, conflicto en Parrot's Head Sector DQ-Y c23, Parrot's Head Sector DQ-Y c9, Tascheter Sector CG-X b1-1) sube +2,6 en Heili (20,5 %, nosotros 7,8 %)"
+   ],
+   [
+    "2026-12-28",
+    "Ngargambo: terminó las elecciones contra Co-op of Ngargambo · 0-0 · EMPATE"
+   ],
+   [
+    "2026-12-28",
+    "POSIBLE ATAQUE en Ngargambo: 11 pilotos ayer (media 0,7) y la influencia baja 2,0 puntos (9,9 %) · sube Co-op of Ngargambo (+2,0)"
+   ],
+   [
+    "2026-12-29",
+    "Fin del posible ataque en Ngargambo: influencia 11,9 → 9,9 % (-2,0), no se ha recuperado"
+   ],
+   [
+    "2026-12-29",
+    "Sirius Special Forces (vigilada: sube cuando bajamos en Hyades Sector SU-N b7-0, Ndabangluya, Hyades Sector SU-N b7-5) sube +2,6 en Catun (12,1 %, nosotros 72,8 %)"
+   ],
+   [
+    "2026-12-29",
+    "Polecteri: Guerra contra Polecteri Fortune Company · día 1/7 ganado · van 2-0"
+   ],
+   [
+    "2026-12-29",
+    "HIP 37216: Guerra contra CROSS Corp"
+   ],
+   [
+    "2026-12-29",
+    "Yin Sector WO-A b1: Elecciones contra LP 254-27 Free"
+   ],
+   [
+    "2026-12-29",
+    "Tucanae Sector HR-W d1-68: Guerra contra Natural Atese Front · día 1/7 sin resultado · van 0-0"
+   ],
+   [
+    "2026-12-30",
+    "HIP 37216: Guerra contra CROSS Corp · día 1/7 ganado · van 1-0"
+   ],
+   [
+    "2026-12-30",
+    "Polecteri: Guerra contra Polecteri Fortune Company · día 2/7 perdido · van 2-1"
+   ],
+   [
+    "2026-12-30",
+    "Independence Separatist Fleet (vigilada: sube cuando bajamos en HIP 31451) sube +2,4 en Polecteri (7,7 %, nosotros 9,2 %)"
+   ],
+   [
+    "2026-12-30",
+    "Tastis: terminó el conflicto contra Tastis Shared (último marcador visto 0-0, empate)"
+   ],
+   [
+    "2026-12-30",
+    "Tastis: Tastis Company lleva 3 ticks seguidos subiendo (6,2 %, +0,6 sobre nosotros)"
+   ],
+   [
+    "2026-12-30",
+    "Order of Enblackenment (vigilada: sube cuando bajamos en Chothe) sube +3,1 en Skang (20,1 %, nosotros 5,0 %)"
+   ],
+   [
+    "2026-12-30",
+    "Polecteri: Guerra contra Polecteri Fortune Company · día 3/7 sin resultado · van 2-1"
+   ],
+   [
+    "2026-12-30",
+    "SPOCS 253: SISTEMA EN DERROTA contra SPOCS 253 Free · día 1/7 · 0-1 · en juego: Dibrova Chemical Hub"
+   ],
+   [
+    "2026-12-30",
+    "Tucanae Sector HR-W d1-68: Guerra contra Natural Atese Front · día 2/7 ganado · van 1-0"
+   ],
+   [
+    "2026-12-31",
+    "Tastis Company (vigilada: sube cuando bajamos en Hyades Sector TK-M b8-4) sube +3,6 en Tastis (9,8 %, nosotros 9,8 %)"
+   ],
+   [
+    "2026-12-31",
+    "Tastis: Guerra contra Tastis Company"
+   ],
+   [
+    "2026-12-31",
+    "Tastis: Tastis Shared lleva 3 ticks seguidos subiendo (17,4 %, +7,6 sobre nosotros)"
+   ],
+   [
+    "2026-12-31",
+    "HIP 37216: Guerra contra CROSS Corp · día 2/7 sin resultado · van 1-0"
+   ],
+   [
+    "2026-12-31",
+    "Kher: Liberals of Kher lleva 3 ticks seguidos subiendo (13,1 %, +8,8 sobre nosotros)"
+   ],
+   [
+    "2026-12-31",
+    "SPOCS 253: Elecciones contra SPOCS 253 Free · día 1/7 sin resultado · van 0-1"
+   ],
+   [
+    "2026-12-31",
+    "Tucanae Sector HR-W d1-68: Guerra contra Natural Atese Front · día 3/7 ganado · van 2-0"
+   ],
+   [
+    "2027-01-01",
+    "Tucanae Sector HR-W d1-68: A UN DÍA DE GANAR contra Natural Atese Front · día 4/7 · 3-0 · en juego: Pippin Installation"
+   ],
+   [
+    "2027-01-01",
+    "Lyncis Sector ZE-R b4-1: Guerra contra Aristocrats of Lhou Wangs"
+   ],
+   [
+    "2027-01-01",
+    "Sirius Special Forces (vigilada: sube cuando bajamos en Hyades Sector SU-N b7-0, Ndabangluya, Hyades Sector SU-N b7-5) sube +3,9 en Hima (11,8 %, nosotros 75,5 %)"
+   ],
+   [
+    "2027-01-01",
+    "POSIBLE ATAQUE en Hyades Sector QZ-N b7-3: 5 pilotos ayer (media 0,1) y la influencia baja 1,3 puntos (42,8 %) · sube Sirius Special Forces (+2,3)"
+   ],
+   [
+    "2027-01-01",
+    "Sirius Special Forces (vigilada: sube cuando bajamos en Hyades Sector SU-N b7-0, Ndabangluya, Hyades Sector SU-N b7-5) sube +5,2 en Tascheter Sector YZ-Y b4 (49,5 %, nosotros 13,6 %)"
+   ],
+   [
+    "2027-01-01",
+    "Tascheter Sector YZ-Y b4: Guerra contra Diaguthivar Industry"
+   ],
+   [
+    "2027-01-01",
+    "Tascheter Sector YZ-Y b4: Sirius Special Forces lleva 3 ticks seguidos subiendo (49,5 %, +36,0 sobre nosotros)"
+   ],
+   [
+    "2027-01-01",
+    "HIP 19292: Guerra contra Chapterhouse of Inquisition"
+   ],
+   [
+    "2027-01-01",
+    "HIP 37216: Guerra contra CROSS Corp · día 3/7 ganado · van 3-0"
+   ],
+   [
+    "2027-01-01",
+    "HIP 37216: A UN DÍA DE GANAR contra CROSS Corp · día 4/7 (aprox.) · 3-0 · en juego: Joliot-Curie Relay"
+   ],
+   [
+    "2027-01-01",
+    "Tucanae Sector HR-W d1-68: terminó la guerra contra Natural Atese Front · 4-0 · VICTORIA · ganamos: Spartacus Prospect"
+   ],
+   [
+    "2027-01-01",
+    "POSIBLE ATAQUE en Ndabangluya: 27 pilotos hoy (media 8,3) y la influencia baja 1,5 puntos (50,0 %) · sube Sirius Special Forces (+6,6)"
+   ],
+   [
+    "2027-01-01",
+    "Beasts of Bestia (vigilada: sube cuando bajamos en Tascheter Sector CG-X b1-2, Burr, Heili) sube +2,0 en Hyades Sector XV-L b8-3 (15,9 %, nosotros 8,5 %)"
+   ]
+  ],
+  "galnet": [
+   {
+    "fecha": "2026-12-17",
+    "titulo": "Las autoridades de Kali ponen fin a la “Fiesta de la Revvvolución”",
+    "slug": "las-autoridades-de-kali-ponen-fin-la-fiesta-de-la-revvvolucion"
+   },
+   {
+    "fecha": "2026-12-10",
+    "titulo": "Amante de la adrenalina convoca “Fiesta de la Revvvolución” en el sistema Kali",
+    "slug": "amante-de-la-adrenalina-convoca-fiesta-de-la-revvvolucion-en-el-sistema-kali"
+   },
+   {
+    "fecha": "2026-12-09",
+    "titulo": "La Federación de Pilotos anuncia una reforma del sistema legal",
+    "slug": "la-federacion-de-pilotos-anuncia-una-reforma-del-sistema-legal"
+   },
+   {
+    "fecha": "2026-12-08",
+    "titulo": "Faulcon DeLacy presenta la Copperhead “Cargo Runner”",
+    "slug": "faulcon-delacy-presenta-la-copperhead-cargo-runner"
+   },
+   {
+    "fecha": "2026-12-03",
+    "titulo": "El Taller de Sandra pide repartidores de regalos festivos",
+    "slug": "el-taller-de-sandra-pide-repartidores-de-regalos-festivos"
+   }
+  ],
+  "novedades": [
+   {
+    "fecha": "2026-12-23",
+    "titulo": "Elite Dangerous: December Dev Log 2026 | Look Back on the Year with Us!",
+    "slug": "elite-dangerous-december-dev-log-2026-look-back-year-us"
+   },
+   {
+    "fecha": "2026-12-09",
+    "titulo": "Copperhead - Ya disponible mediante acceso anticipado de ARX",
+    "slug": "copperhead-ya-disponible-mediante-acceso-anticipado-de-arx"
+   },
+   {
+    "fecha": "2026-12-04",
+    "titulo": "Sneak a First Look at Faulcon DeLacy's Copperhead",
+    "slug": "sneak-first-look-faulcon-delacys-copperhead"
+   }
+  ]
+ },
+ "titular": "CDSN gana en [[Tucanae Sector HR-W d1-68]] y cede en [[Catun]]"
+}

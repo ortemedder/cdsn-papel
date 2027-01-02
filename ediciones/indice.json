@@ -243,5 +243,12 @@
   "fecha": "2027-01-01",
   "numero": 36,
   "titular": "Guerra en Tucanae Sector HR-W d1-68 empatada a 37,9 % y caída de 8,8 en Catun"
+ },
+ {
+  "id": "2027-01-02",
+  "tipo": "S",
+  "fecha": "2027-01-02",
+  "numero": 37,
+  "titular": "CDSN gana en Tucanae Sector HR-W d1-68 y cede en Catun"
  }
 ]

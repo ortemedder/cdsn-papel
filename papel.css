@@ -15,6 +15,7 @@
 @page{size:210mm 297mm;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:none;text-size-adjust:none}
+:root{color-scheme:only light}   /* el papel es claro: que el modo oscuro del navegador no aclare la letra */
 body{--tinta:#17140f;--acento:#173f73;--rojo:#b3121b;background:#d5d0c4;color:var(--tinta);-webkit-print-color-adjust:exact;print-color-adjust:exact}
 /* ---- barra ---- */
 #barra{position:sticky;top:0;z-index:5;background:#26231e;color:#f0ebde;font:400 14px/1.2 Frank,sans-serif;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;padding:7px 10px}
